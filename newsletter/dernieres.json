@@ -1,6 +1,13 @@
 {
   "lettres": [
     {
+      "titre": "Pass Culture : quand l'aide de l'État sert à acheter Soral ou des livres antivax",
+      "resume": "Sur l'application de l'État, qui s'adresse aussi à des mineurs, les premiers livres proposés sur « vaccins » sont antivax, et « gouvernance globale » mène à Alain Soral.",
+      "date": "2026-12-01",
+      "url": "https://newsletter.tristan.pro/p/pass-culture-quand-laide-de-letat",
+      "img": "/newsletter/img/pass-culture-quand-laide-de-letat.jpg"
+    },
+    {
       "titre": "Podcasts : la porte dérobée, épisode 3",
       "resume": "Charlatans et antivax ont leur rayon sur Apple Podcasts et Spotify",
       "date": "2026-11-24",
@@ -13,13 +20,6 @@
       "date": "2026-11-17",
       "url": "https://newsletter.tristan.pro/p/podcasts-la-porte-derobee-episode-02f",
       "img": "/newsletter/img/podcasts-la-porte-derobee-episode-02f.jpg"
-    },
-    {
-      "titre": "Podcasts : la porte dérobée, épisode 1. La Russie sous sanctions émet toujours en clair",
-      "resume": "Plus de 75 émissions de médias d’État russes bannis sont en libre accès sur Apple Podcasts et Spotify France. Et huit podcasts de Sputnik y avancent masqués.",
-      "date": "2026-11-10",
-      "url": "https://newsletter.tristan.pro/p/podcasts-la-porte-derobee-episode",
-      "img": "/newsletter/img/podcasts-la-porte-derobee-episode.jpg"
     }
   ]
 }
