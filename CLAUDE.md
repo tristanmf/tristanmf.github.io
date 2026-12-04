@@ -29,9 +29,10 @@ automatiser, vérifier soi-même, livrer, expliquer en clair.
 
 - Développer sur une branche `claude/...`, ouvrir une PR vers `main`, la fusionner soi-même
   (Tristan ne relit pas le code). `main` = production.
-- Le bac à sable Claude web ne joint pas l'extérieur (radiofrance.fr, OVH, GitHub Pages, unpkg…) :
+- Le bac à sable Claude web ne joint pas l'extérieur (radiofrance.fr, GitHub Pages, unpkg…) :
   tout ce qui touche le réseau passe par un workflow GitHub Actions (`workflow_dispatch`, ref `main`)
   dont on lit ensuite les journaux. Les workflows ne se déclenchent que s'ils existent sur `main`.
+  Exception : OVH, qui ne se pilote plus depuis ce dépôt (voir « OVH : plus piloté depuis GitHub »).
 - Dans l'outil Bash, `set -e` n'est pas honoré : chaîner avec `&&` et vérifier les sorties.
 - Le dépôt est **public** : les journaux Actions le sont aussi. Jamais de donnée personnelle,
   de mot de passe ou de jeton dans un journal.
@@ -73,9 +74,11 @@ complorama/data/              HORS RACINE WEB — rien n'y est joignable par HTT
 - Aucun lecteur YouTube n'est intégré : le bouton vidéo est un lien, Google n'est chargé qu'au clic.
 - Seuls de courts extraits sortent, jamais le texte complet.
 
-**Workflow `Complorama · Indexer les transcriptions`** — récupère le fichier par SFTP, construit
-l'index, déploie. **Vérification seule par défaut**, cocher « Déployer » pour publier. À relancer
-après chaque nouveau dépôt de transcriptions par le Mac.
+**Workflow `Complorama · Indexer les transcriptions`** — **retiré le 4 décembre 2026** (fichier
+gardé dans `.github/workflows-retires/`). Il récupérait le fichier par SFTP, construisait l'index
+et le déployait. L'index en ligne reste en place et la recherche fonctionne. La ré-indexation
+après un nouveau dépôt de transcriptions est désormais à faire depuis le Mac, avec les mêmes
+scripts ; à adapter le jour où de nouvelles transcriptions arrivent.
 
 **Rattachement des transcriptions aux épisodes : par DATE d'abord, puis titre, le numéro en
 dernier recours** — et jamais de repli sur le numéro si le fichier annonce une date ou un titre
@@ -161,9 +164,10 @@ La qualité des transcriptions est donc bonne, le problème est ciblé.
    vocabulaire de l'index (distance d'édition, sans seuil de fréquence — un nom prononcé une
    seule fois en six ans est justement ce qu'on veut retrouver), et le mur l'annonce en clair.
 
-**Workflow `Complorama · Diagnostic de recherche`** : donne, pour une liste de mots, ceux que
-l'index ne contient pas et les graphies voisines qu'il contient. C'est l'outil qui alimente la
-table de corrections. Option `--brief` pour passer une longue liste d'un coup.
+**Workflow `Complorama · Diagnostic de recherche`** — **retiré le 4 décembre 2026**, comme le
+précédent. Il donnait, pour une liste de mots, ceux que l'index ne contient pas et les graphies
+voisines qu'il contient ; c'est l'outil qui alimentait la table de corrections. À relancer depuis
+le Mac si besoin.
 
 **Pour les futurs épisodes**, la session Mac passe à Whisper un `initial_prompt` contenant les
 noms du champ (Meyssan, Soral, Chouard, Raoult, Casasnovas, Perronne, Faurisson, Rassinier,
@@ -208,7 +212,8 @@ Le partage se fait par **tickets GitHub** : la synchronisation ouvre un ticket
 envoie l'alerte par mail à Tristan) ; la session Mac le lit, fait le travail, le referme. Aucun
 copier-coller pour Tristan.
 
-*Côté GitHub (cette session)* : détecter les nouveautés, ouvrir le ticket, indexer, déployer.
+*Côté GitHub (cette session)* : détecter les nouveautés, ouvrir le ticket. Indexer et déployer
+reviennent au Mac depuis le 4 décembre 2026.
 
 *Côté Mac (en skill, il a seul les outils)* : télécharger l'audio et, s'il existe, la vidéo ;
 transcrire les deux avec la chaîne Whisper habituelle ; déposer par SFTP dans
@@ -216,17 +221,15 @@ transcrire les deux avec la chaîne Whisper habituelle ; déposer par SFTP dans
 `{"episodes":[…],"segments":[{"id","ep","t","t_fin","txt"},…]}`, audio et vidéo dans deux
 fichiers distincts (`segments-audio.json`, `segments-video.json`).
 
-**Accès SFTP** : un utilisateur OVH dédié, **cloisonné dans le dossier `complorama/`**, créé le
-3 septembre par le workflow `Tools · OVH SFTP user`. Vérifié : il reçoit « permission denied »
-sur tout le reste — il ne peut atteindre ni le WordPress d'egoblog, ni Blogtrotters, ni TMF Lab.
-Son mot de passe est le secret GitHub `OVH_SFTP_PASSWORD` ; son identifiant n'est écrit nulle
-part, il se recalcule à l'exécution (`primaryLogin` + `-cplr`) pour ne jamais apparaître dans un
-journal public. Hôte : `ssh.cluster113.hosting.ovh.net`, SFTP uniquement.
-Le Mac, lui, utilise son propre accès `ovhftp` sur le compte principal : aucun secret à faire
-circuler entre les deux sessions.
+**Accès SFTP** : de septembre à début décembre 2026, GitHub utilisait un utilisateur SFTP dédié,
+cloisonné dans le dossier `complorama/`, dont le mot de passe n'existait que dans les secrets de
+ce dépôt. Ce secret a été retiré le 4 décembre 2026 : GitHub n'a plus aucun accès à
+l'hébergement. Le Mac utilise son propre accès.
 
-**Qui écrit quoi — aucun fichier n'a deux auteurs.** Le Mac dépose, GitHub lit ; GitHub construit
-et dépose ailleurs.
+**Qui écrit quoi — aucun fichier n'a deux auteurs.** Depuis le 4 décembre 2026, GitHub n'écrit
+plus rien sur l'hébergement : dans le tableau ci-dessous, tout ce qui est noté « GitHub » pour les
+fichiers `complorama/data/` et `complorama/api/` revient au Mac. Le tableau garde la répartition
+d'origine pour mémoire.
 
 | Fichier | GitHub | Mac |
 |---|---|---|
@@ -282,82 +285,25 @@ archives, cas ambigus) — signalé par la session Mac, et c'est la bonne décis
 `NULL` et le mur n'affichera rien : jamais de remplissage par défaut avec « Rudy » ou « Tristan ».
 C'est la même règle que pour le rattachement des transcriptions aux épisodes — ne jamais deviner.
 
-## OVH : accès complet depuis GitHub Actions (depuis septembre 2026)
+## OVH : plus piloté depuis GitHub (depuis le 4 décembre 2026)
 
-Le compte OVH de Tristan (domaines, zones DNS, hébergement web, e-mail) se pilote **depuis
-n'importe quelle session Claude, depuis n'importe où, sans passer par le manager OVH** :
-un jeton API à validité illimitée est stocké dans les secrets du dépôt
-(Settings → Secrets and variables → Actions) : `OVH_APP_KEY`, `OVH_APP_SECRET`,
-`OVH_CONSUMER_KEY`, plus la variable optionnelle `OVH_ENDPOINT` (défaut `https://eu.api.ovh.com/1.0`).
+De septembre à début décembre 2026, ce dépôt portait un jeton OVH dans ses secrets et des
+workflows `Tools · OVH …` pour piloter l'hébergement. **C'est terminé** : audit de sécurité du
+4 décembre 2026, secrets retirés, clé supprimée chez OVH, workflows rangés dans
+`.github/workflows-retires/` (voir son `LISEZ-MOI.md`).
 
-- **Ne jamais demander ni coller ces valeurs dans une conversation.** Si le jeton doit être
-  recréé : `https://eu.api.ovh.com/createToken/`, puis Tristan colle les trois valeurs dans les
-  secrets GitHub lui-même.
-- Outils, à lancer depuis l'onglet Actions ou par l'API GitHub (`actions_run_trigger`, ref `main`) :
-  - **Tools · OVH API** (`tools-ovh-api.yml`) : un appel signé. Entrées `method`, `path`,
-    `body` (JSON), `quiet`. Exemples : `GET /domain/zone` · `GET /domain/zone/<zone>/record` ·
-    `POST /domain/zone/<zone>/record {"fieldType":"A","subDomain":"","target":"…","ttl":3600}` ·
-    `POST /domain/zone/<zone>/refresh` — **obligatoire après toute modification d'enregistrement**.
-  - **Tools · OVH zone report** (`tools-ovh-report.yml`) : lecture seule, tout d'une zone en un
-    run : domaine, enregistrements, redirections, hébergement rattaché et état SSL.
-  - **Tools · OVH API schema** (`tools-ovh-schema.yml`) : routes et paramètres d'une section de
-    l'API (schéma public, sans secret) ; à consulter avant un appel inhabituel.
-  - **Tools · OVH hosting report** (`tools-ovh-hosting.yml`) : lecture seule, tout d'un
-    hébergement web en un run : offre et quota disque, moteur PHP configuré, bases et bases
-    encore créables, cron, domaines attachés avec le dossier servi.
-  - **Tools · HTTP probe** (`tools-http-probe.yml`) : comportement réel d'un nom de domaine
-    vu de l'extérieur : réponses http/https, cible de redirection vue par un téléphone, matrice
-    navigateurs/robots, certificats. Vérification systématique après un changement DNS/SSL.
-  - Code : `scripts/ovh-api.mjs`, `scripts/ovh-zone-report.mjs`, `scripts/ovh-hosting-report.mjs`,
-    `scripts/ovh-schema.mjs`, client partagé `scripts/lib/ovh.mjs` (`ovhClient()`, `redact()`)
-    pour écrire de nouveaux scripts.
-- Hygiène des journaux : `redact()` masque les champs personnels et les identifiants client OVH ;
-  utiliser `quiet=true` pour `/me`, contacts, utilisateurs FTP, etc.
-- **Jeton en place** (vérifié le 3 septembre 2026 via `GET /auth/currentCredential`) : créé le
-  2 septembre 2026, statut `validated`, **sans date d'expiration**, sans restriction d'IP. Droits :
-  GET / PUT / POST / DELETE sur `/domain/*`, `/hosting/web/*`, `/hosting/privateDatabase/*`,
-  `/email/*`, `/me/api/*` ; GET seul sur `/me`, `/services/*`, `/vps/*`, `/dedicated/*`, `/ssl/*`.
-  Pas de facturation (`/me/order`, `/me/bill`), pas de création de compte.
-- Droits OVH : un joker `/x/*` couvre les sous-chemins mais **pas le chemin nu `/x`** :
-  `GET /hosting/web`, `GET /domain`, `GET /email/domain` répondent 403. Contournements :
-  `GET /domain/zone` (liste des zones), `GET /hosting/web/attachedDomain?domain=<zone>`
-  (hébergement d'un domaine, utilisé par le rapport de zone).
-- **Conduite** : lectures libres. Avant toute écriture (POST / PUT / DELETE), annoncer
-  précisément ce qui va être fait et attendre l'accord de Tristan, sauf demande explicite de
-  l'action dans le même échange. Vérifier ensuite avec HTTP probe ou zone report.
-- Une session Claude Code sur le Mac de Tristan (« Zone egoblog avec APIs OVH/WordPress ») a aussi
-  accès à OVH et au WordPress d'egoblog : ne pas supposer être seul à écrire.
-
-### État connu au 2 septembre 2026
-
-- Dix-sept zones sur le compte (relevé du 25/10/2026) : avant-signer.com, avant-signer.fr,
-  avantsigner.com, avantsigner.fr, blogtrotters.fr, complorama.fr, egoblog.net, faismoila.biz,
-  mendes-france.com, mendes-france.net, nahimok.app, nahimok.com, radiosofa.com, tmfab.fr,
-  tmflab.tech, tristan.pro, tropdeter.app.
-- Hébergement web `egoblog.net` (offre perso, cluster113, IP 213.186.33.24), multisite :
-  egoblog.net, blogtrotters.fr, tmflab.tech, tmfab.fr, complorama.fr (avec et sans www).
-- `complorama.fr` et `www.complorama.fr` → 301 vers `https://tristan.pro/complorama/`, servie par
-  le dossier `www/complorama-redir` de cet hébergement, Let's Encrypt valide pour les deux noms.
-  Une règle anti-robots renvoie 403 à curl/wget/agent vide : normal, sonder avec une identité de
-  navigateur. Restes inertes en zone : TXT `1|https://tristan.pro/complorama/` (@) et `4|…` (www)
-  de l'ancienne redirection OVH.
-- **Capacités de l'hébergement `egoblog.net`** (relevé du 3 septembre 2026, `Tools · OVH hosting
-  report`) : offre `hosting-perso` mutualisée, **100 Go d'espace dont 8,2 Go utilisés** ;
-  **PHP 8.4 disponible** (aussi 8.2, 8.0, 7.3, 5.6, 5.5 — la version appliquée à un dossier se
-  choisit par son fichier `.ovhconfig`) ; **SSH** (`ssh.cluster113.hosting.ovh.net`) et FTP
-  (`ftp.cluster113.hosting.ovh.net`) ; **2 bases MySQL 8.0** (une de 1 Go quasi vide, une de
-  256 Mo utilisée à 20 Mo) et **4 bases `sqlPerso` encore créables** ; **aucun cron configuré** ;
-  aucun module OVH installé. Dossiers servis : `www` (egoblog.net), `blogtrotters`,
-  `www/tmflab` (tmflab.tech + tmfab.fr), `www/complorama-redir`.
-  De quoi héberger un petit backend (PHP + SQLite ou MySQL) si un projet en a besoin.
-  *Mise à jour du 25/10/2026 : ce relevé date du 3 septembre. Depuis, la base d'egoblog a été
-  migrée (04/09) et le SQL privé n'est plus utilisé ; 8,4 Go occupés. L'état à jour de
-  l'hébergement est tenu côté Mac (`~/Sites/CLAUDE.md`).*
-- `tristan.pro` → GitHub Pages (ce dépôt). Vérifié le 3 septembre : https OK (Let's Encrypt
-  jusqu'au 5 novembre 2026, renouvelé par GitHub), http → https, www → apex en http. Le 2 septembre
-  au soir Tristan a supprimé puis recréé le fichier `CNAME` (contenu inchangé) : sans effet.
-  Question ouverte : faire de complorama.fr l'adresse principale du mur demanderait un second
-  dépôt GitHub Pages, que seul Tristan peut créer.
+- **Ce dépôt ne peut plus rien lire ni écrire chez OVH.** Une session qui a besoin d'OVH (DNS,
+  hébergement, base) le demande à Tristan : cela se fait depuis son Mac, qui a son propre accès.
+- **Ne pas recréer de secret OVH ici, ni remettre un workflow retiré en service**, sans l'accord
+  explicite de Tristan.
+- Restent utilisables, sans secret : **Tools · HTTP probe** (`tools-http-probe.yml`, comportement
+  réel d'un nom de domaine vu de l'extérieur : réponses http/https, redirections, certificats) et
+  **Tools · OVH API schema** (`tools-ovh-schema.yml`, schéma public de l'API).
+- `tristan.pro` → GitHub Pages (ce dépôt). `complorama.fr` et `www.complorama.fr` → 301 vers
+  `https://tristan.pro/complorama/`. Faire de complorama.fr l'adresse principale du mur
+  demanderait un second dépôt GitHub Pages, que seul Tristan peut créer.
+- Le détail de l'hébergement (offre, dossiers, bases) n'est plus tenu dans ce fichier public :
+  il est côté Mac.
 
 ## Autres outils Actions
 
@@ -375,6 +321,10 @@ un jeton API à validité illimitée est stocké dans les secrets du dépôt
 - **Tools · SRI hashes** : historique, plus utilisé depuis l'auto-hébergement complet.
 
 ## Journal de bord — Complorama, OVH, outillage (état au 3 septembre 2026)
+
+*Note du 4 décembre 2026 : ce qui suit décrit OVH piloté depuis GitHub Actions. C'est de
+l'histoire : le jeton et les workflows OVH ont été retirés ce jour-là (voir « OVH : plus piloté
+depuis GitHub »).*
 
 Tenir cette section à jour à la fin de chaque chantier (état, décisions, reste à faire).
 
