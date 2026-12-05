@@ -676,6 +676,45 @@ de l'accueil (7 icônes, réduites à 40 px sous `sm` pour tenir sur une ligne e
 juste avant « Parlons-en » sur l'accueil, lien « Newsletter » dans le pied de page de toutes les pages.
 Les articles et /productions/ gardent `SuivreSoutenir` (Substack + Ko-fi).
 
+## Référencement Google et IA : leçons du 5 décembre 2026
+
+Leçons tirées de l'analyse de conspiracydebunk.info (site qui attaque Conspiracy Watch, très optimisé
+pour Google et les assistants d'IA). Relevé de tristan.pro fait le même jour.
+
+**Ce que fait ce site, et qui marche**
+- Un `llms.txt` à la racine : résumé en Markdown pour les assistants d'IA, avec ses « chiffres clés »
+  tout en haut, et un lien `<link rel="alternate" type="text/plain" href="/llms.txt">` dans chaque page.
+- Une version Markdown de chaque page (`…/index.md`), facile à lire pour une IA.
+- Un `robots.txt` qui invite nommément les robots d'IA (GPTBot, OAI-SearchBot, ClaudeBot,
+  Claude-SearchBot, PerplexityBot, Google-Extended, Applebot-Extended, MistralAI-User…).
+- Des données structurées par page (`ClaimReview` sur chaque vérification, `BreadcrumbList`),
+  un auteur `Person` relié à son site.
+- Des milliers de pages titrées au nom de personnalités : il occupe les recherches « <nom> +
+  Conspiracy Watch ». `sitemap.xml` complet, daté du jour.
+
+**État de tristan.pro au 5 décembre 2026**
+- Bien : titre, description, canonique, Open Graph et carte X soignés ; JSON-LD `Person` complet
+  (`jobTitle`, `knowsAbout`, `affiliation`, `sameAs`).
+- **Point faible principal : l'accueil n'affiche aucun texte sans JavaScript** (contenu rendu par
+  `app.js`). La plupart des robots d'IA ne lancent pas JavaScript : ils ne voient que les balises
+  `<meta>`. Pour eux, la page est vide.
+- `sameAs` ne contient pas la page Wikipédia (`https://fr.wikipedia.org/wiki/Tristan_Mend%C3%A8s_France`),
+  le lien le plus utile pour que Google et les IA reconnaissent la personne.
+- Pas de `llms.txt`, pas de version Markdown.
+- `robots.txt` minimal (tout autorisé, aucun robot d'IA nommé) ; `sitemap.xml` de 6 adresses
+  seulement (manquent notamment `presse/`, `enquetes/`, `donnees/`, `newsletter/`, les articles).
+
+**À faire, par ordre d'intérêt (rien n'est lancé, accord de Tristan requis)**
+- [ ] Ajouter dans `index.html` un contenu texte lisible sans JavaScript (`<noscript>` ou HTML
+      statique remplacé au chargement) : qui est Tristan, ses activités, ses dernières enquêtes, avec liens.
+- [ ] Ajouter Wikipédia dans `sameAs`.
+- [ ] Créer `llms.txt` : présentation, activités, enquêtes et chiffres marquants, liens vers les pages ;
+      lien `alternate` dans `index.html`.
+- [ ] Compléter `sitemap.xml` (toutes les pages publiques, `lastmod`) et nommer les robots d'IA dans
+      `robots.txt`.
+- [ ] Pour les articles `ia/…` : JSON-LD `Article` (auteur, dates, image) et, quand l'article vérifie
+      une affirmation, `ClaimReview`.
+
 ## Décisions prises (et pourquoi) — ne pas rouvrir sans raison
 
 **Contact**
