@@ -1,6 +1,13 @@
 {
   "lettres": [
     {
+      "titre": "J’ai cherché « vaccins » à la Fnac et « sida » sur Amazon. Je n’aurais pas dû",
+      "resume": "Ces livres de santé inquiétants qui arrivent en tête à la Fnac et sur Amazon",
+      "date": "2026-12-07",
+      "url": "https://newsletter.tristan.pro/p/jai-cherche-vaccins-a-la-fnac-et",
+      "img": "/newsletter/img/jai-cherche-vaccins-a-la-fnac-et.jpg"
+    },
+    {
       "titre": "Pass Culture : quand l'aide de l'État sert à acheter Soral ou des livres antivax",
       "resume": "Sur l'application de l'État, qui s'adresse aussi à des mineurs, les premiers livres proposés sur « vaccins » sont antivax, et « gouvernance globale » mène à Alain Soral.",
       "date": "2026-12-01",
@@ -13,13 +20,6 @@
       "date": "2026-11-24",
       "url": "https://newsletter.tristan.pro/p/podcasts-la-porte-derobee-episode-0da",
       "img": "/newsletter/img/podcasts-la-porte-derobee-episode-0da.jpg"
-    },
-    {
-      "titre": "Podcasts : la porte dérobée, épisode 2",
-      "resume": "La radicalité a trouvé son support : le podcast",
-      "date": "2026-11-17",
-      "url": "https://newsletter.tristan.pro/p/podcasts-la-porte-derobee-episode-02f",
-      "img": "/newsletter/img/podcasts-la-porte-derobee-episode-02f.jpg"
     }
   ]
 }
