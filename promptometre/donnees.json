@@ -6,27 +6,27 @@
    "cle": "Retailleau",
    "nom": "Bruno Retailleau",
    "site": "avecretailleau.fr",
-   "part": 51.6,
-   "bas": 37,
-   "haut": 67,
-   "mots": 10586,
-   "n": 30,
+   "part": 57.1,
+   "bas": 41,
+   "haut": 72,
+   "mots": 9572,
+   "n": 28,
    "signales": 17,
-   "note": "Six extraits d’actualités seulement étaient disponibles. Le programme complète.",
+   "note": "Quatre extraits d’actualités seulement. Le programme complète. Sa déclaration de candidature, un discours, n’est pas comptée.",
    "types": [
     {
      "nom": "Présentation",
      "n": 1,
-     "part": 82
+     "part": 93
     },
     {
      "nom": "Programme",
      "n": 23,
-     "part": 65
+     "part": 66
     },
     {
      "nom": "Actualités",
-     "n": 6,
+     "n": 4,
      "part": 0
     }
    ],
@@ -34,65 +34,23 @@
     {
      "t": "Présentation",
      "u": "https://www.avecretailleau.fr/candidat",
-     "m": 471,
-     "ia": 82,
-     "d": "« Il y a un nom qui est entré dans la prison,…"
+     "m": 413,
+     "ia": 93,
+     "d": "Je suis né en Vendée, sur une terre qui n'a jamais séparé…"
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/produire-et-stocker-plus-d-electricite-grace-aux-barrages",
-     "m": 364,
-     "ia": 80,
-     "d": "Thème 08 · Électricité. Depuis 2009, le prix de l'électricité a doublé,…"
+     "u": "https://www.avecretailleau.fr/projet/mesure/augmenter-le-salaire-net-des-seniors-ayant-tous-leurs",
+     "m": 381,
+     "ia": 20,
+     "d": "Thème 03 · Travail. Depuis quarante ans, on a promis aux Français…"
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/geler-les-normes-de-construction-pendant-dix-ans",
-     "m": 352,
-     "ia": 87,
-     "d": "Thème 06 · Logement. Dans un pays capable de bâtir des cathédrales,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/financer-la-modernisation-des-fermes",
-     "m": 292,
-     "ia": 100,
-     "d": "Thème 05 · Agriculture. En vingt ans, la balance agricole française est…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/retablir-l-evaluation-qui-dit-la-verite-et-la-selection-au",
-     "m": 402,
-     "ia": 100,
-     "d": "Thème 02 · Éducation. En dix ans, la France a perdu 44…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/financer-l-apprentissage-sur-ses-resultats",
-     "m": 334,
-     "ia": 100,
-     "d": "Thème 04 · Entreprises. Nos entreprises étouffent : 48 millions de mots…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi",
-     "m": 221,
-     "ia": 0,
-     "d": "Thème 01 · Pour le peuple et par le peuple. Nous ne…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/traiter-la-penibilite-metier-par-metier",
-     "m": 326,
-     "ia": 46,
-     "d": "Thème 14 · Retraites. Jusqu'aux années 1980, quatre actifs payaient la pension…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/financer-les-bailleurs-qui-construisent-et-renovent",
-     "m": 385,
-     "ia": 37,
-     "d": "La France consacre plus de 35 milliards d'euros par an à la…"
+     "u": "https://www.avecretailleau.fr/projet/mesure/charte-republicaine",
+     "m": 229,
+     "ia": 65,
+     "d": "On devient français aujourd'hui par l'effet mécanique d'un lieu de naissance, sans…"
     },
     {
      "t": "Programme",
@@ -103,17 +61,17 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/prolonger-les-centrales-nucleaires-jusqu-a-80-ans",
-     "m": 293,
-     "ia": 92,
-     "d": "« Les centrales françaises sont conçues pour 40 ans » : c'est…"
+     "u": "https://www.avecretailleau.fr/projet/mesure/debloquer-la-transmission-entre-generations",
+     "m": 320,
+     "ia": 74,
+     "d": "Le patrimoine est concentré sur les générations les plus âgées, et il…"
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/prolonger-le-conge-jusqu-aux-six-mois-de-l-enfant",
-     "m": 428,
-     "ia": 71,
-     "d": "Thème 07 · Famille. En 2025, pour la première fois depuis 1945,…"
+     "u": "https://www.avecretailleau.fr/projet/mesure/donner-a-chaque-francais-un-capital-pour-sa-retraite",
+     "m": 459,
+     "ia": 0,
+     "d": "Dans une société qui vieillit, ce que rapporte un euro cotisé en…"
     },
     {
      "t": "Programme",
@@ -124,17 +82,59 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe",
-     "m": 282,
-     "ia": 92,
-     "d": "La France dispose d'un avantage unique en Europe : une électricité décarbonée,…"
+     "u": "https://www.avecretailleau.fr/projet/mesure/financer-l-apprentissage-sur-ses-resultats",
+     "m": 334,
+     "ia": 100,
+     "d": "Thème 04 · Entreprises. Nos entreprises étouffent : 48 millions de mots…"
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/theme/electricite",
-     "m": 407,
-     "ia": 66,
-     "d": "08.01Prolonger les centrales nucléaires jusqu’à 80 ans.08.02Construire les EPR2 dans les coûts…"
+     "u": "https://www.avecretailleau.fr/projet/mesure/financer-la-modernisation-des-fermes",
+     "m": 292,
+     "ia": 100,
+     "d": "Thème 05 · Agriculture. En vingt ans, la balance agricole française est…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/financer-les-bailleurs-qui-construisent-et-renovent",
+     "m": 385,
+     "ia": 37,
+     "d": "La France consacre plus de 35 milliards d'euros par an à la…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/geler-les-normes-de-construction-pendant-dix-ans",
+     "m": 352,
+     "ia": 87,
+     "d": "Thème 06 · Logement. Dans un pays capable de bâtir des cathédrales,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi",
+     "m": 221,
+     "ia": 0,
+     "d": "Thème 01 · Pour le peuple et par le peuple. Nous ne…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/ne-plus-financer-une-recherche-sans-debouche-industriel",
+     "m": 299,
+     "ia": 100,
+     "d": "La France finance des découvertes que d'autres industrialisent. L'effort public de recherche…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/produire-et-stocker-plus-d-electricite-grace-aux-barrages",
+     "m": 364,
+     "ia": 80,
+     "d": "Thème 08 · Électricité. Depuis 2009, le prix de l'électricité a doublé,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/prolonger-le-conge-jusqu-aux-six-mois-de-l-enfant",
+     "m": 428,
+     "ia": 71,
+     "d": "Thème 07 · Famille. En 2025, pour la première fois depuis 1945,…"
     },
     {
      "t": "Actualités",
@@ -152,13 +152,6 @@
     },
     {
      "t": "Actualités",
-     "u": "https://www.avecretailleau.fr/presse/communiques/declaration-de-candidature-de-bruno-retailleau",
-     "m": 469,
-     "ia": 0,
-     "d": "Mes chers compatriotes, Français de métropole, des outre-mer ou qui vivez à…"
-    },
-    {
-     "t": "Actualités",
      "u": "https://www.avecretailleau.fr/presse/communiques/propositions-sur-la-competitivite-et-le-pouvoir-d-achat",
      "m": 234,
      "ia": 0,
@@ -172,39 +165,11 @@
      "d": "Le sujet est trop grave pour être traité à la légère, ou…"
     },
     {
-     "t": "Actualités",
-     "u": "https://www.avecretailleau.fr/presse/communiques/declaration-de-candidature-de-bruno-retailleau",
-     "m": 368,
-     "ia": 0,
-     "d": "Je rendrai justice à ceux qui le méritent vraiment. Je relancerai une…"
-    },
-    {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/augmenter-le-salaire-net-des-seniors-ayant-tous-leurs",
-     "m": 381,
-     "ia": 20,
-     "d": "Thème 03 · Travail. Depuis quarante ans, on a promis aux Français…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation",
-     "m": 333,
-     "ia": 0,
-     "d": "Un salarié français travaille 1 664 heures par an, contre 1 784…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-couperet-des-67-ans",
-     "m": 220,
-     "ia": 0,
-     "d": "Aujourd'hui, celle qui s'est arrêtée pour élever ses enfants ou celui qui…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/debloquer-la-transmission-entre-generations",
-     "m": 320,
-     "ia": 74,
-     "d": "Le patrimoine est concentré sur les générations les plus âgées, et il…"
+     "u": "https://www.avecretailleau.fr/projet/mesure/prolonger-les-centrales-nucleaires-jusqu-a-80-ans",
+     "m": 293,
+     "ia": 92,
+     "d": "« Les centrales françaises sont conçues pour 40 ans » : c'est…"
     },
     {
      "t": "Programme",
@@ -215,31 +180,52 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/theme/travail",
-     "m": 427,
-     "ia": 85,
-     "d": "03.01Rendre 500 euros par an à tous les salariés.03.02Exonérer totalement les heures…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/donner-a-chaque-francais-un-capital-pour-sa-retraite",
-     "m": 459,
+     "u": "https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation",
+     "m": 333,
      "ia": 0,
-     "d": "Dans une société qui vieillit, ce que rapporte un euro cotisé en…"
+     "d": "Un salarié français travaille 1 664 heures par an, contre 1 784…"
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/charte-republicaine",
-     "m": 229,
-     "ia": 65,
-     "d": "On devient français aujourd'hui par l'effet mécanique d'un lieu de naissance, sans…"
+     "u": "https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe",
+     "m": 282,
+     "ia": 92,
+     "d": "La France dispose d'un avantage unique en Europe : une électricité décarbonée,…"
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/ne-plus-financer-une-recherche-sans-debouche-industriel",
-     "m": 299,
+     "u": "https://www.avecretailleau.fr/projet/mesure/retablir-l-evaluation-qui-dit-la-verite-et-la-selection-au",
+     "m": 402,
      "ia": 100,
-     "d": "La France finance des découvertes que d'autres industrialisent. L'effort public de recherche…"
+     "d": "Thème 02 · Éducation. En dix ans, la France a perdu 44…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-couperet-des-67-ans",
+     "m": 220,
+     "ia": 0,
+     "d": "Aujourd'hui, celle qui s'est arrêtée pour élever ses enfants ou celui qui…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/traiter-la-penibilite-metier-par-metier",
+     "m": 326,
+     "ia": 46,
+     "d": "Thème 14 · Retraites. Jusqu'aux années 1980, quatre actifs payaient la pension…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/theme/electricite",
+     "m": 338,
+     "ia": 77,
+     "d": "Les centrales nucléaires françaises peuvent fonctionner bien au-delà de 40 ans :…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/theme/travail",
+     "m": 377,
+     "ia": 100,
+     "d": "Au-delà de 1 623 heures par an, votre rémunération sera majorée selon…"
     }
    ]
   },
@@ -292,13 +278,13 @@
    "cle": "Polony",
    "nom": "Natacha Polony",
    "site": "npolony.fr",
-   "part": 31.5,
-   "bas": 12,
-   "haut": 54,
-   "mots": 6684,
-   "n": 15,
+   "part": 38.2,
+   "bas": 15,
+   "haut": 64,
+   "mots": 5408,
+   "n": 13,
    "signales": 5,
-   "note": "Site court. Tous les textes exploitables de présentation, de programme et d’actualités ont été mesurés, sauf la page « État de la France », faite surtout de chiffres. L’accueil, les vidéos, la presse, les soutiens et le cahier participatif ne sont pas comptés.",
+   "note": "Site court. Tous les textes exploitables de présentation, de programme et d’actualités ont été mesurés, sauf la page « État de la France », faite surtout de chiffres. L’accueil, les vidéos, la presse, les agendas, les soutiens et le cahier participatif ne sont pas comptés.",
    "types": [
     {
      "nom": "Présentation",
@@ -308,12 +294,12 @@
     {
      "nom": "Programme",
      "n": 4,
-     "part": 14
+     "part": 15
     },
     {
      "nom": "Actualités",
-     "n": 6,
-     "part": 38
+     "n": 4,
+     "part": 60
     }
    ],
    "extraits": [
@@ -334,21 +320,21 @@
     {
      "t": "Programme",
      "u": "https://www.npolony.fr/projet/mesures",
-     "m": 476,
+     "m": 429,
      "ia": 0,
      "d": "Reconstruire notre puissance économique, sauver notre école, restaurer notre démocratie et l’autorité…"
     },
     {
      "t": "Programme",
      "u": "https://www.npolony.fr/projet/mesures",
-     "m": 486,
+     "m": 461,
      "ia": 0,
      "d": "La formation initiale et continue des professeurs doit avoir pour objectif de…"
     },
     {
      "t": "Programme",
      "u": "https://www.npolony.fr/projet/mesures",
-     "m": 491,
+     "m": 435,
      "ia": 0,
      "d": "Inspiré de la méthode danoise, ce grand plan reposera sur le conditionnement…"
     },
@@ -362,7 +348,7 @@
     {
      "t": "Actualités",
      "u": "https://www.npolony.fr/communiques",
-     "m": 450,
+     "m": 275,
      "ia": 0,
      "d": "Natacha Polony a dévoilé lors de son premier meeting parisien son projet…"
     },
@@ -372,20 +358,6 @@
      "m": 491,
      "ia": 89,
      "d": "Je voulais tout simplement commencer par vous dire merci. Merci d’avoir pris…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.npolony.fr/communiques",
-     "m": 495,
-     "ia": 8,
-     "d": "– 16h45 à 17h45 – Visite du site Trane® à Charmes par…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.npolony.fr/communiques",
-     "m": 478,
-     "ia": 0,
-     "d": "Pour la journée du 10 novembre, ce déplacement sera consacré à l’avenir…"
     },
     {
      "t": "Actualités",
@@ -421,6 +393,233 @@
      "m": 435,
      "ia": 69,
      "d": "À dix-sept ans, j’ai entendu Philippe Séguin à l’Assemblée nationale parler du…"
+    }
+   ]
+  },
+  {
+   "cle": "Attal",
+   "nom": "Gabriel Attal",
+   "site": "attalpresident.fr",
+   "part": 34.4,
+   "bas": 18,
+   "haut": 51,
+   "mots": 7907,
+   "n": 28,
+   "signales": 8,
+   "note": "",
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 2,
+     "part": 0
+    },
+    {
+     "nom": "Programme",
+     "n": 12,
+     "part": 4
+    },
+    {
+     "nom": "Actualités",
+     "n": 14,
+     "part": 54
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://attalpresident.fr/gabriel-attal",
+     "m": 447,
+     "ia": 0,
+     "d": "Élu local depuis 2014, député des Hauts-de-Seine et ancien Premier ministre, Gabriel…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://attalpresident.fr/gabriel-attal",
+     "m": 474,
+     "ia": 0,
+     "d": "À l'Assemblée nationale, il choisit de devenir membre de la commission de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/france-puissante",
+     "m": 262,
+     "ia": 0,
+     "d": "Il ne peut pas y avoir de « en même temps »…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes",
+     "m": 164,
+     "ia": 0,
+     "d": "L'envolée des prix du carburant frappe d'abord ceux qui n'ont pas le…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/big-bang-territorial",
+     "m": 103,
+     "ia": 0,
+     "d": "Commune, intercommunalité, département, région : en France, plusieurs collectivités interviennent souvent sur…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/bouclier-tarifaire-eau",
+     "m": 108,
+     "ia": 0,
+     "d": "Le prix de l'eau risque d'exploser dans les prochaines années. Aucune famille…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/droit-au-repit",
+     "m": 131,
+     "ia": 0,
+     "d": "La France compte près de deux millions de familles monoparentales. Chaque soir,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/evaluer-licences-masters",
+     "m": 219,
+     "ia": 0,
+     "d": "On a fait croire aux jeunes que le master était le sésame…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/faciliter-donations",
+     "m": 236,
+     "ia": 0,
+     "d": "Un grand-parent peut aujourd'hui donner 31 865 euros à chaque petit-enfant tous…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/ia-savoirs-fondamentaux",
+     "m": 179,
+     "ia": 0,
+     "d": "Sensibiliser les élèves à l'intelligence artificielle ne suffit plus. La France a…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/plafond-dix-huit-mois-procedures",
+     "m": 187,
+     "ia": 0,
+     "d": "Un projet peut aujourd'hui rester bloqué des années, de recours en recours.…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/preference-travail-constitution",
+     "m": 128,
+     "ia": 0,
+     "d": "« Accueillir moins pour accueillir mieux. » Un pays libre est un…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/remplacement-enseignants-absents",
+     "m": 291,
+     "ia": 26,
+     "d": "Un professeur absent qui n'est pas remplacé, c'est une classe qui perd…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://attalpresident.fr/programme/mesures/responsabilite-deux-parents-mineurs",
+     "m": 122,
+     "ia": 0,
+     "d": "Quand un mineur commet des dégradations, la charge retombe trop souvent sur…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme",
+     "m": 346,
+     "ia": 86,
+     "d": "Pour Gabriel Attal, le tourisme est trop souvent vu comme un secteur…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-empreintes-le-figaro",
+     "m": 475,
+     "ia": 30,
+     "d": "Le principe de l'émission est simple : explorer ce qui a façonné…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-hec-debats-etudiants",
+     "m": 299,
+     "ia": 100,
+     "d": "Il a commencé par un constat. En trente ans, rapportées à la…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe",
+     "m": 237,
+     "ia": 100,
+     "d": "Le constat de départ est simple. Aujourd'hui, ceux qui travaillent paient les…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-ferronnerie-picard-duboscq-gouville",
+     "m": 142,
+     "ia": 0,
+     "d": "Dernière étape de deux jours dans la Manche: la ferronnerie d'art Picard…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-granville-coeur-militants-extreme-gauche",
+     "m": 173,
+     "ia": 7,
+     "d": "Pour clore la première journée de son déplacement dans la Manche, Gabriel…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-manche-made-in-france-souverainete",
+     "m": 448,
+     "ia": 0,
+     "d": "Deux jours dans la Manche, aux côtés des députés Bertrand Sorre et…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/grand-oral-eau-nathalie-coggia-gabriel-attal",
+     "m": 267,
+     "ia": 76,
+     "d": "Mardi 1er décembre, Nathalie Coggia, députée des Français établis hors de France,…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-aktionnaire-programme-economique",
+     "m": 480,
+     "ia": 0,
+     "d": "Pour Gabriel Attal, la France a relancé son économie entre 2017 et…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-justice-violences-sexuelles-enfants",
+     "m": 474,
+     "ia": 95,
+     "d": "La vidéo s'ouvre sur un exemple. Une petite fille est agressée en…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut",
+     "m": 313,
+     "ia": 57,
+     "d": "Ce déplacement prolonge le tour de France que Gabriel Attal mène depuis…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-manche-libre-agriculture-nucleaire",
+     "m": 455,
+     "ia": 30,
+     "d": "Gabriel Attal veut garantir aux agriculteurs un prix qui couvre leurs coûts…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/intelligence-artificielle-gabriel-attal-salaires",
+     "m": 347,
+     "ia": 83,
+     "d": "Le 4 décembre, lors du grand débat présidentiel consacré à l'intelligence artificielle,…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-laicite-loi-1905",
+     "m": 400,
+     "ia": 100,
+     "d": "Quand on parle des valeurs de la France, on cite d'abord la…"
     }
    ]
   },
@@ -505,262 +704,21 @@
    ]
   },
   {
-   "cle": "Attal",
-   "nom": "Gabriel Attal",
-   "site": "attalpresident.fr",
-   "part": 25.2,
-   "bas": 13,
-   "haut": 38,
-   "mots": 10403,
-   "n": 30,
-   "signales": 5,
-   "note": "",
-   "types": [
-    {
-     "nom": "Présentation",
-     "n": 2,
-     "part": 0
-    },
-    {
-     "nom": "Programme",
-     "n": 14,
-     "part": 2
-    },
-    {
-     "nom": "Actualités",
-     "n": 14,
-     "part": 45
-    }
-   ],
-   "extraits": [
-    {
-     "t": "Présentation",
-     "u": "https://attalpresident.fr/gabriel-attal",
-     "m": 447,
-     "ia": 0,
-     "d": "Élu local depuis 2014, député des Hauts-de-Seine et ancien Premier ministre, Gabriel…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://attalpresident.fr/gabriel-attal",
-     "m": 474,
-     "ia": 0,
-     "d": "À l'Assemblée nationale, il choisit de devenir membre de la commission de…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/big-bang-territorial",
-     "m": 293,
-     "ia": 0,
-     "d": "Commune, intercommunalité, département, région : en France, plusieurs collectivités interviennent souvent sur…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes",
-     "m": 310,
-     "ia": 0,
-     "d": "L'envolée des prix du carburant frappe d'abord ceux qui n'ont pas le…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/droit-au-repit",
-     "m": 209,
-     "ia": 0,
-     "d": "La France compte près de deux millions de familles monoparentales. Chaque soir,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/preference-travail-constitution",
-     "m": 214,
-     "ia": 0,
-     "d": "« Accueillir moins pour accueillir mieux. » Un pays libre est un…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/evaluer-licences-masters",
-     "m": 285,
-     "ia": 15,
-     "d": "On a fait croire aux jeunes que le master était le sésame…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/ia-savoirs-fondamentaux",
-     "m": 291,
-     "ia": 0,
-     "d": "Sensibiliser les élèves à l'intelligence artificielle ne suffit plus. La France a…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/bouclier-tarifaire-eau",
-     "m": 224,
-     "ia": 0,
-     "d": "Le prix de l'eau risque d'exploser dans les prochaines années. Aucune famille…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/remplacement-enseignants-absents",
-     "m": 461,
-     "ia": 10,
-     "d": "Un professeur absent qui n'est pas remplacé, c'est une classe qui perd…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/faciliter-donations",
-     "m": 230,
-     "ia": 0,
-     "d": "Un grand-parent peut aujourd'hui donner 31 865 euros à chaque petit-enfant tous…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/france-puissante",
-     "m": 262,
-     "ia": 0,
-     "d": "Il ne peut pas y avoir de « en même temps »…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/responsabilite-deux-parents-mineurs",
-     "m": 236,
-     "ia": 0,
-     "d": "Quand un mineur commet des dégradations, la charge retombe trop souvent sur…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/france-puissante/une-energie-francaise-pour-maitriser",
-     "m": 314,
-     "ia": 0,
-     "d": "Doubler les subventions à la géoénergieDoubler les subventions à la géoénergie, pour…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/urgences/resorber-la-dette-publique",
-     "m": 219,
-     "ia": 0,
-     "d": "Aucune hausse d'impôts pendant 5 ansAucune hausse d'impôts pendant les cinq ans…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/plafond-dix-huit-mois-procedures",
-     "m": 352,
-     "ia": 0,
-     "d": "Un projet peut aujourd'hui rester bloqué des années, de recours en recours.…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme",
-     "m": 484,
-     "ia": 47,
-     "d": "Pour Gabriel Attal, le tourisme est trop souvent vu comme un secteur…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-empreintes-le-figaro",
-     "m": 475,
-     "ia": 30,
-     "d": "Le principe de l'émission est simple : explorer ce qui a façonné…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-hec-debats-etudiants",
-     "m": 348,
-     "ia": 100,
-     "d": "Il a commencé par un constat. En trente ans, rapportées à la…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe",
-     "m": 397,
-     "ia": 80,
-     "d": "Le constat de départ est simple. Aujourd'hui, ceux qui travaillent paient les…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-ferronnerie-picard-duboscq-gouville",
-     "m": 220,
-     "ia": 0,
-     "d": "Dernière étape de deux jours dans la Manche: la ferronnerie d'art Picard…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-granville-coeur-militants-extreme-gauche",
-     "m": 255,
-     "ia": 29,
-     "d": "Pour clore la première journée de son déplacement dans la Manche, Gabriel…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-manche-made-in-france-souverainete",
-     "m": 448,
-     "ia": 0,
-     "d": "Deux jours dans la Manche, aux côtés des députés Bertrand Sorre et…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/grand-oral-eau-nathalie-coggia-gabriel-attal",
-     "m": 267,
-     "ia": 76,
-     "d": "Mardi 1er décembre, Nathalie Coggia, députée des Français établis hors de France,…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-aktionnaire-programme-economique",
-     "m": 480,
-     "ia": 0,
-     "d": "Pour Gabriel Attal, la France a relancé son économie entre 2017 et…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-justice-violences-sexuelles-enfants",
-     "m": 474,
-     "ia": 95,
-     "d": "La vidéo s'ouvre sur un exemple. Une petite fille est agressée en…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut",
-     "m": 443,
-     "ia": 15,
-     "d": "Ce déplacement prolonge le tour de France que Gabriel Attal mène depuis…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-manche-libre-agriculture-nucleaire",
-     "m": 455,
-     "ia": 30,
-     "d": "Gabriel Attal veut garantir aux agriculteurs un prix qui couvre leurs coûts…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/intelligence-artificielle-gabriel-attal-salaires",
-     "m": 436,
-     "ia": 38,
-     "d": "Le 4 décembre, lors du grand débat présidentiel consacré à l'intelligence artificielle,…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-laicite-loi-1905",
-     "m": 400,
-     "ia": 100,
-     "d": "Quand on parle des valeurs de la France, on cite d'abord la…"
-    }
-   ]
-  },
-  {
    "cle": "Dupont-Aignan",
    "nom": "Nicolas Dupont-Aignan",
    "site": "dupontaignan.fr",
-   "part": 12.6,
-   "bas": 5,
-   "haut": 22,
-   "mots": 13162,
+   "part": 12.7,
+   "bas": 4,
+   "haut": 23,
+   "mots": 13064,
    "n": 30,
    "signales": 4,
    "note": "Son site de campagne renvoie au projet de Debout la France. Seules les pages marquées « Projet 2027 » sont comptées.",
    "types": [
     {
      "nom": "Présentation",
-     "n": 1,
-     "part": 0
+     "n": 0,
+     "part": null
     },
     {
      "nom": "Programme",
@@ -769,31 +727,31 @@
     },
     {
      "nom": "Actualités",
-     "n": 4,
-     "part": 16
+     "n": 5,
+     "part": 13
     }
    ],
    "extraits": [
     {
-     "t": "Présentation",
-     "u": "https://www.dupontaignan.fr/",
-     "m": 470,
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+     "m": 494,
      "ia": 0,
-     "d": "Monique, 76 ans, 1 500 € de retraite après une vie de…"
+     "d": "Dans ses « Mémoires d’espoir », le général de Gaulle écrivait :…"
     },
     {
      "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/logement/",
-     "m": 500,
+     "u": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+     "m": 464,
      "ia": 0,
-     "d": "• Entrée en vigueur progressive de la loi Climat et résilience qui…"
+     "d": "La France est une grande nation libre et millénaire. Son peuple s’est…"
     },
     {
      "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/produire-en-france/",
-     "m": 447,
-     "ia": 0,
-     "d": "Après vingt ans de délocalisations successives, notre industrie manufacturière s’est rétrécie, selon…"
+     "u": "https://www.debout-la-france.fr/projet/agriculture/",
+     "m": 494,
+     "ia": 37,
+     "d": "L’agriculture française traverse une période critique. Soumise à une pression constante de…"
     },
     {
      "t": "Programme",
@@ -804,66 +762,10 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/instruction-publique/",
-     "m": 488,
-     "ia": 0,
-     "d": "« Une société qui n’enseigne pas est une société qui ne s’aime…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/handicap/",
-     "m": 488,
-     "ia": 7,
-     "d": "Notre pays compte environ 12 millions de personnes en situation de handicap,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
-     "m": 473,
-     "ia": 0,
-     "d": "Les gouvernements de la présidence Macron n’ont cessé de harceler les automobilistes…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/securite/",
-     "m": 409,
-     "ia": 92,
-     "d": "Jamais l’offensive contre l’ordre public n’a été aussi frontale. En une décennie,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
-     "m": 435,
-     "ia": 28,
-     "d": "L’esprit de la Ve République a été trahi par les partis. Nos…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
-     "m": 463,
-     "ia": 0,
-     "d": "« La France vient du fond des âges. Les siècles l’appellent. Mais…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/economie-travail/",
-     "m": 481,
-     "ia": 0,
-     "d": "La France paie le prix exorbitant de la politique dictée par l’Union…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
-     "m": 494,
-     "ia": 0,
-     "d": "Dans ses « Mémoires d’espoir », le général de Gaulle écrivait :…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
-     "m": 301,
-     "ia": 88,
-     "d": "On entend souvent dire que seule l’Europe peut garantir une vraie souveraineté…"
+     "u": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+     "m": 492,
+     "ia": 19,
+     "d": "La culture n’est pas un luxe, mais une nécessité. La culture n’est…"
     },
     {
      "t": "Programme",
@@ -874,10 +776,59 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
-     "m": 464,
+     "u": "https://www.debout-la-france.fr/projet/economie-travail/",
+     "m": 481,
      "ia": 0,
-     "d": "La France est une grande nation libre et millénaire. Son peuple s’est…"
+     "d": "La France paie le prix exorbitant de la politique dictée par l’Union…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+     "m": 463,
+     "ia": 0,
+     "d": "« La France vient du fond des âges. Les siècles l’appellent. Mais…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/famille/",
+     "m": 485,
+     "ia": 0,
+     "d": "La Déclaration universelle des droits de l’homme affirme dans son article 16…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+     "m": 496,
+     "ia": 0,
+     "d": "Le nombre d’inscrits au registre des Français de l’Étranger au 31 décembre…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/handicap/",
+     "m": 488,
+     "ia": 7,
+     "d": "Notre pays compte environ 12 millions de personnes en situation de handicap,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+     "m": 444,
+     "ia": 0,
+     "d": "La France, ayant renoncé à ses frontières, a aussi renoncé à son…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/instruction-publique/",
+     "m": 488,
+     "ia": 0,
+     "d": "« Une société qui n’enseigne pas est une société qui ne s’aime…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+     "m": 301,
+     "ia": 88,
+     "d": "On entend souvent dire que seule l’Europe peut garantir une vraie souveraineté…"
     },
     {
      "t": "Actualités",
@@ -902,6 +853,13 @@
     },
     {
      "t": "Actualités",
+     "u": "https://www.dupontaignan.fr/",
+     "m": 372,
+     "ia": 0,
+     "d": "Monique, 76 ans, 1 500 € de retraite après une vie de…"
+    },
+    {
+     "t": "Actualités",
      "u": "https://www.dupontaignan.fr/actualite/pour-un-referendum-sur-la-peine-de-mort-pour-les-meurtriers-d-enfants/",
      "m": 309,
      "ia": 82,
@@ -909,45 +867,59 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-     "m": 444,
-     "ia": 0,
-     "d": "La France, ayant renoncé à ses frontières, a aussi renoncé à son…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
-     "m": 496,
-     "ia": 0,
-     "d": "Le nombre d’inscrits au registre des Français de l’Étranger au 31 décembre…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/famille/",
-     "m": 485,
-     "ia": 0,
-     "d": "La Déclaration universelle des droits de l’homme affirme dans son article 16…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/agriculture/",
-     "m": 494,
-     "ia": 37,
-     "d": "L’agriculture française traverse une période critique. Soumise à une pression constante de…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
-     "m": 492,
-     "ia": 19,
-     "d": "La culture n’est pas un luxe, mais une nécessité. La culture n’est…"
-    },
-    {
-     "t": "Programme",
      "u": "https://www.debout-la-france.fr/projet/justice/",
      "m": 497,
      "ia": 67,
      "d": "Depuis plus de vingt ans, l’institution judiciaire française s’enlise dans un double…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/logement/",
+     "m": 500,
+     "ia": 0,
+     "d": "• Entrée en vigueur progressive de la loi Climat et résilience qui…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/produire-en-france/",
+     "m": 447,
+     "ia": 0,
+     "d": "Après vingt ans de délocalisations successives, notre industrie manufacturière s’est rétrécie, selon…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+     "m": 435,
+     "ia": 28,
+     "d": "L’esprit de la Ve République a été trahi par les partis. Nos…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/securite/",
+     "m": 409,
+     "ia": 92,
+     "d": "Jamais l’offensive contre l’ordre public n’a été aussi frontale. En une décennie,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+     "m": 473,
+     "ia": 0,
+     "d": "Les gouvernements de la présidence Macron n’ont cessé de harceler les automobilistes…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+     "m": 485,
+     "ia": 0,
+     "d": "Ce fait divers marque durablement l’opinion publique, entraînant en 1999 une réforme…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/instruction-publique/",
+     "m": 202,
+     "ia": 0,
+     "d": "Recréer les écoles normales d’instituteurs et calquer leur fonctionnement sur celui des…"
     },
     {
      "t": "Programme",
@@ -969,20 +941,6 @@
      "m": 290,
      "ia": 0,
      "d": "Mettre en place un étiquetage obligatoire sur les marchandises pour indiquer précisément…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
-     "m": 485,
-     "ia": 0,
-     "d": "Ce fait divers marque durablement l’opinion publique, entraînant en 1999 une réforme…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.debout-la-france.fr/projet/instruction-publique/",
-     "m": 202,
-     "ia": 0,
-     "d": "Recréer les écoles normales d’instituteurs et calquer leur fonctionnement sur celui des…"
     }
    ]
   },
@@ -991,57 +949,36 @@
    "nom": "Édouard Philippe",
    "site": "edouardphilippe.fr",
    "part": 10.8,
-   "bas": 3,
-   "haut": 21,
-   "mots": 12103,
-   "n": 30,
+   "bas": 2,
+   "haut": 22,
+   "mots": 11283,
+   "n": 28,
    "signales": 3,
    "note": "",
    "types": [
     {
      "nom": "Présentation",
-     "n": 2,
+     "n": 1,
      "part": 0
     },
     {
      "nom": "Programme",
      "n": 14,
-     "part": 1
+     "part": 0
     },
     {
      "nom": "Actualités",
-     "n": 14,
-     "part": 27
+     "n": 13,
+     "part": 28
     }
    ],
    "extraits": [
-    {
-     "t": "Présentation",
-     "u": "https://www.edouardphilippe.fr/a-propos",
-     "m": 475,
-     "ia": 0,
-     "d": "Je suis président du département du Finistère, qui est un département d’un…"
-    },
     {
      "t": "Présentation",
      "u": "https://www.edouardphilippe.fr/edouard-philippe",
      "m": 490,
      "ia": 0,
      "d": "« Je suis Normand, né à Rouen en 1970, de parents professeurs…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.edouardphilippe.fr/programme/sante",
-     "m": 487,
-     "ia": 0,
-     "d": "Édouard Philippe veut faire de la France un pays où l’on vit…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.edouardphilippe.fr/programme/entreprises",
-     "m": 494,
-     "ia": 0,
-     "d": "Édouard Philippe veut libérer nos entreprises du poids des impôts et de…"
     },
     {
      "t": "Programme",
@@ -1052,13 +989,6 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.edouardphilippe.fr/questions-reponses/sante",
-     "m": 493,
-     "ia": 4,
-     "d": "Le jeudi 26 novembre, pour la 3ᵉ édition de la plus grande…"
-    },
-    {
-     "t": "Programme",
      "u": "https://www.edouardphilippe.fr/programme/defense",
      "m": 449,
      "ia": 0,
@@ -1066,10 +996,17 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
-     "m": 416,
+     "u": "https://www.edouardphilippe.fr/programme/ecole",
+     "m": 492,
      "ia": 0,
-     "d": "Faire de la France le leader européen de la puissance de calcul…"
+     "d": "Créer un nouveau statut d’école publique autonome : chaque établissement volontaire sera…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.edouardphilippe.fr/programme/entreprises",
+     "m": 494,
+     "ia": 0,
+     "d": "Édouard Philippe veut libérer nos entreprises du poids des impôts et de…"
     },
     {
      "t": "Programme",
@@ -1080,10 +1017,31 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.edouardphilippe.fr/programme/ecole",
-     "m": 492,
+     "u": "https://www.edouardphilippe.fr/programme/handicap",
+     "m": 431,
      "ia": 0,
-     "d": "Créer un nouveau statut d’école publique autonome : chaque établissement volontaire sera…"
+     "d": "Une solution d’accompagnement pour chaque enfant et chaque adulte, avec une loi…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.edouardphilippe.fr/programme/immigration",
+     "m": 484,
+     "ia": 4,
+     "d": "Édouard Philippe veut que la France reprenne le contrôle de ses frontières,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+     "m": 416,
+     "ia": 0,
+     "d": "Faire de la France le leader européen de la puissance de calcul…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.edouardphilippe.fr/programme/outre-mer",
+     "m": 456,
+     "ia": 0,
+     "d": "Édouard Philippe veut que l’État tienne enfin ses promesses outre-mer : faire…"
     },
     {
      "t": "Programme",
@@ -1101,17 +1059,10 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.edouardphilippe.fr/programme/immigration",
-     "m": 484,
-     "ia": 4,
-     "d": "Édouard Philippe veut que la France reprenne le contrôle de ses frontières,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.edouardphilippe.fr/programme/outre-mer",
-     "m": 456,
+     "u": "https://www.edouardphilippe.fr/programme/sante",
+     "m": 487,
      "ia": 0,
-     "d": "Édouard Philippe veut que l’État tienne enfin ses promesses outre-mer : faire…"
+     "d": "Édouard Philippe veut faire de la France un pays où l’on vit…"
     },
     {
      "t": "Programme",
@@ -1122,15 +1073,15 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.edouardphilippe.fr/programme/handicap",
-     "m": 431,
+     "u": "https://www.edouardphilippe.fr/questions-reponses/sante",
+     "m": 436,
      "ia": 0,
-     "d": "Une solution d’accompagnement pour chaque enfant et chaque adulte, avec une loi…"
+     "d": "Le jeudi 26 novembre, pour la 3ᵉ édition de la plus grande…"
     },
     {
      "t": "Actualités",
      "u": "https://www.edouardphilippe.fr/actualites/le-pari-de-la-verite-nouveau-livre-edouard-philippe",
-     "m": 279,
+     "m": 229,
      "ia": 0,
      "d": "Édouard Philippe publie « Le Pari de la vérité » aux éditions…"
     },
@@ -1168,13 +1119,6 @@
      "m": 217,
      "ia": 0,
      "d": "Édouard Philippe était à Toulouse, le 13 novembre, auprès des agents qui…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.edouardphilippe.fr/actualites/congres-des-maires-edouard-philippe-reunit-les-elus-locaux-pour-une-grande",
-     "m": 238,
-     "ia": 27,
-     "d": "Le mercredi 25 novembre 2026, en marge du 108e Congrès des maires…"
     },
     {
      "t": "Actualités",
@@ -1356,19 +1300,19 @@
    "part": 1.2,
    "bas": 0,
    "haut": 4,
-   "mots": 13408,
+   "mots": 13399,
    "n": 30,
    "signales": 0,
    "note": "Son site de campagne renvoie au programme publié par La France humaniste : les extraits viennent des deux sites.",
    "types": [
     {
      "nom": "Présentation",
-     "n": 2,
-     "part": 0
+     "n": 1,
+     "part": 1
     },
     {
      "nom": "Programme",
-     "n": 14,
+     "n": 15,
      "part": 0
     },
     {
@@ -1386,32 +1330,11 @@
      "d": "Diplomate de formation, écrivain et essayiste, Dominique de Villepin défend une France…"
     },
     {
-     "t": "Présentation",
-     "u": "https://villepin.fr/",
-     "m": 480,
-     "ia": 0,
-     "d": "Après plus d’un mois d’une crise sociale telle que nous n’en avions…"
-    },
-    {
      "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
-     "m": 442,
+     "u": "https://lafrancehumaniste.fr/programme/justice-sociale.html",
+     "m": 474,
      "ia": 0,
-     "d": "La vie chère, c’est un symptôme criant de notre impuissance nationale. Vingt…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html",
-     "m": 495,
-     "ia": 0,
-     "d": "La promesse d’égalité de 1789 n’a pas été tenue. L’universalité de la…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
-     "m": 490,
-     "ia": 0,
-     "d": "Chaque jour en France, l’école, les enseignants, les élèves accomplissent un petit…"
+     "d": "Quatre axes : renforcer la démocratie sociale, rendre sa valeur au travail,…"
     },
     {
      "t": "Programme",
@@ -1422,10 +1345,10 @@
     },
     {
      "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
-     "m": 487,
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+     "m": 442,
      "ia": 0,
-     "d": "Ceci est le premier projet présidentiel de 2027 à essayer de se…"
+     "d": "La vie chère, c’est un symptôme criant de notre impuissance nationale. Vingt…"
     },
     {
      "t": "Programme",
@@ -1436,17 +1359,10 @@
     },
     {
      "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html",
-     "m": 469,
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html",
+     "m": 495,
      "ia": 0,
-     "d": "Nous sommes les héritiers d’un vaste aménagement du territoire par la génération…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
-     "m": 488,
-     "ia": 0,
-     "d": "Première dérive, nous avons basculé dans l’illusion majoritaire. Tout le monde semble…"
+     "d": "La promesse d’égalité de 1789 n’a pas été tenue. L’universalité de la…"
     },
     {
      "t": "Programme",
@@ -1457,17 +1373,17 @@
     },
     {
      "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/justice-sociale.html",
-     "m": 474,
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+     "m": 487,
      "ia": 0,
-     "d": "Quatre axes : renforcer la démocratie sociale, rendre sa valeur au travail,…"
+     "d": "Ceci est le premier projet présidentiel de 2027 à essayer de se…"
     },
     {
      "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
-     "m": 454,
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+     "m": 490,
      "ia": 0,
-     "d": "À force de complexité, d’abandons, de contradictions, l’action de l’État est devenue…"
+     "d": "Chaque jour en France, l’école, les enseignants, les élèves accomplissent un petit…"
     },
     {
      "t": "Programme",
@@ -1478,10 +1394,17 @@
     },
     {
      "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-9.html",
-     "m": 486,
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html",
+     "m": 469,
      "ia": 0,
-     "d": "Les Outre-mer incarnent la singularité de la France. Ils en sont les…"
+     "d": "Nous sommes les héritiers d’un vaste aménagement du territoire par la génération…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
+     "m": 454,
+     "ia": 0,
+     "d": "À force de complexité, d’abandons, de contradictions, l’action de l’État est devenue…"
     },
     {
      "t": "Programme",
@@ -1489,6 +1412,27 @@
      "m": 449,
      "ia": 0,
      "d": "Parler de sécurité et de souveraineté nationale il y a vingt ans,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+     "m": 488,
+     "ia": 0,
+     "d": "Première dérive, nous avons basculé dans l’illusion majoritaire. Tout le monde semble…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-9.html",
+     "m": 486,
+     "ia": 0,
+     "d": "Les Outre-mer incarnent la singularité de la France. Ils en sont les…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://villepin.fr/",
+     "m": 480,
+     "ia": 0,
+     "d": "Après plus d’un mois d’une crise sociale telle que nous n’en avions…"
     },
     {
      "t": "Actualités",
@@ -1582,11 +1526,11 @@
      "d": "D’abord notre impuissance collective. Et derrière elle, une irresponsabilité installée de longue…"
     },
     {
-     "t": "Actualités",
-     "u": "https://lafrancehumaniste.fr/articles/canicule-et-nos-villes.html",
-     "m": 488,
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html",
+     "m": 479,
      "ia": 0,
-     "d": "Nous ne cessons d’être alertés par les scientifiques et désormais nous voyons…"
+     "d": "Le premier legs de la France à l’humanité, ce sont ses découvertes…"
     }
    ]
   },
@@ -1597,19 +1541,19 @@
    "part": 0.0,
    "bas": 0,
    "haut": 0,
-   "mots": 4827,
+   "mots": 4709,
    "n": 13,
    "signales": 0,
    "note": "Site court. Les vidéos et les tracts ne sont pas comptés.",
    "types": [
     {
      "nom": "Présentation",
-     "n": 2,
+     "n": 3,
      "part": 0
     },
     {
      "nom": "Programme",
-     "n": 11,
+     "n": 10,
      "part": 0
     },
     {
@@ -1628,17 +1572,10 @@
     },
     {
      "t": "Présentation",
-     "u": "https://www.nathalie-arthaud.info/",
-     "m": 230,
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-dans-les-entreprises",
+     "m": 317,
      "ia": 0,
-     "d": "Même dans les systèmes prétendument démocratiques, les ouvriers doivent faire grève pour…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir",
-     "m": 479,
-     "ia": 0,
-     "d": "La Fondation pour le logement des défavorisés (anciennement Fondation Abbé-Pierre) dénonce une…"
+     "d": "« Les idées deviennent une force quand les masses s'en emparent. »…"
     },
     {
      "t": "Programme",
@@ -1649,45 +1586,10 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-communisme",
-     "m": 430,
-     "ia": 0,
-     "d": "Le communisme est, au fond, une idée simple : mettre en commun…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-dans-les-entreprises",
-     "m": 317,
-     "ia": 0,
-     "d": "« Les idées deviennent une force quand les masses s'en emparent. »…"
-    },
-    {
-     "t": "Programme",
      "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/libre-echange-protectionnisme-deux-politiques-bourgeoisie-165657",
      "m": 344,
      "ia": 0,
      "d": "Les capitalistes sont partisans du libre-échange quand ils sont en position de…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-internationalisme",
-     "m": 270,
-     "ia": 0,
-     "d": "Lutte Ouvrière se revendique de l’internationalisme. Le capitalisme s’est développé à l’échelle…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-classe-ouvriere",
-     "m": 465,
-     "ia": 0,
-     "d": "Ces dernières années, le discours dominant, celui des médias et de nombreux…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-renverser-le-capitalisme",
-     "m": 449,
-     "ia": 0,
-     "d": "Le capitalisme est un régime économique dans lequel les capitaux (usines, banques,…"
     },
     {
      "t": "Programme",
@@ -1698,6 +1600,20 @@
     },
     {
      "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-classe-ouvriere",
+     "m": 465,
+     "ia": 0,
+     "d": "Ces dernières années, le discours dominant, celui des médias et de nombreux…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-communisme",
+     "m": 430,
+     "ia": 0,
+     "d": "Le communisme est, au fond, une idée simple : mettre en commun…"
+    },
+    {
+     "t": "Programme",
      "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-feminisme",
      "m": 371,
      "ia": 0,
@@ -1705,10 +1621,38 @@
     },
     {
      "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-internationalisme",
+     "m": 270,
+     "ia": 0,
+     "d": "Lutte Ouvrière se revendique de l’internationalisme. Le capitalisme s’est développé à l’échelle…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir",
+     "m": 479,
+     "ia": 0,
+     "d": "La Fondation pour le logement des défavorisés (anciennement Fondation Abbé-Pierre) dénonce une…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-renverser-le-capitalisme",
+     "m": 449,
+     "ia": 0,
+     "d": "Le capitalisme est un régime économique dans lequel les capitaux (usines, banques,…"
+    },
+    {
+     "t": "Programme",
      "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-feminisme",
      "m": 232,
      "ia": 0,
      "d": "Alors on ne peut séparer le combat féministe de celui pour la…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.nathalie-arthaud.info/",
+     "m": 112,
+     "ia": 0,
+     "d": "Même dans les systèmes prétendument démocratiques, les ouvriers doivent faire grève pour…"
     }
    ]
   },
@@ -1716,10 +1660,10 @@
    "cle": "Glucksmann",
    "nom": "Raphaël Glucksmann",
    "site": "glucks2027.fr",
-   "part": 0.3,
+   "part": 0.0,
    "bas": 0,
-   "haut": 1,
-   "mots": 4163,
+   "haut": 0,
+   "mots": 3955,
    "n": 10,
    "signales": 0,
    "note": "Site court. Tous les textes exploitables ont été mesurés.",
@@ -1727,7 +1671,7 @@
     {
      "nom": "Présentation",
      "n": 1,
-     "part": 3
+     "part": 0
     },
     {
      "nom": "Programme",
@@ -1743,31 +1687,10 @@
    "extraits": [
     {
      "t": "Présentation",
-     "u": "https://glucks2027.fr/bienvenue/",
-     "m": 381,
-     "ia": 3,
-     "d": "Après le formidable et puissant meeting de Paris où Raphaël Glucksmann a…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://glucks2027.fr/revolution-ecologique/souverainete/",
-     "m": 445,
+     "u": "https://glucks2027.fr/",
+     "m": 173,
      "ia": 0,
-     "d": "Chaque année, notre pays dépense plusieurs dizaines de milliards d’euros pour importer…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://glucks2027.fr/revolution-ecologique/portraits/",
-     "m": 432,
-     "ia": 0,
-     "d": "Hier, une maison mal isolée et chauffée au fioul, deux voitures. Les…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://glucks2027.fr/revolution-ecologique/edito/",
-     "m": 489,
-     "ia": 0,
-     "d": "Nous avons vécu un long été de cauchemar, le plus chaud jamais…"
+     "d": "Je prends cette élection avec gravité et responsabilité. Nous devons nous rassembler.…"
     },
     {
      "t": "Programme",
@@ -1778,17 +1701,24 @@
     },
     {
      "t": "Programme",
-     "u": "https://glucks2027.fr/revolution-ecologique/vie-chere/",
-     "m": 358,
-     "ia": 0,
-     "d": "À quoi serviront ces 200 milliards ? D’abord à répondre à ce…"
-    },
-    {
-     "t": "Programme",
      "u": "https://glucks2027.fr/revolution-ecologique/adaptation/",
      "m": 358,
      "ia": 0,
      "d": "Protéger les Françaises et les Français, c’est aussi les protéger du chaos…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://glucks2027.fr/revolution-ecologique/edito/",
+     "m": 489,
+     "ia": 0,
+     "d": "Nous avons vécu un long été de cauchemar, le plus chaud jamais…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://glucks2027.fr/revolution-ecologique/portraits/",
+     "m": 432,
+     "ia": 0,
+     "d": "Hier, une maison mal isolée et chauffée au fioul, deux voitures. Les…"
     },
     {
      "t": "Programme",
@@ -1799,10 +1729,17 @@
     },
     {
      "t": "Programme",
-     "u": "https://glucks2027.fr/revolution-ecologique/edito/",
-     "m": 494,
+     "u": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+     "m": 445,
      "ia": 0,
-     "d": "Nous proposons aux Françaises et aux Français un grand projet de révolution…"
+     "d": "Chaque année, notre pays dépense plusieurs dizaines de milliards d’euros pour importer…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://glucks2027.fr/revolution-ecologique/vie-chere/",
+     "m": 358,
+     "ia": 0,
+     "d": "À quoi serviront ces 200 milliards ? D’abord à répondre à ce…"
     },
     {
      "t": "Programme",
@@ -1810,6 +1747,13 @@
      "m": 367,
      "ia": 0,
      "d": "Par ailleurs, nous défendrons la création d’une taxe sur les superprofits pétroliers…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://glucks2027.fr/revolution-ecologique/edito/",
+     "m": 494,
+     "ia": 0,
+     "d": "Nous proposons aux Françaises et aux Français un grand projet de révolution…"
     }
    ]
   },
@@ -1820,7 +1764,7 @@
    "part": 0.0,
    "bas": 0,
    "haut": 0,
-   "mots": 7735,
+   "mots": 6437,
    "n": 20,
    "signales": 0,
    "note": "Mesure partielle : le site a bloqué la lecture automatique avant la fin. Trois extraits seulement viennent de la présentation et du programme.",
@@ -1852,7 +1796,7 @@
     {
      "t": "Programme",
      "u": "https://melenchon2027.fr/programme/decouvrir/",
-     "m": 364,
+     "m": 164,
      "ia": 0,
      "d": "L'Avenir en commun est le programme de la Nouvelle France. Il a…"
     },
@@ -1866,9 +1810,23 @@
     {
      "t": "Actualités",
      "u": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
-     "m": 474,
+     "m": 364,
      "ia": 0,
-     "d": "Réponse de la France insoumise au manifeste pour garantir le droit à…"
+     "d": "Ce lundi 30 novembre, plus de 130 associations et de 300 scientifiques…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-construire-une-societe-feministe-et-emancipatrice/",
+     "m": 252,
+     "ia": 0,
+     "d": "Ce mercredi 25 novembre, à l’occasion de la Journée internationale pour l’élimination…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-redonner-a-la-mer-le-gout-du-futur/",
+     "m": 148,
+     "ia": 0,
+     "d": "Ce mercredi 25 novembre, la France insoumise présente son plan pour redonner…"
     },
     {
      "t": "Actualités",
@@ -1879,78 +1837,64 @@
     },
     {
      "t": "Actualités",
-     "u": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-redonner-a-la-mer-le-gout-du-futur/",
-     "m": 257,
-     "ia": 0,
-     "d": "La France insoumise publie son plan pour redonner à la mer le…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-construire-une-societe-feministe-et-emancipatrice/",
-     "m": 359,
-     "ia": 0,
-     "d": "La France insoumise publie son plan pour construire une société féministe et…"
-    },
-    {
-     "t": "Actualités",
      "u": "https://melenchon2027.fr/communique/plan-enfance/",
-     "m": 304,
+     "m": 198,
      "ia": 0,
-     "d": "La France insoumise publie son plan pour garantir les droits des enfants…"
+     "d": "Ce jeudi 19 novembre, la France insoumise présente son plan pour construire…"
     },
     {
      "t": "Actualités",
      "u": "https://melenchon2027.fr/communique/plan-automobile/",
-     "m": 398,
+     "m": 342,
      "ia": 0,
      "d": "Ce mercredi 14 octobre, la France insoumise présente son plan d’investissement productif…"
     },
     {
      "t": "Actualités",
-     "u": "https://melenchon2027.fr/communique/plan-pauvrete/",
-     "m": 279,
-     "ia": 0,
-     "d": "Ce lundi 16 novembre, la France insoumise présente son plan pour répondre…"
-    },
-    {
-     "t": "Actualités",
      "u": "https://melenchon2027.fr/actualites/communique/plan-textile/",
-     "m": 430,
+     "m": 374,
      "ia": 0,
      "d": "Ce vendredi 13 novembre, la France insoumise présente son plan d’investissement productif…"
     },
     {
      "t": "Actualités",
-     "u": "https://melenchon2027.fr/communiques/plan-sante/",
-     "m": 304,
+     "u": "https://melenchon2027.fr/communique/plan-pauvrete/",
+     "m": 195,
      "ia": 0,
-     "d": "La France insoumise publie son plan pour reconstruire notre système de santé…"
+     "d": "Ce lundi 16 novembre, la France insoumise présente son plan pour répondre…"
     },
     {
      "t": "Actualités",
      "u": "https://melenchon2027.fr/communiques/plan-esr/",
-     "m": 437,
+     "m": 326,
      "ia": 0,
-     "d": "La France insoumise publie son plan pour refonder l’enseignement supérieur, la recherche…"
+     "d": "Ce lundi 26 octobre, la France insoumise présente son plan thématique consacré…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://melenchon2027.fr/communiques/plan-sante/",
+     "m": 191,
+     "ia": 0,
+     "d": "Dans notre pays le nombre de cancers diagnostiqués depuis les années 1990…"
     },
     {
      "t": "Actualités",
      "u": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
-     "m": 423,
+     "m": 339,
      "ia": 0,
-     "d": "Protéger les consommateurs, et en priorité les enfants, en rendant le Nutri-Score…"
+     "d": "Nous souhaitons rendre le Nutri-Score obligatoire pour en finir avec la désinformation…"
     },
     {
      "t": "Actualités",
      "u": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
-     "m": 389,
+     "m": 339,
      "ia": 0,
      "d": "Nous souhaitons proposer aux agriculteurs des contrats de transition agroécologique sur plusieurs…"
     },
     {
      "t": "Actualités",
      "u": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
-     "m": 417,
+     "m": 361,
      "ia": 0,
      "d": "Pour protéger les écosystèmes marins, nous interdirons les pratiques de pêche destructrices…"
     },
@@ -1978,7 +1922,7 @@
     {
      "t": "Actualités",
      "u": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
-     "m": 216,
+     "m": 160,
      "ia": 0,
      "d": "Terra Nova s’emploie à dénigrer un programme énergétique ambitieux, à la hauteur…"
     }
