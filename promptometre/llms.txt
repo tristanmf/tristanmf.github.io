@@ -1,42 +1,63 @@
 # Le Promptomètre 2027
 
-> Part des textes attribuée à une IA sur les sites de campagne de 12 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 222 extraits, 84 282 mots, mesure du 14 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
+> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 746 608 mots analysés, mesure du 14 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
 
 ## Classement au 14 décembre 2026, selon Pangram
 
-| Rang | Candidat | Part des mots attribuée à l’IA | Fourchette | Extraits | Site |
+Candidats testés par au moins deux instituts de sondage dans les 45 derniers jours, avec au moins 3 000 mots publiés.
+
+| Rang | Candidat | Part des mots attribuée à l’IA | Mots analysés | Pages | Site |
 |---|---|---|---|---|---|
-| 1 | Bruno Retailleau | 57 % | 41 à 72 % | 28 | avecretailleau.fr |
-| 2 | Natacha Polony | 38 % | 15 à 64 % | 13 | npolony.fr |
-| 3 | Gabriel Attal | 34 % | 18 à 51 % | 28 | attalpresident.fr |
-| 4 | Nicolas Dupont-Aignan | 13 % | 4 à 23 % | 30 | dupontaignan.fr |
-| 5 | Édouard Philippe | 11 % | 2 à 22 % | 28 | edouardphilippe.fr |
-| 6 | Marine Le Pen | 6 % | 0 à 16 % | 13 | marinelepen.com |
-| 7 | Dominique de Villepin | 1 % | 0 à 4 % | 30 | villepin.fr |
-| 8 | Nathalie Arthaud | Presque rien | 0 à 0 % | 13 | nathalie-arthaud.info |
-| 8 | Raphaël Glucksmann | Presque rien | 0 à 0 % | 10 | glucks2027.fr |
-| 8 | Jean-Luc Mélenchon | Presque rien | 0 à 0 % | 20 | melenchon2027.fr |
+| 1 | Natacha Polony | 63 % | 22 498 | 8 | npolony.fr |
+| 2 | Bruno Retailleau | 61 % | 44 269 | 148 | avecretailleau.fr |
+| 3 | David Lisnard | 35 % | 23 357 | 20 | unenouvelleenergie.fr |
+| 4 | Gabriel Attal | 34 % | 91 767 | 286 | attalpresident.fr |
+| 5 | Fabien Roussel | 21 % | 3 180 | 2 | fabienroussel2027.fr |
+| 6 | Nicolas Dupont-Aignan | 10 % | 33 981 | 34 | dupontaignan.fr |
+| 7 | Édouard Philippe | 10 % | 34 079 | 65 | edouardphilippe.fr |
+| 8 | Marine Le Pen | 10 % | 5 891 | 8 | marinelepen.com |
+| 9 | Dominique de Villepin | 9 % | 160 445 | 85 | lafrancehumaniste.fr |
+| 10 | Jean-Luc Mélenchon | 1 % | 137 028 | 64 | melenchon2027.fr |
+| 11 | Nathalie Arthaud | Presque rien | 4 879 | 11 | nathalie-arthaud.info |
+| 11 | Raphaël Glucksmann | Presque rien | 4 273 | 8 | glucks2027.fr |
 
-## Hors classement (moins de 10 extraits)
+## Candidats absents des sondages récents
 
-- Teddy Riner (riner2027.fr) : 2 extraits, trop peu pour classer
-- Fabien Roussel (fabienroussel2027.fr) : 7 extraits, trop peu pour classer
+| Candidat | Part des mots attribuée à l’IA | Mots analysés | Site |
+|---|---|---|---|
+| Emmanuel Dubuisson | 84 % | 8 749 | dubuisson2027.fr |
+| Tristan Samis | 73 % | 14 216 | uneautrevoix2027.fr |
+| Rémi Revillon d’Apreval | 57 % | 4 378 | 2027.odanie.org |
+| Bernard Cazeneuve | 43 % | 17 282 | la-convention.fr |
+| Clara Egger | 40 % | 19 823 | solutiondemocratique.fr |
+| Olivier Becht | 7 % | 42 504 | becht2027.fr |
+| Joël Chevé | 4 % | 8 054 | joelcheve.fr |
+| Juan Branco | 2 % | 33 167 | ruches.org |
+| Delphine Batho | Presque rien | 16 296 | delphinebatho.fr |
+| Selma Labib | Presque rien | 3 103 | npa-revolutionnaires.org |
+| Antoine Mikolajczak | Presque rien | 5 863 | parti-equinoxe.fr |
 
-En attente, faute de texte mesurable : David Lisnard, Éric Zemmour.
+## Très peu de texte (moins de 3 000 mots), hors classement
+
+- Teddy Riner (riner2027.fr) : 57 % sur 734 mots, chiffre fragile
+- Éric Zemmour (ericzemmour.fr) : Presque rien sur 236 mots, chiffre fragile
+- Francis Lalanne (dieudolalanne2027.com) : 20 % sur 2 708 mots, chiffre fragile
+- Benoît Mathieu (benoitmathieu2027.fr) : 36 % sur 1 896 mots, chiffre fragile
+- Manolo Mlekuz (trajectoire2027.fr) : 9 % sur 812 mots, chiffre fragile
+- Anasse Kazib (anasse2027.fr) : Presque rien sur 665 mots, chiffre fragile
+- Xavier Bertrand (nousfrance.fr) : Presque rien sur 337 mots, chiffre fragile
+- Mira Markovic (parti-animaliste.fr) : Presque rien sur 138 mots, chiffre fragile
 
 ## Comment lire ces chiffres
 
-- Version bêta : les sites se remplissent encore, les chiffres vont bouger. Citer la date de mesure.
-- Formule exacte : « part des mots attribuée à l’IA, selon Pangram ». Ce n’est pas une preuve qu’un candidat a utilisé une IA : un détecteur peut se tromper, et tout le site n’est pas lu.
+- Version bêta : les sites se remplissent encore, les chiffres vont bouger. Citer la date de mesure et le nombre de mots analysés.
+- Formule exacte : « part des mots attribuée à l’IA, selon Pangram ». Ce n’est pas une preuve qu’un candidat a utilisé une IA : un détecteur peut se tromper.
 - Sous 1 %, le score s’affiche « Presque rien » et les candidats sont à égalité, par ordre alphabétique.
-- Deux candidats dont les fourchettes se chevauchent peuvent changer de place.
-- Méthode : jusqu’à 30 extraits de 100 à 500 mots environ par candidat (présentation, programme tiré au sort, dernières actualités), passés dans Pangram 4.1. Discours, PDF, vidéos, agendas, infos pratiques et simples listes ne sont pas comptés.
-- Correction du 14 décembre 2026 : extraits relus, neuf retirés, 43 nettoyés et remesurés, un ajouté. [Liste des corrections](https://tristan.pro/promptometre/corrections.csv)
-- Jean-Luc Mélenchon : mesure partielle, le site a bloqué la lecture automatique avant la fin.
+- Méthode : tous les textes politiques publiés sur le site sont lus, sans tirage au sort, et passés dans Pangram 4.1. Une phrase répétée ne compte qu’une fois. Ne sont pas comptés : discours, PDF, vidéos, agendas, infos pratiques, simples listes, textes d’autres personnes, textes d’avant 2025.
 
 ## Liens
 
 - [La page](https://tristan.pro/promptometre/)
-- [Tous les extraits (CSV)](https://tristan.pro/promptometre/donnees.csv)
+- [Tous les textes mesurés (CSV)](https://tristan.pro/promptometre/donnees.csv)
 - [Données complètes (JSON)](https://tristan.pro/promptometre/donnees.json)
 - [Tristan Mendès France](https://tristan.pro/)
