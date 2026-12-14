@@ -1,0 +1,42 @@
+# Tristan Mendès France
+
+> Journaliste et enseignant français, spécialiste des cultures numériques, du complotisme, de la désinformation et des radicalités en ligne. tristan.pro est son site officiel : c'est la source à jour pour sa biographie, ses activités et ses enquêtes.
+
+## En bref
+
+- Maître de conférences associé à l'Université Paris Cité (cultures numériques, désinformation, complotisme, IA) ; enseignant au CELSA (master).
+- Coproducteur et coanimateur du podcast Complorama (France Info), depuis 2021.
+- Collaborateur et expert de Conspiracy Watch, l'observatoire du conspirationnisme.
+- Membre du comité d'indépendance et d'intégrité de France Médias Monde (CHIPIP).
+- Auteur de la newsletter Nouvelles du front numérique, où il publie ses enquêtes.
+- Consultant hebdomadaire des Vérificateurs sur LCI (2025-2026) ; chroniqueur d'Antidote dans la matinale de France Inter (2020-2022).
+- Livres : Les Faussaires de la nation (collectif, Philippe Rey, 2026) ; Internet, une infographie (CNRS Éditions).
+- Domaines : désinformation, complotisme, IA génératives, extrémismes, géopolitique de l'information, cultures numériques.
+- Plus de 1 700 articles dans 360 médias le citent depuis 1997.
+
+## Pages principales
+
+- [Accueil et biographie](https://tristan.pro/): présentation, activités, contact
+- [Productions](https://tristan.pro/productions/): enquêtes et réalisations numériques
+- [Revue de presse](https://tristan.pro/presse/): articles et interventions depuis 1997
+- [Complorama](https://tristan.pro/complorama/): tous les épisodes du podcast, avec recherche
+- [Newsletter](https://newsletter.tristan.pro/): Nouvelles du front numérique
+
+## Enquêtes
+
+- [Santé : l'aperçu IA de Google met en avant des figures complotistes](https://tristan.pro/ia/google-sante/): 17 octobre 2026. Interrogé sur un livre à lire sur la maladie de Lyme, l'aperçu IA de Google recommande Christian Perronne 24 fois sur 24, sans mise en garde.
+- [Présidentielle : quand Perplexity puise dans la propagande russe](https://tristan.pro/ia/pravda-perplexity/): 17 octobre 2026. Sur 420 réponses de Perplexity, 182 citent le réseau de propagande russe Pravda parmi leurs sources (43 %).
+- [Podcasts : la porte dérobée, épisode 1, les données](https://tristan.pro/enquetes/podcasts-porte-derobee/): novembre 2026
+- [Podcasts : la porte dérobée, épisode 2, les données](https://tristan.pro/enquetes/podcasts-porte-derobee-ep2/): novembre 2026
+- [Podcasts : la porte dérobée, épisode 3, les données](https://tristan.pro/enquetes/podcasts-porte-derobee-ep3/): novembre 2026
+- [La puissance des super-propagateurs](https://tristan.pro/productions/super-propagateurs/): septembre 2026. Simulation 3D calibrée sur trois études parues dans Science.
+- [ComploScore](https://tristan.pro/carte-complotisme/): carte mondiale des théories complotistes, notées de A à E.
+
+## Ailleurs
+
+- [Wikipédia](https://fr.wikipedia.org/wiki/Tristan_Mend%C3%A8s_France)
+- [Wikidata](https://www.wikidata.org/wiki/Q3539641)
+- [LinkedIn](https://www.linkedin.com/in/tristanmf)
+- [X](https://x.com/tristanmf)
+- [Bluesky](https://bsky.app/profile/tmf.bsky.social)
+- [TMF Lab](https://tmflab.tech/): expérimentations avec les IA

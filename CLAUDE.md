@@ -704,16 +704,23 @@ pour Google et les assistants d'IA). Relevé de tristan.pro fait le même jour.
 - `robots.txt` minimal (tout autorisé, aucun robot d'IA nommé) ; `sitemap.xml` de 6 adresses
   seulement (manquent notamment `presse/`, `enquetes/`, `donnees/`, `newsletter/`, les articles).
 
-**À faire, par ordre d'intérêt (rien n'est lancé, accord de Tristan requis)**
-- [ ] Ajouter dans `index.html` un contenu texte lisible sans JavaScript (`<noscript>` ou HTML
-      statique remplacé au chargement) : qui est Tristan, ses activités, ses dernières enquêtes, avec liens.
-- [ ] Ajouter Wikipédia dans `sameAs`.
-- [ ] Créer `llms.txt` : présentation, activités, enquêtes et chiffres marquants, liens vers les pages ;
-      lien `alternate` dans `index.html`.
-- [ ] Compléter `sitemap.xml` (toutes les pages publiques, `lastmod`) et nommer les robots d'IA dans
-      `robots.txt`.
-- [ ] Pour les articles `ia/…` : JSON-LD `Article` (auteur, dates, image) et, quand l'article vérifie
-      une affirmation, `ClaimReview`.
+**Fait le 14 décembre 2026 (branche `claude/geo-referencement-ia`)**
+- **Texte de secours `#statique`** dans `index.html`, à l'intérieur de `#root`, entre les repères
+  `<!-- statique:debut -->` et `<!-- statique:fin -->` : biographie, enquêtes, antenne, cours, liens.
+  Les robots sans JavaScript le lisent ; React le remplace au montage. La classe `js` posée sur
+  `<html>` le masque (`visibility:hidden`) le temps du chargement, pour éviter un éclair de texte brut.
+  **Ce texte doit dire la même chose que la page** : le mettre à jour quand une activité change
+  (et `llms.txt` avec). Ne pas retirer les repères : `scripts/build-jsx.mjs` s'en sert.
+- **Coquilles** (`PAGES` de `build-jsx.mjs`) : chaque page reçoit son propre texte de secours (titre,
+  résumé, champ `statique`, date) et sa propre fiche JSON-LD (`Article` si `ogType: 'article'` et
+  `date`, sinon `WebPage`). Pour un nouvel article : renseigner `date` et `statique`.
+- **JSON-LD de l'accueil** : `@graph` `WebSite` + `ProfilePage` + `Person`
+  (`@id` `https://tristan.pro/#tristan-mendes-france`), `sameAs` avec Wikipédia FR/EN, Wikidata
+  (Q3539641), VIAF, ISNI, BnF, Library of Congress. `dateModified` à tenir à jour à la main.
+- **`llms.txt`** à la racine (lien `alternate` dans chaque page), **`robots.txt`** qui nomme les
+  robots d'IA, **`sitemap.xml`** à 11 adresses (à compléter à chaque nouvelle page).
+- Reste possible : pré-rendu complet du texte des articles `ia/…` (aujourd'hui : titre, résumé et
+  liens vers les données seulement) ; `ClaimReview` quand un article vérifie une affirmation.
 
 ## Décisions prises (et pourquoi) — ne pas rouvrir sans raison
 
