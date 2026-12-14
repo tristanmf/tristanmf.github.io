@@ -5,7 +5,7 @@ import json,sys,csv,html,pathlib,random
 R=json.load(open(sys.argv[1])); RACINE=pathlib.Path(__file__).resolve().parents[2]; OUT=RACINE/"promptometre"; e=html.escape
 DATE="14 décembre 2026"; MIN=10
 NOM={"Retailleau":("Bruno Retailleau","avecretailleau.fr"),"Polony":("Natacha Polony","npolony.fr"),"Attal":("Gabriel Attal","attalpresident.fr"),"Philippe":("Édouard Philippe",""),"Glucksmann":("Raphaël Glucksmann","glucks2027.fr"),"Mélenchon":("Jean-Luc Mélenchon","melenchon2027.fr"),"Dupont-Aignan":("Nicolas Dupont-Aignan","dupontaignan.fr"),"Arthaud":("Nathalie Arthaud","nathalie-arthaud.info")}
-NOTE={"Mélenchon":"Mesure partielle : le site a bloqué la lecture automatique avant la fin. Trois extraits seulement viennent de la présentation et du programme.","Polony":"Site entièrement mesuré : il compte peu de pages.","Glucksmann":"Site entièrement mesuré : il compte peu de pages.","Retailleau":"Six extraits d’actualités seulement étaient disponibles. Le programme complète.","Dupont-Aignan":"Cinq extraits utilisables seulement, dont un signalé.","Arthaud":"Deux extraits utilisables seulement."}
+NOTE={"Mélenchon":"Mesure partielle : le site a bloqué la lecture automatique avant la fin. Trois extraits seulement viennent de la présentation et du programme.","Polony":"Site court. Tous les textes exploitables de présentation, de programme et d’actualités ont été mesurés, sauf la page « État de la France », faite surtout de chiffres. L’accueil, les vidéos, la presse, les soutiens et le cahier participatif ne sont pas comptés.","Glucksmann":"Site court. Tous les textes exploitables ont été mesurés.","Retailleau":"Six extraits d’actualités seulement étaient disponibles. Le programme complète.","Dupont-Aignan":"Cinq extraits utilisables seulement, dont un signalé.","Arthaud":"Deux extraits utilisables seulement."}
 CAT={"presentation":"Présentation","programme":"Programme","actualite":"Actualités"}
 def part(L): 
     m=sum(r["mots"] for r in L); return sum(r["mots"]*r["ia"] for r in L)/m if m else None
@@ -20,7 +20,7 @@ C.sort(key=lambda c:-c["part"]); K=[c for c in C if c["n"]>=MIN]; H=[c for c in 
 def lab(p): return "Rien détecté" if p==0 else "moins de 1 %" if p<1 else f"{round(p)} %"
 nb=lambda n:f"{n:,}".replace(","," ")
 def ligne(c,i): return f'''<li><button class="rang" type="button" data-c="{e(c['cle'])}" aria-pressed="false" style="--p:{c['part']};--i:{i}">
-<span class="num">{i+1}</span><span class="qui"><b>{e(c['nom'])}</b><small>{c['signales']} extrait{'s' if c['signales']>1 else ''} signalé{'s' if c['signales']>1 else ''} sur {c['n']} · {nb(c['mots'])} mots mesurés{' · mesure partielle' if c['cle']=='Mélenchon' else ''}</small></span>
+<span class="num">{i+1}</span><span class="qui"><b>{e(c['nom'])}</b><small>{c['signales']} extrait{'s' if c['signales']>1 else ''} signalé{'s' if c['signales']>1 else ''} sur {c['n']} · {nb(c['mots'])} mots mesurés{' · mesure partielle' if c['cle']=='Mélenchon' else ' · site court' if c['n']<20 else ''}</small></span>
 <span class="val{' txt' if c['part']<1 else ''}">{lab(c['part'])}</span><span class="piste"><i></i></span></button></li>'''
 tot_m=sum(c["mots"] for c in C); tot_n=sum(c["n"] for c in C)
 sub={"@@LIGNES@@":"\n".join(ligne(c,i) for i,c in enumerate(K)),"@@HORS@@":"\n".join(f'<li><b>{e(c["nom"])}</b><span>{e(c["site"])}</span><p>{e(c["note"])} Trop peu pour classer.</p></li>' for c in H),

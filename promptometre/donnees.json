@@ -253,7 +253,7 @@
    "mots": 6684,
    "n": 15,
    "signales": 5,
-   "note": "Site entièrement mesuré : il compte peu de pages.",
+   "note": "Site court. Tous les textes exploitables de présentation, de programme et d’actualités ont été mesurés, sauf la page « État de la France », faite surtout de chiffres. L’accueil, les vidéos, la presse, les soutiens et le cahier participatif ne sont pas comptés.",
    "types": [
     {
      "nom": "Présentation",
@@ -937,7 +937,7 @@
    "mots": 4163,
    "n": 10,
    "signales": 0,
-   "note": "Site entièrement mesuré : il compte peu de pages.",
+   "note": "Site court. Tous les textes exploitables ont été mesurés.",
    "types": [
     {
      "nom": "Présentation",
