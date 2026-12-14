@@ -144,7 +144,7 @@
       "modele": "promptometre",
       "titre": "Le Promptomètre",
       "annee": "2027",
-      "lignes": ["Quelle part des textes", "des sites de campagne", "a été rédigée par une IA ?"],
+      "lignes": ["Quelle part des textes", "des sites de campagne", "aurait été rédigée par une IA ?"],
       "etiquette": "#Promptomètre",
       "pied": "tristan.pro",
       "_cible": "tristan.pro/promptometre/ ; colonnes décoratives, sans score : les réseaux gardent l'image en cache, les chiffres bougent"
