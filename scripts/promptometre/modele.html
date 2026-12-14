@@ -59,6 +59,7 @@ ol.class{list-style:none;margin:0;padding:0}.rang{display:grid;grid-template-col
 details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.tab{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--trait);vertical-align:top}td.n,th.n{text-align:right;white-space:nowrap}
 .listes{display:grid;grid-template-columns:1fr 1fr;gap:40px}.listes ul{list-style:none;margin:0;padding:0}.listes li{border-top:1px solid var(--trait);padding:14px 0}.listes li span{color:var(--gris);margin-left:10px;font-size:16px}.listes li p{margin:4px 0 0;color:var(--gris);font-size:16px}
 .meth{max-width:44em}.meth p{margin:0 0 16px}.liens{display:flex;flex-wrap:wrap;gap:10px 24px}
+.cafe{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin:0 0 40px}.cafe p{margin:0;color:var(--gris)}.cafe a{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 18px;border:1.5px solid var(--j);border-radius:8px;color:var(--j);font-weight:600;text-decoration:none}.cafe a:hover{background:var(--j);color:var(--creux)}
 .bas{border-top:1px solid var(--trait);padding-top:18px;padding-bottom:30px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;font-size:15px;color:var(--gris)}.bas p{margin:0}
 @media(max-width:940px){.beta{right:-1.75em;bottom:.1em}.an{display:block;margin-bottom:26px}.an strong{display:block;font-size:25.5vw;margin-bottom:14px}}
 @media(max-width:800px){.cols,.listes{grid-template-columns:1fr}.rang{grid-template-columns:26px 1fr auto;padding:14px 4px}.qui b{font-size:19px}.val{font-size:22px}#detail{padding:22px 16px;margin-left:-8px;margin-right:-8px}section{margin-bottom:54px}.leg{margin-bottom:48px}.col .nom{font-size:13px}}
@@ -90,6 +91,7 @@ details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.ta
 <p>Les pages de discours, les documents PDF, les vidéos et les listes de chiffres ne sont pas comptés.</p>
 <h3>Les données</h3><p class="liens"><a href="donnees.csv" download>Tous les extraits (CSV)</a><a href="donnees.json" download>Données complètes (JSON)</a></p>
 <h3>Vous êtes dans une équipe de campagne ?</h3><p>Votre site a changé ? <a href="/#contact" data-mail>Écrivez-moi</a>, je referai la mesure.</p></section>
+<aside class="cafe"><p>Les mesures sont à mes frais. Pour soutenir le projet :</p><a href="https://ko-fi.com/tristanmf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5v3M12.5 2.5v3"/></svg>Offrir un café</a></aside>
 </main>
 <footer class="bas"><p>Le Promptomètre, un projet de <a href="/">Tristan Mendès France</a></p><p><a href="/#contact" data-mail>Parlons-en</a></p></footer>
 <script id="d" type="application/json">@@JSON@@</script>
