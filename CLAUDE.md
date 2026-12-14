@@ -676,6 +676,52 @@ de l'accueil (7 icônes, réduites à 40 px sous `sm` pour tenir sur une ligne e
 juste avant « Parlons-en » sur l'accueil, lien « Newsletter » dans le pied de page de toutes les pages.
 Les articles et /productions/ gardent `SuivreSoutenir` (Substack + Ko-fi).
 
+## Référencement Google et IA : leçons du 5 décembre 2026
+
+Leçons tirées de l'analyse de conspiracydebunk.info (site qui attaque Conspiracy Watch, très optimisé
+pour Google et les assistants d'IA). Relevé de tristan.pro fait le même jour.
+
+**Ce que fait ce site, et qui marche**
+- Un `llms.txt` à la racine : résumé en Markdown pour les assistants d'IA, avec ses « chiffres clés »
+  tout en haut, et un lien `<link rel="alternate" type="text/plain" href="/llms.txt">` dans chaque page.
+- Une version Markdown de chaque page (`…/index.md`), facile à lire pour une IA.
+- Un `robots.txt` qui invite nommément les robots d'IA (GPTBot, OAI-SearchBot, ClaudeBot,
+  Claude-SearchBot, PerplexityBot, Google-Extended, Applebot-Extended, MistralAI-User…).
+- Des données structurées par page (`ClaimReview` sur chaque vérification, `BreadcrumbList`),
+  un auteur `Person` relié à son site.
+- Des milliers de pages titrées au nom de personnalités : il occupe les recherches « <nom> +
+  Conspiracy Watch ». `sitemap.xml` complet, daté du jour.
+
+**État de tristan.pro au 5 décembre 2026**
+- Bien : titre, description, canonique, Open Graph et carte X soignés ; JSON-LD `Person` complet
+  (`jobTitle`, `knowsAbout`, `affiliation`, `sameAs`).
+- **Point faible principal : l'accueil n'affiche aucun texte sans JavaScript** (contenu rendu par
+  `app.js`). La plupart des robots d'IA ne lancent pas JavaScript : ils ne voient que les balises
+  `<meta>`. Pour eux, la page est vide.
+- `sameAs` ne contient pas la page Wikipédia (`https://fr.wikipedia.org/wiki/Tristan_Mend%C3%A8s_France`),
+  le lien le plus utile pour que Google et les IA reconnaissent la personne.
+- Pas de `llms.txt`, pas de version Markdown.
+- `robots.txt` minimal (tout autorisé, aucun robot d'IA nommé) ; `sitemap.xml` de 6 adresses
+  seulement (manquent notamment `presse/`, `enquetes/`, `donnees/`, `newsletter/`, les articles).
+
+**Fait le 14 décembre 2026 (branche `claude/geo-referencement-ia`)**
+- **Texte de secours `#statique`** dans `index.html`, à l'intérieur de `#root`, entre les repères
+  `<!-- statique:debut -->` et `<!-- statique:fin -->` : biographie, enquêtes, antenne, cours, liens.
+  Les robots sans JavaScript le lisent ; React le remplace au montage. La classe `js` posée sur
+  `<html>` le masque (`visibility:hidden`) le temps du chargement, pour éviter un éclair de texte brut.
+  **Ce texte doit dire la même chose que la page** : le mettre à jour quand une activité change
+  (et `llms.txt` avec). Ne pas retirer les repères : `scripts/build-jsx.mjs` s'en sert.
+- **Coquilles** (`PAGES` de `build-jsx.mjs`) : chaque page reçoit son propre texte de secours (titre,
+  résumé, champ `statique`, date) et sa propre fiche JSON-LD (`Article` si `ogType: 'article'` et
+  `date`, sinon `WebPage`). Pour un nouvel article : renseigner `date` et `statique`.
+- **JSON-LD de l'accueil** : `@graph` `WebSite` + `ProfilePage` + `Person`
+  (`@id` `https://tristan.pro/#tristan-mendes-france`), `sameAs` avec Wikipédia FR/EN, Wikidata
+  (Q3539641), VIAF, ISNI, BnF, Library of Congress. `dateModified` à tenir à jour à la main.
+- **`llms.txt`** à la racine (lien `alternate` dans chaque page), **`robots.txt`** qui nomme les
+  robots d'IA, **`sitemap.xml`** à 11 adresses (à compléter à chaque nouvelle page).
+- Reste possible : pré-rendu complet du texte des articles `ia/…` (aujourd'hui : titre, résumé et
+  liens vers les données seulement) ; `ClaimReview` quand un article vérifie une affirmation.
+
 ## Décisions prises (et pourquoi) — ne pas rouvrir sans raison
 
 **Contact**

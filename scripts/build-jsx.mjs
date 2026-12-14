@@ -70,6 +70,7 @@ const PAGES = [
     url: 'https://tristan.pro/presse/',
     image: 'https://tristan.pro/apercus/presse.jpg',
     imageAlt: 'Revue de presse de Tristan Mendès France : 1 700+ articles depuis 1997',
+    statique: `<p>Les articles qui citent Tristan Mendès France depuis 1997 (presse nationale, régionale, étrangère, agences et web) et ses interventions radio, télé et podcast : plus de 1 700 articles dans 360 médias.</p>`,
   },
   {
     out: 'productions/index.html',
@@ -80,6 +81,13 @@ const PAGES = [
     url: 'https://tristan.pro/productions/',
     image: 'https://tristan.pro/apercus/productions.jpg',
     imageAlt: 'Productions de Tristan Mendès France : enquêtes, essais et expérimentations',
+    statique: `<ul>
+<li><a href="/ia/google-sante/">Santé : l'aperçu IA de Google met en avant des figures complotistes</a> (17 octobre 2026)</li>
+<li><a href="/ia/pravda-perplexity/">Présidentielle : quand Perplexity puise dans la propagande russe</a> (17 octobre 2026)</li>
+<li><a href="/productions/super-propagateurs/">La puissance des super-propagateurs</a> (septembre 2026)</li>
+<li><a href="/carte-complotisme/">ComploScore</a>, la carte mondiale des théories complotistes (mars 2026)</li>
+<li><a href="https://tmflab.tech/">TMF Lab</a>, le laboratoire</li>
+</ul>`,
   },
   {
     out: 'ia/pravda-perplexity/index.html',
@@ -91,6 +99,8 @@ const PAGES = [
     ogType: 'article',
     image: 'https://tristan.pro/ia/pravda-perplexity/apercu.jpg',
     imageAlt: 'Présidentielle : quand Perplexity puise dans la propagande russe pour présenter les candidats. 43 % des 420 réponses citent le réseau Pravda.',
+    date: '2026-10-17',
+    statique: `<p>Données de l'enquête : <a href="/ia/pravda-perplexity/reponses-perplexity-420.csv">les 420 réponses de Perplexity</a> (CSV), <a href="/ia/pravda-perplexity/pages-pravda-43.csv">les pages du réseau Pravda citées</a> (CSV).</p>`,
   },
   {
     out: 'ia/google-sante/index.html',
@@ -102,9 +112,12 @@ const PAGES = [
     ogType: 'article',
     image: 'https://tristan.pro/ia/google-sante/apercu.jpg',
     imageAlt: "24/24 : un livre sur Lyme ? L'aperçu IA de Google recommande le complotiste Christian Perronne, sans mise en garde.",
+    date: '2026-10-17',
+    statique: `<p>Données de l'enquête : <a href="/ia/google-sante/essais-apercus-ia-sante-2026-10-17.csv">les essais d'aperçus IA</a> (CSV).</p>`,
   },
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+const escTxt = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 // assets/site-inline.css : le <style> de index.html (liquid-glass, aurora…), pour
 // les en-têtes et pieds montés dans d'autres pages (voir EMBED dans app.jsx).
 {
@@ -137,6 +150,27 @@ for (const P of PAGES) {
     set(/(<meta name="twitter:image:alt" content=")[^"]*(")/, `$1${esc(P.imageAlt || P.title)}$2`);
   }
   if (P.ogType) set(/(<meta property="og:type" content=")[^"]*(")/, `$1${P.ogType}$2`);
+  // Texte de secours lisible sans JavaScript (robots, assistants d'IA) : celui de l'accueil
+  // est remplacé par le titre, le résumé et les liens propres à la page.
+  const h1 = P.title.replace(/ — Tristan Mendès France$/, '');
+  const frDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const statique = [
+    '<main id="statique">',
+    `<h1>${escTxt(h1)}</h1>`,
+    P.date ? `<p>Par <a href="/">Tristan Mendès France</a>, ${frDate(P.date)}.</p>` : '',
+    `<p>${escTxt(P.description)}</p>`,
+    P.social && P.ogType === 'article' ? `<p>${escTxt(P.social)}</p>` : '',
+    P.statique || '',
+    '<p><a href="/">Tristan Mendès France</a>, journaliste et enseignant, spécialiste des cultures numériques, du complotisme et de la désinformation · <a href="/productions/">Toutes les productions</a> · <a href="https://newsletter.tristan.pro/">Newsletter</a></p>',
+    '</main>',
+  ].filter(Boolean).join('\n');
+  set(/(<!-- statique:debut -->)[\s\S]*?(<!-- statique:fin -->)/, (_, a, b) => `${a}\n${statique}\n${b}`);
+  // Données structurées : sur l'accueil, la fiche de la personne ; ici, celle de la page.
+  const PERSON = { '@type': 'Person', '@id': 'https://tristan.pro/#tristan-mendes-france', name: 'Tristan Mendès France', url: 'https://tristan.pro/', sameAs: ['https://fr.wikipedia.org/wiki/Tristan_Mend%C3%A8s_France', 'https://www.wikidata.org/wiki/Q3539641'] };
+  const ld = P.ogType === 'article'
+    ? { '@context': 'https://schema.org', '@type': 'Article', headline: h1, description: P.description, url: P.url, mainEntityOfPage: P.url, image: P.image, inLanguage: 'fr', datePublished: P.date, author: PERSON, publisher: PERSON, isPartOf: { '@id': 'https://tristan.pro/#site' } }
+    : { '@context': 'https://schema.org', '@type': 'WebPage', name: h1, description: P.description, url: P.url, inLanguage: 'fr', author: PERSON, about: PERSON, isPartOf: { '@id': 'https://tristan.pro/#site' } };
+  set(/(<script type="application\/ld\+json">)[\s\S]*?(<\/script>)/, (_, a, b) => `${a}\n${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c')}\n${b}`);
   html = html.replace(/^<!doctype html>/i, '<!doctype html>\n<!-- GENERATED FILE — do not edit. Built from index.html by scripts/build-jsx.mjs -->');
   await writeFile(path.join(ROOT, P.out), html);
   console.log(`✓ index.html → ${P.out} (${P.label})`);
