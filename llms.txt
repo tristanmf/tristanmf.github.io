@@ -26,6 +26,7 @@
 
 - [Santé : l'aperçu IA de Google met en avant des figures complotistes](https://tristan.pro/ia/google-sante/): 17 octobre 2026. Interrogé sur un livre à lire sur la maladie de Lyme, l'aperçu IA de Google recommande Christian Perronne 24 fois sur 24, sans mise en garde.
 - [Présidentielle : quand Perplexity puise dans la propagande russe](https://tristan.pro/ia/pravda-perplexity/): 17 octobre 2026. Sur 420 réponses de Perplexity, 182 citent le réseau de propagande russe Pravda parmi leurs sources (43 %).
+- [Le Promptomètre 2027](https://tristan.pro/promptometre/): décembre 2026, mis à jour régulièrement. Baromètre de la part de textes attribuée à une IA sur les sites de campagne des candidats à la présidentielle 2027, selon le détecteur Pangram. [Classement et méthode en Markdown](https://tristan.pro/promptometre/llms.txt)
 - [Podcasts : la porte dérobée, épisode 1, les données](https://tristan.pro/enquetes/podcasts-porte-derobee/): novembre 2026
 - [Podcasts : la porte dérobée, épisode 2, les données](https://tristan.pro/enquetes/podcasts-porte-derobee-ep2/): novembre 2026
 - [Podcasts : la porte dérobée, épisode 3, les données](https://tristan.pro/enquetes/podcasts-porte-derobee-ep3/): novembre 2026
