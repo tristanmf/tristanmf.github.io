@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark"><meta name="darkreader-lock">
 <title>Le Promptomètre 2027 — Tristan Mendès France</title>
 <meta name="description" content="Quelle part des textes des sites de campagne a été rédigée par une IA ? L’estimation, selon Pangram. Un projet de Tristan Mendès France.">
 <link rel="canonical" href="https://tristan.pro/promptometre/">
 <link rel="icon" type="image/png" href="/favicon.png"><meta name="theme-color" content="#17224a">
 <link rel="stylesheet" href="/assets/fonts/site.css">
 <style>
-:root{--fond:#17224a;--creux:#101936;--carte:#1f2c5c;--trait:#35447c;--encre:#fff;--gris:#b7c2e6;--v:#8a2bff;--b:#3d7bff;--c:#19d8e8;--l:#8df06a;--j:#f6f04a;--piste:#2a3870;--ech:linear-gradient(90deg,var(--v),var(--b) 18%,var(--c) 38%,var(--l) 58%,var(--j) 80%)}
+:root{color-scheme:dark;--fond:#17224a;--creux:#101936;--carte:#1f2c5c;--trait:#35447c;--encre:#fff;--gris:#b7c2e6;--v:#8a2bff;--b:#3d7bff;--c:#19d8e8;--l:#8df06a;--j:#f6f04a;--piste:#2a3870;--ech:linear-gradient(90deg,var(--v),var(--b) 18%,var(--c) 38%,var(--l) 58%,var(--j) 80%)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--fond)}body{margin:0;color:var(--encre);font:400 18px/1.5 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 main,.barre,.bas{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}a{color:inherit;text-underline-offset:3px}a:hover{color:var(--c)}button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--j);outline-offset:3px;border-radius:4px}
 .barre{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;font-size:16px}.barre a{display:inline-flex;min-height:44px;align-items:center;text-decoration:none;font-weight:500}.barre a:hover{text-decoration:underline}
@@ -49,7 +50,7 @@ details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.ta
 <div class="an"><strong>2027</strong><p class="lead"><span>Quelle part des textes</span><span>des sites de campagne</span><span>a été rédigée par une IA ?</span><em>L’estimation, selon Pangram</em></p></div>
 <div class="sign"><a class="tag" href="https://x.com/intent/tweet?text=%23Prompt%C3%B4m%C3%A8tre&url=https%3A%2F%2Ftristan.pro%2Fpromptometre%2F">#Promptomètre</a><p>Un projet de Tristan Mendès France<small>Dernière mesure : @@DATE@@</small></p></div>
 <div class="scene" id="scene"><div class="lu" aria-live="polite"><b id="lu">0 %</b><span id="lunom"></span><small>selon Pangram</small></div><svg id="iso" role="group" aria-label="Part des textes attribuée à l’IA, par candidat"></svg></div>
-<p class="leg">Un disque vaut 4 % des mots attribués à l’IA. Touchez une colonne pour changer de candidat.</p>
+<p class="leg"><span id="dix" hidden>Les dix premiers, la suite dans le classement. </span>Un disque vaut 4 % des mots attribués à l’IA. Touchez une colonne pour changer de candidat.</p>
 
 <section id="classement"><h2>Du plus au moins</h2><p class="sous">@@SITES@@ candidats, @@N@@ extraits, @@MOTS@@ mots mesurés.</p><ol class="class">
 @@LIGNES@@
@@ -69,7 +70,7 @@ details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.ta
 <footer class="bas"><p>Le Promptomètre, un projet de <a href="/">Tristan Mendès France</a></p><p><a href="/#contact" data-mail>Parlons-en</a></p></footer>
 <script id="d" type="application/json">@@JSON@@</script>
 <script>
-const D=JSON.parse(document.getElementById('d').textContent),K=D.filter(c=>c.n>=10),$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const D=JSON.parse(document.getElementById('d').textContent),CL=D.filter(c=>c.n>=10),K=CL.slice(0,10),$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const lab=p=>p===0?'Rien détecté':p<1?'moins de 1 %':Math.round(p)+' %',calme=matchMedia('(prefers-reduced-motion:reduce)').matches,ease=k=>1-Math.pow(1-k,3);
 // Une seule horloge pour tout : le chiffre et le dessin ne peuvent pas se contredire.
 function jouer(ms,f){if(calme){f(1);return()=>{}}let id,t0=performance.now();const pas=t=>{const k=Math.min(1,Math.max(0,(t-t0)/ms));f(k);if(k<1)id=requestAnimationFrame(pas)};id=requestAnimationFrame(pas);return()=>cancelAnimationFrame(id)}
@@ -98,7 +99,7 @@ $('#detail').innerHTML=`<h2>${esc(c.nom)}</h2><p class="sous" style="margin:0"><
 <details><summary>Voir le tableau des extraits</summary><div class="tab"><table><thead><tr><th>Type</th><th>Début de l’extrait</th><th class="n">Mots</th><th class="n">Selon Pangram</th></tr></thead><tbody>${c.extraits.map(x=>`<tr><td>${x.t}</td><td><a href="${esc(x.u)}" rel="nofollow noopener" target="_blank">${esc(x.d)}</a></td><td class="n">${x.m}</td><td class="n">${x.ia} %</td></tr>`).join('')}</tbody></table></div></details>`;
 const z=$('.cases'),voir=ev=>{const a=ev.target.closest('.case');if(!a)return;const x=c.extraits[a.dataset.i];$$('.case.on').forEach(q=>q.classList.remove('on'));a.classList.add('on');$('#bulle').innerHTML=`<b>${x.ia} % attribué à l’IA</b>, ${x.t.toLowerCase()}, ${x.m} mots<br>« ${esc(x.d)} »<br><a href="${esc(x.u)}" target="_blank" rel="nofollow noopener">Ouvrir la page</a>`};z.addEventListener('click',voir);z.addEventListener('mouseover',voir);z.addEventListener('focusin',voir);
 barres($$('#detail [data-v]'));if(defile)$('#detail').scrollIntoView({behavior:calme?'auto':'smooth',block:'start'})}
-scene();choisir(cle,false,1900);jouer(2300,k=>{avance=k;dessiner(k)});
+$('#dix').hidden=CL.length<=10;scene();choisir(cle,false,1900);jouer(2300,k=>{avance=k;dessiner(k)});
 $$('.rang').forEach(b=>b.addEventListener('click',()=>choisir(b.dataset.c,true)));
 let L=innerWidth;addEventListener('resize',()=>{if(innerWidth!==L){L=innerWidth;avance=1;scene();dessiner(1)}});
 // Barres du classement : elles partent de zéro quand on arrive dessus.
