@@ -1,20 +1,20 @@
 # Le Promptomètre 2027
 
-> Part des textes attribuée à une IA sur les sites de campagne de 12 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 230 extraits, 91 619 mots, mesure du 14 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
+> Part des textes attribuée à une IA sur les sites de campagne de 12 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 222 extraits, 84 282 mots, mesure du 14 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
 
 ## Classement au 14 décembre 2026, selon Pangram
 
 | Rang | Candidat | Part des mots attribuée à l’IA | Fourchette | Extraits | Site |
 |---|---|---|---|---|---|
-| 1 | Bruno Retailleau | 52 % | 37 à 67 % | 30 | avecretailleau.fr |
-| 2 | Natacha Polony | 32 % | 12 à 54 % | 15 | npolony.fr |
-| 3 | Gabriel Attal | 25 % | 13 à 38 % | 30 | attalpresident.fr |
-| 4 | Nicolas Dupont-Aignan | 13 % | 5 à 22 % | 30 | dupontaignan.fr |
-| 5 | Édouard Philippe | 11 % | 3 à 21 % | 30 | edouardphilippe.fr |
+| 1 | Bruno Retailleau | 57 % | 41 à 72 % | 28 | avecretailleau.fr |
+| 2 | Natacha Polony | 38 % | 15 à 64 % | 13 | npolony.fr |
+| 3 | Gabriel Attal | 34 % | 18 à 51 % | 28 | attalpresident.fr |
+| 4 | Nicolas Dupont-Aignan | 13 % | 4 à 23 % | 30 | dupontaignan.fr |
+| 5 | Édouard Philippe | 11 % | 2 à 22 % | 28 | edouardphilippe.fr |
 | 6 | Marine Le Pen | 6 % | 0 à 16 % | 13 | marinelepen.com |
 | 7 | Dominique de Villepin | 1 % | 0 à 4 % | 30 | villepin.fr |
 | 8 | Nathalie Arthaud | Presque rien | 0 à 0 % | 13 | nathalie-arthaud.info |
-| 8 | Raphaël Glucksmann | Presque rien | 0 à 1 % | 10 | glucks2027.fr |
+| 8 | Raphaël Glucksmann | Presque rien | 0 à 0 % | 10 | glucks2027.fr |
 | 8 | Jean-Luc Mélenchon | Presque rien | 0 à 0 % | 20 | melenchon2027.fr |
 
 ## Hors classement (moins de 10 extraits)
@@ -30,7 +30,8 @@ En attente, faute de texte mesurable : David Lisnard, Éric Zemmour.
 - Formule exacte : « part des mots attribuée à l’IA, selon Pangram ». Ce n’est pas une preuve qu’un candidat a utilisé une IA : un détecteur peut se tromper, et tout le site n’est pas lu.
 - Sous 1 %, le score s’affiche « Presque rien » et les candidats sont à égalité, par ordre alphabétique.
 - Deux candidats dont les fourchettes se chevauchent peuvent changer de place.
-- Méthode : jusqu’à 30 extraits de 200 à 500 mots environ par candidat (présentation, programme tiré au sort, dernières actualités), passés dans Pangram 4.1. Discours, PDF, vidéos et listes de chiffres ne sont pas comptés.
+- Méthode : jusqu’à 30 extraits de 100 à 500 mots environ par candidat (présentation, programme tiré au sort, dernières actualités), passés dans Pangram 4.1. Discours, PDF, vidéos, agendas, infos pratiques et simples listes ne sont pas comptés.
+- Correction du 14 décembre 2026 : extraits relus, neuf retirés, 43 nettoyés et remesurés, un ajouté. [Liste des corrections](https://tristan.pro/promptometre/corrections.csv)
 - Jean-Luc Mélenchon : mesure partielle, le site a bloqué la lecture automatique avant la fin.
 
 ## Liens
