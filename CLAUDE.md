@@ -722,6 +722,14 @@ pour Google et les assistants d'IA). Relevé de tristan.pro fait le même jour.
 - Reste possible : pré-rendu complet du texte des articles `ia/…` (aujourd'hui : titre, résumé et
   liens vers les données seulement) ; `ClaimReview` quand un article vérifie une affirmation.
 
+**Promptomètre (`/promptometre/`, en ligne le 14 décembre 2026)**
+- Page **générée** : ne jamais modifier `promptometre/` à la main. Modèle `scripts/promptometre/modele.html`,
+  puis `python3 scripts/promptometre/generer.py <resultats.json du Drive> AAAA-MM-JJ`. Le script refait aussi
+  `donnees.csv`, `donnees.json`, `llms.txt` (classement en Markdown) et la fiche JSON-LD (`WebPage` + `Dataset`).
+- À chaque nouvelle publication : mettre à jour sa date dans `sitemap.xml`.
+- Toujours écrire « selon Pangram » : c'est une estimation. Aperçu `apercus/promptometre.jpg` sans score ni nom.
+- Textes et règles de mesure : Drive, « 05 - Recherche et veille/test-presidentielle-2027-ia/ ».
+
 ## Décisions prises (et pourquoi) — ne pas rouvrir sans raison
 
 **Contact**
