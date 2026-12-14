@@ -1,6 +1,13 @@
 {
   "lettres": [
     {
+      "titre": "Des IA compagnons proposent nazis, terroristes, ravisseurs",
+      "resume": "Sur Talkie et PolyBuzz, des personnages joués par une IA portent le nom de terroristes bien réels, ou font d’un officier SS un amoureux. Je leur ai parlé.",
+      "date": "2026-12-14",
+      "url": "https://newsletter.tristan.pro/p/des-ia-compagnons-proposent-nazis",
+      "img": "/newsletter/img/des-ia-compagnons-proposent-nazis.jpg"
+    },
+    {
       "titre": "J’ai cherché « vaccins » à la Fnac et « sida » sur Amazon. Je n’aurais pas dû",
       "resume": "Ces livres de santé inquiétants qui arrivent en tête à la Fnac et sur Amazon",
       "date": "2026-12-07",
@@ -13,13 +20,6 @@
       "date": "2026-12-01",
       "url": "https://newsletter.tristan.pro/p/pass-culture-quand-laide-de-letat",
       "img": "/newsletter/img/pass-culture-quand-laide-de-letat.jpg"
-    },
-    {
-      "titre": "Podcasts : la porte dérobée, épisode 3",
-      "resume": "Charlatans et antivax ont leur rayon sur Apple Podcasts et Spotify",
-      "date": "2026-11-24",
-      "url": "https://newsletter.tristan.pro/p/podcasts-la-porte-derobee-episode-0da",
-      "img": "/newsletter/img/podcasts-la-porte-derobee-episode-0da.jpg"
     }
   ]
 }
