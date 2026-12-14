@@ -396,7 +396,7 @@
    "pages": 8,
    "groupe": "A",
    "signales": 15,
-   "note": "Une seule page, son programme pour les Outre-mer, fait 60 % des mots analysés. Sans elle, son score serait de 43 %. Les témoignages de son cahier citoyen et les messages de soutien ne sont pas comptés.",
+   "note": "Une seule page fait 60 % des mots analysés, c’est son programme sur les Outre-mer. Sans elle, son score descend à 43 %. Ne sont pas comptés les témoignages de son cahier citoyen et les messages de soutien.",
    "types": [
     {
      "nom": "Présentation",
@@ -560,7 +560,7 @@
    "pages": 148,
    "groupe": "A",
    "signales": 90,
-   "note": "Sa déclaration de candidature, un discours, n’est pas comptée.",
+   "note": "Un discours, celui de sa déclaration de candidature, n’est pas compté.",
    "types": [
     {
      "nom": "Présentation",
@@ -1752,7 +1752,7 @@
    "pages": 1,
    "groupe": "B",
    "signales": 5,
-   "note": "Un seul texte : sa longue « Lettre aux Français ».",
+   "note": "Un seul texte analysé, sa longue « Lettre aux Français ».",
    "types": [
     {
      "nom": "Présentation",
@@ -1874,7 +1874,7 @@
    "pages": 39,
    "groupe": "B",
    "signales": 14,
-   "note": "La plupart des textes analysent les programmes des autres candidats.",
+   "note": "L’essentiel des textes analyse surtout les programmes des autres candidats.",
    "types": [
     {
      "nom": "Présentation",
@@ -2251,7 +2251,7 @@
    "pages": 20,
    "groupe": "A",
    "signales": 12,
-   "note": "Son site de campagne n’est pas encore ouvert. Les textes viennent du site de son parti, Nouvelle Énergie.",
+   "note": "On attend l’ouverture de son site de campagne. En attendant, les textes viennent de son parti, Nouvelle Énergie.",
    "types": [
     {
      "nom": "Présentation",
@@ -2471,7 +2471,7 @@
    "pages": 286,
    "groupe": "A",
    "signales": 85,
-   "note": "Les pages de son équipe et les résumés d’autres articles ne sont pas comptés.",
+   "note": "Ne sont pas comptés les pages de son équipe et les résumés.",
    "types": [
     {
      "nom": "Présentation",
@@ -4504,7 +4504,7 @@
    "pages": 2,
    "groupe": "A",
    "signales": 0,
-   "note": "Juste au-dessus du seuil de 3 000 mots : un seul texte peut faire bouger le score.",
+   "note": "Juste au-dessus du seuil des 3 000 mots.",
    "types": [
     {
      "nom": "Présentation",
@@ -4629,7 +4629,7 @@
    "pages": 34,
    "groupe": "A",
    "signales": 6,
-   "note": "Son site renvoie au projet de Debout la France. Seules les pages marquées « Projet 2027 » sont comptées.",
+   "note": "Son site renvoie au projet de Debout la France, et donc seules les pages dédiées au projet 2027 sont comptées.",
    "types": [
     {
      "nom": "Présentation",
@@ -5482,7 +5482,7 @@
    "pages": 8,
    "groupe": "A",
    "signales": 0,
-   "note": "Pas de programme détaillé en ligne sur son site le jour de la mesure. Ses grands discours et ses tracts ne sont pas comptés.",
+   "note": "Au jour de la mesure, pas de programme détaillé en ligne sur son site. Ses grands discours et ses tracts ne sont pas comptés.",
    "types": [
     {
      "nom": "Présentation",
@@ -5569,7 +5569,7 @@
    "pages": 85,
    "groupe": "A",
    "signales": 5,
-   "note": "Les textes viennent surtout de La France humaniste, où sont publiés son programme et ses chroniques. Son discours de la Sorbonne n’est pas compté.",
+   "note": "L’essentiel des textes vient de La France humaniste, où son programme et ses chroniques sont publiés. On ne compte pas son discours de la Sorbonne.",
    "types": [
     {
      "nom": "Présentation",
@@ -7390,7 +7390,7 @@
    "pages": 64,
    "groupe": "A",
    "signales": 0,
-   "note": "Le livre-programme, les plans thématiques, les communiqués et sa lettre sont comptés. Pas ses archives 2022-2025, ni les accords écrits avec d’autres partis.",
+   "note": "Sont comptés son livre-programme, les plans thématiques, les communiqués et sa lettre. Sont exclues ses archives de 2022-2025, comme les accords écrits avec d’autres partis.",
    "types": [
     {
      "nom": "Présentation",
@@ -8352,7 +8352,7 @@
    "pages": 11,
    "groupe": "A",
    "signales": 0,
-   "note": "Les vidéos et les tracts ne sont pas comptés.",
+   "note": "Les tracts et les vidéos ne sont pas comptés.",
    "types": [
     {
      "nom": "Présentation",
@@ -8460,7 +8460,7 @@
    "pages": 50,
    "groupe": "B",
    "signales": 0,
-   "note": "Les entretiens à la radio, à la télé et dans la presse ne sont pas comptés.",
+   "note": "Ne sont pas comptés les entretiens à la radio, à la télé et dans la presse.",
    "types": [
     {
      "nom": "Présentation",
@@ -8879,7 +8879,7 @@
    "pages": 8,
    "groupe": "A",
    "signales": 0,
-   "note": "Les pages pratiques des meetings ne sont pas comptées.",
+   "note": "Ne sont pas comptées les pages pratiques et de meeting.",
    "types": [
     {
      "nom": "Présentation",
@@ -9011,7 +9011,7 @@
    "pages": 4,
    "groupe": "B",
    "signales": 0,
-   "note": "Les textes viennent du site de son parti. Les discours de meeting ne sont pas comptés.",
+   "note": "L’essentiel de ses textes vient du site de son parti. Les discours de meeting ne sont pas comptés.",
    "types": [
     {
      "nom": "Présentation",
