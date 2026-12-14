@@ -88,7 +88,7 @@ details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.ta
 <p>La mention « site court » est ajoutée aux sites qui ont peu de textes, entre 10 et 19 extraits. En dessous de 10, ils ne sont pas encore pris en compte dans le classement.</p>
 <h3>Méthodologie</h3>
 <p>Chaque extrait est passé dans <a href="https://www.pangram.com/">Pangram</a>, le détecteur de textes écrits par IA, dans sa version 4.1. Le score est la part des mots attribués à l’IA. Un extrait est considéré comme « signalé » quand au moins la moitié de ses mots est attribuée à l’IA.</p>
-<p>Nota : Pangram fait une estimation, une simple estimation. Le détecteur peut se tromper et le site n’est pas entièrement lu. La fourchette, pour chaque candidat, montre en fait de combien le score pourrait bouger avec un autre échantillon. Et deux candidats dont les fourchettes se chevauchent peuvent évidemment changer de place.</p>
+<p>Nota : Pangram fait une estimation, une simple estimation. Le détecteur peut se tromper et le site n’est pas entièrement lu. La fourchette, pour chaque candidat, montre en fait de combien le score pourrait bouger avec un autre échantillon. Et deux candidats dont les fourchettes se chevauchent peuvent évidemment changer de place. En dessous de 1 %, on affiche « Presque rien » et les candidats sont à égalité, par ordre alphabétique.</p>
 <p>Les pages de discours, les PDF, les vidéos et les listes de chiffres ne sont pas comptés pour le moment.</p>
 <h3>Les données</h3><p class="liens"><a href="donnees.csv" download>Tous les extraits (CSV)</a><a href="donnees.json" download>Données complètes (JSON)</a></p>
 <h3>Vous êtes dans une équipe de campagne ?</h3><p>Votre site a changé ? <a href="/#contact" data-mail>Écrivez-moi</a>, je referai la mesure.</p></section>
@@ -98,7 +98,7 @@ details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.ta
 <script id="d" type="application/json">@@JSON@@</script>
 <script>
 const D=JSON.parse(document.getElementById('d').textContent),CL=D.filter(c=>c.n>=10),K=CL.slice(0,10),$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const lab=p=>p===0?'Rien détecté':p<1?'moins de 1 %':Math.round(p)+' %',calme=matchMedia('(prefers-reduced-motion:reduce)').matches,ease=k=>1-Math.pow(1-k,3);
+const lab=p=>p<1?'Presque rien':Math.round(p)+' %',calme=matchMedia('(prefers-reduced-motion:reduce)').matches,ease=k=>1-Math.pow(1-k,3);
 // Une seule horloge pour tout : le chiffre et le dessin ne peuvent pas se contredire.
 function jouer(ms,f){if(calme){f(1);return()=>{}}let id,t0=performance.now();const pas=t=>{const k=Math.min(1,Math.max(0,(t-t0)/ms));f(k);if(k<1)id=requestAnimationFrame(pas)};id=requestAnimationFrame(pas);return()=>cancelAnimationFrame(id)}
 // Contact : adresse reconstituée au clic, comme sur le reste du site.
@@ -109,8 +109,8 @@ const PAS=4,TEINTES=[[0,138,43,255],[18,61,123,255],[38,25,216,232],[58,141,240,
 const teinte=(p,f=1)=>{let i=0;while(i<TEINTES.length-2&&p>TEINTES[i+1][0])i++;const a=TEINTES[i],b=TEINTES[i+1],k=Math.min(1,Math.max(0,(p-a[0])/(b[0]-a[0])));return'rgb('+[1,2,3].map(j=>Math.round((a[j]+(b[j]-a[j])*k)*f)).join()+')'};
 let cle=K[0].cle,avance=0,geo;
 function disque(x,y,r,h,p){const e=r*.42;return`<path d="M${x-r} ${y-h}V${y}A${r} ${e} 0 0 0 ${x+r} ${y}V${y-h}Z" fill="${teinte(p,.72)}"/><ellipse cx="${x}" cy="${y-h}" rx="${r}" ry="${e}" fill="${teinte(p)}"/>`}
-function pile(c,i,k){const g=geo,x=g.x(i),y=g.y(i),p=c.part*k;let s='';for(let v=0;v<p-.01;v+=PAS){const part=Math.min(PAS,p-v),h=Math.max(1,(g.dh-g.jeu)*part/PAS);s+=disque(x,y-v/PAS*g.dh,g.r,h,v+part)}
-const haut=y-p/PAS*g.dh-g.r*.42,t=c.part===0?'rien':c.part<1?'< 1 %':Math.round(p)+' %',w=t.length*6.6+8;return s+`<g class="pin" transform="translate(${x} ${haut-9})"><path d="M-4 -3L4 -3L0 4Z" fill="#fff"/><rect x="${-w/2}" y="-21" width="${w}" height="19" rx="5"/><text y="-7">${t}</text></g>`}
+function pile(c,i,k){const g=geo,x=g.x(i),y=g.y(i),p=c.part<1?0:c.part*k;let s='';for(let v=0;v<p-.01;v+=PAS){const part=Math.min(PAS,p-v),h=Math.max(1,(g.dh-g.jeu)*part/PAS);s+=disque(x,y-v/PAS*g.dh,g.r,h,v+part)}
+const haut=y-p/PAS*g.dh-g.r*.42,t=c.part<1?'≈ 0':Math.round(p)+' %',w=t.length*6.6+8;return s+`<g class="pin" transform="translate(${x} ${haut-9})"><path d="M-4 -3L4 -3L0 4Z" fill="#fff"/><rect x="${-w/2}" y="-21" width="${w}" height="19" rx="5"/><text y="-7">${t}</text></g>`}
 function scene(){const W=$('#iso').clientWidth||335,n=K.length,mob=W<640,pad=mob?20:56,dx=(W-pad-(mob?16:50))/(n-1),r=Math.min(dx*(mob?.4:.36),34),pente=mob?3:9,maxi=Math.ceil(K[0].part/PAS),dh=mob?15.5:21,hautMax=maxi*dh,base=hautMax+50+(n-1)*pente*0,bas=mob?100:118,H=base+bas;
 geo={r,dh,jeu:mob?3:4,x:i=>pad+i*dx,y:i=>base+(n-1-i)*pente*.0+i*pente*.0};const svg=$('#iso');svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';
 svg.innerHTML=K.map((c,i)=>{const x=geo.x(i),y=geo.y(i),e=r*.42;return`<g class="col" tabindex="0" role="button" data-c="${esc(c.cle)}" aria-pressed="${c.cle===cle}" aria-label="${esc(c.nom)}, ${lab(c.part)}"><rect x="${x-dx/2}" y="0" width="${dx}" height="${H}" fill="transparent"/><ellipse class="socle" cx="${x}" cy="${y}" rx="${r*1.22}" ry="${e*1.22}"/><g class="pile">${pile(c,i,avance)}</g><text class="nom" text-anchor="end" transform="translate(${x+6} ${y+r*.6+14}) rotate(-52)">${esc(c.nom.replace(/^\S+ (de )?/,''))}</text></g>`}).join('');
