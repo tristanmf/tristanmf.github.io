@@ -21,12 +21,14 @@ for c,(nom,site) in NOM.items():
     C.append({"cle":c,"nom":nom,"site":site,"part":round(part(L),1),"bas":round(b[100]),"haut":round(b[3900]),"mots":sum(r["mots"] for r in L),"n":len(L),"signales":sum(r["ia"]>=50 for r in L),"note":NOTE.get(c,""),
       "types":[{"nom":CAT[k],"n":len(X),"part":None if not X else round(part(X))} for k in CAT for X in [[r for r in L if r["cat"]==k]]],
       "extraits":[{"t":CAT[r["cat"]],"u":r["url"],"m":r["mots"],"ia":r["ia"],"d":" ".join(r["texte"].split()[:12])+"…"} for r in L]})
-C.sort(key=lambda c:-c["part"]); K=[c for c in C if c["n"]>=MIN]; H=[c for c in C if c["n"]<MIN]
-def lab(p): return "Rien détecté" if p==0 else "moins de 1 %" if p<1 else f"{round(p)} %"
+# Sous 1 %, Pangram ne distingue pas un score de zéro : égalité, par ordre alphabétique (décision de Tristan, 14/12/2026).
+C.sort(key=lambda c:(-c["part"] if c["part"]>=1 else 0,c["cle"])); K=[c for c in C if c["n"]>=MIN]; H=[c for c in C if c["n"]<MIN]
+def lab(p): return "Presque rien" if p<1 else f"{round(p)} %"
+def rang(i): return i+1 if K[i]["part"]>=1 else 1+sum(c["part"]>=1 for c in K)
 nb=lambda n:f"{n:,}".replace(","," ")
 def ligne(c,i): return f'''<li><button class="rang" type="button" data-c="{e(c['cle'])}" aria-pressed="false">
-<span class="num">{i+1}</span><span class="qui"><b>{e(c['nom'])}</b><small>{c['signales']} extrait{'s' if c['signales']>1 else ''} signalé{'s' if c['signales']>1 else ''} sur {c['n']} · {nb(c['mots'])} mots mesurés{' · mesure partielle' if c['cle']=='Mélenchon' else ' · site court' if c['n']<20 else ''}</small></span>
-<span class="val{' txt' if c['part']<1 else ''}" id="v{i}">{lab(c['part'])}</span><span class="piste"><i data-v="{c['part']}" data-n="v{i}" style="--k:{c['part']}"></i></span></button></li>'''
+<span class="num">{rang(i)}</span><span class="qui"><b>{e(c['nom'])}</b><small>{c['signales']} extrait{'s' if c['signales']>1 else ''} signalé{'s' if c['signales']>1 else ''} sur {c['n']} · {nb(c['mots'])} mots mesurés{' · mesure partielle' if c['cle']=='Mélenchon' else ' · site court' if c['n']<20 else ''}</small></span>
+<span class="val{' txt' if c['part']<1 else ''}" id="v{i}">{lab(c['part'])}</span><span class="piste"><i data-v="{c['part'] if c['part']>=1 else 0}" data-n="v{i}" style="--k:{c['part'] if c['part']>=1 else 0}"></i></span></button></li>'''
 tot_m=sum(c["mots"] for c in C); tot_n=sum(c["n"] for c in C)
 sub={"@@LIGNES@@":"\n".join(ligne(c,i) for i,c in enumerate(K)),"@@HORS@@":"\n".join(f'<li><b>{e(c["nom"])}</b><span>{e(c["site"])}</span><p>{HORS[c["cle"]] if c["cle"] in HORS and c["n"]==2 else lab(c["part"])+" attribués à l’IA, selon Pangram, mais uniquement sur "+str(c["n"])+" extraits. C’est trop peu pour le classement, pour le moment."}</p></li>' for c in H),
 "@@DATE@@":DATE,"@@MOTS@@":nb(tot_m),"@@N@@":str(tot_n),"@@SITES@@":str(len(C)),"@@JSON@@":json.dumps(C,ensure_ascii=False).replace("</","<\\/")}
@@ -47,7 +49,7 @@ md=f"""# Le Promptomètre 2027
 
 | Rang | Candidat | Part des mots attribuée à l’IA | Fourchette | Extraits | Site |
 |---|---|---|---|---|---|
-"""+"\n".join(f"| {i+1} | {c['nom']} | {lab(c['part'])} | {c['bas']} à {c['haut']} % | {c['n']} | {c['site']} |" for i,c in enumerate(K))+"""
+"""+"\n".join(f"| {rang(i)} | {c['nom']} | {lab(c['part'])} | {c['bas']} à {c['haut']} % | {c['n']} | {c['site']} |" for i,c in enumerate(K))+"""
 
 ## Hors classement (moins de 10 extraits)
 
@@ -59,6 +61,7 @@ En attente, faute de texte mesurable : David Lisnard, Éric Zemmour.
 
 - Version bêta : les sites se remplissent encore, les chiffres vont bouger. Citer la date de mesure.
 - Formule exacte : « part des mots attribuée à l’IA, selon Pangram ». Ce n’est pas une preuve qu’un candidat a utilisé une IA : un détecteur peut se tromper, et tout le site n’est pas lu.
+- Sous 1 %, le score s’affiche « Presque rien » et les candidats sont à égalité, par ordre alphabétique.
 - Deux candidats dont les fourchettes se chevauchent peuvent changer de place.
 - Méthode : jusqu’à 30 extraits de 200 à 500 mots environ par candidat (présentation, programme tiré au sort, dernières actualités), passés dans Pangram 4.1. Discours, PDF, vidéos et listes de chiffres ne sont pas comptés.
 - Jean-Luc Mélenchon : mesure partielle, le site a bloqué la lecture automatique avant la fin.

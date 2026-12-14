@@ -1591,6 +1591,128 @@
    ]
   },
   {
+   "cle": "Arthaud",
+   "nom": "Nathalie Arthaud",
+   "site": "nathalie-arthaud.info",
+   "part": 0.0,
+   "bas": 0,
+   "haut": 0,
+   "mots": 4827,
+   "n": 13,
+   "signales": 0,
+   "note": "Site court. Les vidéos et les tracts ne sont pas comptés.",
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 2,
+     "part": 0
+    },
+    {
+     "nom": "Programme",
+     "n": 11,
+     "part": 0
+    },
+    {
+     "nom": "Actualités",
+     "n": 0,
+     "part": null
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://www.nathalie-arthaud.info/",
+     "m": 466,
+     "ia": 0,
+     "d": "Je ne suis pas une politicienne professionnelle, je gagne ma vie en…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.nathalie-arthaud.info/",
+     "m": 230,
+     "ia": 0,
+     "d": "Même dans les systèmes prétendument démocratiques, les ouvriers doivent faire grève pour…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir",
+     "m": 479,
+     "ia": 0,
+     "d": "La Fondation pour le logement des défavorisés (anciennement Fondation Abbé-Pierre) dénonce une…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/capitalisme-cest-guerre-165279",
+     "m": 425,
+     "ia": 0,
+     "d": "La guerre est omniprésente dans le monde parce qu’elle est au cœur…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-communisme",
+     "m": 430,
+     "ia": 0,
+     "d": "Le communisme est, au fond, une idée simple : mettre en commun…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-dans-les-entreprises",
+     "m": 317,
+     "ia": 0,
+     "d": "« Les idées deviennent une force quand les masses s'en emparent. »…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/libre-echange-protectionnisme-deux-politiques-bourgeoisie-165657",
+     "m": 344,
+     "ia": 0,
+     "d": "Les capitalistes sont partisans du libre-échange quand ils sont en position de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-internationalisme",
+     "m": 270,
+     "ia": 0,
+     "d": "Lutte Ouvrière se revendique de l’internationalisme. Le capitalisme s’est développé à l’échelle…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-classe-ouvriere",
+     "m": 465,
+     "ia": 0,
+     "d": "Ces dernières années, le discours dominant, celui des médias et de nombreux…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-renverser-le-capitalisme",
+     "m": 449,
+     "ia": 0,
+     "d": "Le capitalisme est un régime économique dans lequel les capitaux (usines, banques,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/lintelligence-artificielle-210673",
+     "m": 349,
+     "ia": 0,
+     "d": "L’intelligence artificielle (IA) fait le buzz. Et il y a de quoi…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-feminisme",
+     "m": 371,
+     "ia": 0,
+     "d": "L’inégalité sociale entre hommes et femmes n’est ni naturelle ni innée. Elle…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-feminisme",
+     "m": 232,
+     "ia": 0,
+     "d": "Alors on ne peut séparer le combat féministe de celui pour la…"
+    }
+   ]
+  },
+  {
    "cle": "Glucksmann",
    "nom": "Raphaël Glucksmann",
    "site": "glucks2027.fr",
@@ -1859,128 +1981,6 @@
      "m": 216,
      "ia": 0,
      "d": "Terra Nova s’emploie à dénigrer un programme énergétique ambitieux, à la hauteur…"
-    }
-   ]
-  },
-  {
-   "cle": "Arthaud",
-   "nom": "Nathalie Arthaud",
-   "site": "nathalie-arthaud.info",
-   "part": 0.0,
-   "bas": 0,
-   "haut": 0,
-   "mots": 4827,
-   "n": 13,
-   "signales": 0,
-   "note": "Site court. Les vidéos et les tracts ne sont pas comptés.",
-   "types": [
-    {
-     "nom": "Présentation",
-     "n": 2,
-     "part": 0
-    },
-    {
-     "nom": "Programme",
-     "n": 11,
-     "part": 0
-    },
-    {
-     "nom": "Actualités",
-     "n": 0,
-     "part": null
-    }
-   ],
-   "extraits": [
-    {
-     "t": "Présentation",
-     "u": "https://www.nathalie-arthaud.info/",
-     "m": 466,
-     "ia": 0,
-     "d": "Je ne suis pas une politicienne professionnelle, je gagne ma vie en…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.nathalie-arthaud.info/",
-     "m": 230,
-     "ia": 0,
-     "d": "Même dans les systèmes prétendument démocratiques, les ouvriers doivent faire grève pour…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir",
-     "m": 479,
-     "ia": 0,
-     "d": "La Fondation pour le logement des défavorisés (anciennement Fondation Abbé-Pierre) dénonce une…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/capitalisme-cest-guerre-165279",
-     "m": 425,
-     "ia": 0,
-     "d": "La guerre est omniprésente dans le monde parce qu’elle est au cœur…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-communisme",
-     "m": 430,
-     "ia": 0,
-     "d": "Le communisme est, au fond, une idée simple : mettre en commun…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-dans-les-entreprises",
-     "m": 317,
-     "ia": 0,
-     "d": "« Les idées deviennent une force quand les masses s'en emparent. »…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/libre-echange-protectionnisme-deux-politiques-bourgeoisie-165657",
-     "m": 344,
-     "ia": 0,
-     "d": "Les capitalistes sont partisans du libre-échange quand ils sont en position de…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-internationalisme",
-     "m": 270,
-     "ia": 0,
-     "d": "Lutte Ouvrière se revendique de l’internationalisme. Le capitalisme s’est développé à l’échelle…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-classe-ouvriere",
-     "m": 465,
-     "ia": 0,
-     "d": "Ces dernières années, le discours dominant, celui des médias et de nombreux…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-renverser-le-capitalisme",
-     "m": 449,
-     "ia": 0,
-     "d": "Le capitalisme est un régime économique dans lequel les capitaux (usines, banques,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/lintelligence-artificielle-210673",
-     "m": 349,
-     "ia": 0,
-     "d": "L’intelligence artificielle (IA) fait le buzz. Et il y a de quoi…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-feminisme",
-     "m": 371,
-     "ia": 0,
-     "d": "L’inégalité sociale entre hommes et femmes n’est ni naturelle ni innée. Elle…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-feminisme",
-     "m": 232,
-     "ia": 0,
-     "d": "Alors on ne peut séparer le combat féministe de celui pour la…"
     }
    ]
   }
