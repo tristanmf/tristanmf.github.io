@@ -3,97 +3,105 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Le Promptomètre — Tristan Mendès France</title>
-<meta name="description" content="Quelle part des textes des sites de campagne 2027 a été rédigée par une IA ? L’estimation, selon Pangram.">
+<title>Le Promptomètre 2027 — Tristan Mendès France</title>
+<meta name="description" content="Quelle part des textes des sites de campagne a été rédigée par une IA ? L’estimation, selon Pangram. Un projet de Tristan Mendès France.">
 <link rel="canonical" href="https://tristan.pro/promptometre/">
-<link rel="icon" type="image/png" href="/favicon.png"><meta name="theme-color" content="#0b0b0f">
+<link rel="icon" type="image/png" href="/favicon.png"><meta name="theme-color" content="#17224a">
 <link rel="stylesheet" href="/assets/fonts/site.css">
 <style>
-:root{--fond:#0b0b0f;--carte:#15151b;--trait:#2a2a33;--encre:#f5f4f0;--gris:#b4b3bd;--feu:#ff6a3d;--piste:#26262f}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--fond);color:var(--encre);font:400 18px/1.5 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-main{max-width:1120px;margin:0 auto;padding:112px 20px 80px}a{color:var(--encre);text-underline-offset:3px}a:hover{color:var(--feu)}
-button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--feu);outline-offset:3px}
-.brouillon{background:#ffd9cc;color:#2a0d04;text-align:center;font-size:15px;padding:8px 16px;border-radius:8px;margin-bottom:32px}
-.haut{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;margin-bottom:72px}
-h1{font:800 clamp(30px,5.2vw,58px)/1.05 Unbounded,sans-serif;letter-spacing:-.03em;margin:0 0 20px}
-.lead{font-size:clamp(20px,2.4vw,25px);line-height:1.35;margin:0 0 24px;max-width:24em}
-.tag{display:inline-block;font:500 clamp(18px,2.4vw,24px)/1 Unbounded,sans-serif;color:#1c0a03;background:var(--feu);border-radius:999px;padding:14px 22px;text-decoration:none}.tag:hover{color:#1c0a03;background:#ff8660}
-.maj{color:var(--gris);font-size:16px;margin:20px 0 0}
-.cadran{margin:0;text-align:center}.cadran svg{width:100%;max-width:440px;display:block;margin:0 auto;overflow:visible}
-.arc{fill:none;stroke-width:22;stroke-linecap:butt}.arc.f{stroke:var(--piste)}.arc.v{stroke:var(--feu)}
-.aiguille{transform-origin:200px 200px}.grad{fill:var(--gris);font:400 14px Barlow,sans-serif}
-.lu{color:var(--encre);font:800 46px/1 Unbounded,sans-serif;margin:6px 0 6px;font-variant-numeric:tabular-nums}.lu.txt{font-size:28px;padding:9px 0}.cadran figcaption{color:var(--gris)}.cadran figcaption b{color:var(--encre);display:block;font-size:21px;font-weight:600}
-h2{font:500 clamp(22px,3vw,32px)/1.15 Unbounded,sans-serif;letter-spacing:-.02em;margin:0 0 10px}.sous{color:var(--gris);margin:0 0 26px;max-width:44em}
-section{margin-bottom:76px;scroll-margin-top:90px}ol.class{list-style:none;margin:0;padding:0}
-.rang{display:grid;grid-template-columns:44px 1fr auto;gap:2px 12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--trait);padding:18px 14px;cursor:pointer;transition:background .2s}
-.rang:hover{background:#121218}.rang[aria-pressed=true]{background:var(--carte)}
-.num{color:var(--gris);font:400 20px "DM Mono",monospace}.qui b{font-size:22px;font-weight:600;display:block;line-height:1.2}.qui small{color:var(--gris);font-size:15px}
-.val{font:800 28px/1 Unbounded,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}.val.txt{font-size:16px;font-weight:500}
-.piste{grid-column:2/-1;height:12px;background:var(--piste);border-radius:0 4px 4px 0;margin-top:12px;overflow:hidden}.piste i{display:block;height:100%;width:calc(var(--p)*1%);background:var(--feu);border-radius:0 4px 4px 0}
-.js .piste i{width:0;transition:width 1s cubic-bezier(.2,.9,.25,1) calc(var(--i)*90ms)}.js .vu .piste i{width:calc(var(--p)*1%)}
-#detail{background:var(--carte);border-radius:14px;padding:28px;scroll-margin-top:90px}#detail h2{margin-bottom:4px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:26px}h3{font-size:18px;font-weight:600;margin:0 0 14px}
-.t{display:grid;grid-template-columns:110px 1fr 84px;gap:12px;align-items:center;margin-bottom:12px;font-size:16px}.t .b{height:10px;background:var(--piste);border-radius:0 4px 4px 0;overflow:hidden}.t .b i{display:block;height:100%;background:var(--feu);border-radius:0 4px 4px 0;transition:width .7s}.t span:last-child{text-align:right;font-variant-numeric:tabular-nums}
-.cases{display:flex;flex-wrap:wrap;gap:6px}.case{width:32px;height:40px;border-radius:5px;background:var(--piste);position:relative;overflow:hidden;display:block;animation:pose .4s both;animation-delay:calc(var(--i)*14ms)}.case i{position:absolute;inset:auto 0 0 0;height:calc(var(--p)*1%);background:var(--feu)}.case:hover,.case:focus-visible{outline:2px solid var(--encre);outline-offset:1px}
-@keyframes pose{from{opacity:0;transform:translateY(8px)}}
-.bulle{min-height:78px;margin-top:14px;font-size:16px;color:var(--gris)}.bulle b{color:var(--encre)}.note{color:var(--gris);font-size:16px;margin:18px 0 0}
-details{margin-top:20px}summary{cursor:pointer;font-weight:500}.tab{overflow-x:auto;margin-top:12px}table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--trait);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+:root{--fond:#17224a;--creux:#101936;--carte:#1f2c5c;--trait:#35447c;--encre:#fff;--gris:#b7c2e6;--v:#8a2bff;--b:#3d7bff;--c:#19d8e8;--l:#8df06a;--j:#f6f04a;--piste:#2a3870;--ech:linear-gradient(90deg,var(--v),var(--b) 18%,var(--c) 38%,var(--l) 58%,var(--j) 80%)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--fond)}body{margin:0;color:var(--encre);font:400 18px/1.5 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+main,.barre,.bas{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}a{color:inherit;text-underline-offset:3px}a:hover{color:var(--c)}button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--j);outline-offset:3px;border-radius:4px}
+.barre{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;font-size:16px}.barre a{display:inline-flex;min-height:44px;align-items:center;text-decoration:none;font-weight:500}.barre a:hover{text-decoration:underline}
+.brouillon{color:var(--j);font-size:14px;margin:0 0 18px}
+h1{font:800 min(7.7vw,88px)/1 Unbounded,sans-serif;letter-spacing:-.045em;margin:0;white-space:nowrap}
+.an{display:flex;align-items:center;gap:40px;margin:6px 0 30px}
+.an strong{font:800 min(18vw,200px)/.95 Unbounded,sans-serif;letter-spacing:-.07em;background:linear-gradient(100deg,var(--v) 0,var(--b) 28%,var(--c) 55%,var(--l) 80%,var(--j));background-size:180% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.07em;animation:onde 7s ease-in-out infinite alternate}
+@keyframes onde{to{background-position:100% 0}}
+.lead{font-size:clamp(23px,2.7vw,31px);line-height:1.2;font-weight:500;margin:0}.lead span{display:block}.lead em{display:block;font-style:normal;color:var(--c);margin-top:12px}.lead span,.lead em{white-space:nowrap}
+.sign{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin:0 0 8px}.tag{font:500 19px/1 Unbounded,sans-serif;color:var(--creux);background:var(--j);border-radius:8px;padding:13px 16px;text-decoration:none}.tag:hover{color:var(--creux);background:#fff}.sign p{margin:0}.sign small{display:block;color:var(--gris);font-size:15px}
+.scene{position:relative;margin:26px 0 10px;user-select:none}.scene svg{display:block;width:100%;overflow:visible;touch-action:manipulation}
+.lu{position:absolute;right:0;top:0;text-align:right;pointer-events:none}.lu b{display:block;font:800 clamp(50px,11vw,118px)/.95 Unbounded,sans-serif;letter-spacing:-.05em;font-variant-numeric:tabular-nums}.lu b.txt{font-size:clamp(23px,4.6vw,46px);line-height:1.2}.lu span{display:block;font-size:clamp(19px,2.4vw,26px);font-weight:600;margin-top:6px;line-height:1.15}.lu small{color:var(--gris);font-size:15px}
+.col{cursor:pointer;outline:none}.col .socle{fill:none;stroke:#5164a6;stroke-width:1.2;transition:stroke .2s}.col:hover .socle,.col:focus-visible .socle{stroke:#fff}.col[aria-pressed=true] .socle{stroke:var(--j);stroke-width:2.4}.col .nom{fill:var(--gris);font:500 13px Barlow,sans-serif}.col[aria-pressed=true] .nom{fill:#fff;font-weight:600}.col .pin rect{fill:#fff}.col .pin text{fill:#101936;font:600 13px Barlow,sans-serif;text-anchor:middle}
+.leg{color:var(--gris);font-size:15px;margin:0 0 64px}
+h2{font:500 clamp(23px,3vw,34px)/1.15 Unbounded,sans-serif;letter-spacing:-.03em;margin:0 0 10px}.sous{color:var(--gris);margin:0 0 22px;max-width:44em}section{margin-bottom:72px;scroll-margin-top:20px}
+ol.class{list-style:none;margin:0;padding:0}.rang{display:grid;grid-template-columns:38px 1fr auto;gap:2px 10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--trait);padding:16px 12px;cursor:pointer}.rang:hover{background:#1b2754}.rang[aria-pressed=true]{background:var(--carte)}
+.num{color:var(--gris);font:400 18px "DM Mono",monospace}.qui b{font-size:21px;font-weight:600;display:block;line-height:1.2}.qui small{color:var(--gris);font-size:15px;display:block;line-height:1.35}.val{font:800 27px/1 Unbounded,sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums;white-space:nowrap}.val.txt{font-size:15px;font-weight:500;letter-spacing:0}
+.piste{grid-column:2/-1;height:14px;background:var(--piste);margin-top:10px;border-radius:0 4px 4px 0;overflow:hidden}.piste i{display:block;height:100%;background:var(--ech);clip-path:inset(0 calc(100% - var(--k,0)*1%) 0 0)}
+#detail{background:var(--creux);border-radius:12px;padding:28px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:24px}h3{font-size:18px;font-weight:600;margin:0 0 14px}
+.t{display:grid;grid-template-columns:104px 1fr 92px;gap:12px;align-items:center;margin-bottom:12px;font-size:16px}.t .piste{grid-column:auto;margin:0;height:10px}.t span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.cases{display:flex;flex-wrap:wrap;gap:6px}.case{width:32px;height:40px;border-radius:4px;background:var(--piste);display:block;overflow:hidden;animation:pose .4s both;animation-delay:calc(var(--i)*14ms)}.case i{display:block;height:100%;background:linear-gradient(0deg,var(--v),var(--b) 18%,var(--c) 38%,var(--l) 58%,var(--j) 80%);clip-path:inset(calc(100% - var(--p)*1%) 0 0 0)}.case:hover,.case:focus-visible,.case.on{outline:2px solid #fff;outline-offset:1px}@keyframes pose{from{opacity:0;transform:translateY(10px)}}
+.case{border:0;padding:0;cursor:pointer}.bulle{min-height:104px;margin-top:14px;font-size:16px;color:var(--gris)}.bulle b{color:#fff}.note{color:var(--gris);font-size:16px;margin:16px 0 0}
+details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.tab{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--trait);vertical-align:top}td.n,th.n{text-align:right;white-space:nowrap}
 .listes{display:grid;grid-template-columns:1fr 1fr;gap:40px}.listes ul{list-style:none;margin:0;padding:0}.listes li{border-top:1px solid var(--trait);padding:14px 0}.listes li span{color:var(--gris);margin-left:10px;font-size:16px}.listes li p{margin:4px 0 0;color:var(--gris);font-size:16px}
 .meth{max-width:44em}.meth p{margin:0 0 16px}.liens{display:flex;flex-wrap:wrap;gap:10px 24px}
-@media(max-width:800px){main{padding-top:92px}.haut,.cols,.listes{grid-template-columns:1fr}.haut{margin-bottom:52px}.rang{grid-template-columns:26px 1fr auto;padding:16px 6px}.qui b{font-size:19px}.val{font-size:22px}.val.txt{font-size:14px}#detail{padding:20px 16px}section{margin-bottom:56px}}
+.bas{border-top:1px solid var(--trait);padding-top:18px;padding-bottom:30px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;font-size:15px;color:var(--gris)}.bas p{margin:0}
+@media(max-width:940px){.an{display:block;margin-bottom:26px}.an strong{display:block;font-size:25.5vw;margin-bottom:14px}}
+@media(max-width:800px){.cols,.listes{grid-template-columns:1fr}.rang{grid-template-columns:26px 1fr auto;padding:14px 4px}.qui b{font-size:19px}.val{font-size:22px}#detail{padding:22px 16px;margin-left:-8px;margin-right:-8px}section{margin-bottom:54px}.leg{margin-bottom:48px}.col .nom{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
-<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div id="tmf-entete" data-vue="productions"></div>
+<header class="barre"><a href="/">tristan.pro</a><a href="/#contact" data-mail>Me contacter</a></header>
 <main>
-<div class="brouillon">Brouillon hors ligne. Textes provisoires, à réécrire par Tristan.</div>
-<header class="haut"><div>
+<p class="brouillon">Brouillon hors ligne, textes provisoires</p>
 <h1>Le Promptomètre</h1>
-<p class="lead">Quelle part des textes des sites de campagne 2027 a été rédigée par une IA ? L’estimation, selon Pangram.</p>
-<a class="tag" href="https://x.com/intent/tweet?text=%23Prompt%C3%B4m%C3%A8tre&url=https%3A%2F%2Ftristan.pro%2Fpromptometre%2F">#Promptomètre</a>
-<p class="maj">Dernière mesure : @@DATE@@. @@SITES@@ sites, @@N@@ extraits, @@MOTS@@ mots.</p></div>
-<figure class="cadran"><svg viewBox="0 0 400 225" role="img" aria-label="Cadran du Promptomètre"><path class="arc f" d="M40 200A160 160 0 0 1 360 200"/><path class="arc v" id="arc" pathLength="100" stroke-dasharray="100 200" stroke-dashoffset="100" d="M40 200A160 160 0 0 1 360 200"/>
-<g class="aiguille" id="aig" style="transform:rotate(-90deg)"><path d="M196 200L200 66L204 200Z" fill="#f5f4f0"/></g><circle cx="200" cy="200" r="11" fill="#f5f4f0"/><text class="grad" x="40" y="222" text-anchor="middle">0 %</text><text class="grad" x="360" y="222" text-anchor="middle">100 %</text></svg>
-<figcaption><div class="lu" id="lu"></div><b id="lunom"></b><span>part des mots attribuée à l’IA, selon Pangram</span></figcaption></figure></header>
+<div class="an"><strong>2027</strong><p class="lead"><span>Quelle part des textes</span><span>des sites de campagne</span><span>a été rédigée par une IA ?</span><em>L’estimation, selon Pangram</em></p></div>
+<div class="sign"><a class="tag" href="https://x.com/intent/tweet?text=%23Prompt%C3%B4m%C3%A8tre&url=https%3A%2F%2Ftristan.pro%2Fpromptometre%2F">#Promptomètre</a><p>Un projet de Tristan Mendès France<small>Dernière mesure : @@DATE@@</small></p></div>
+<div class="scene" id="scene"><div class="lu" aria-live="polite"><b id="lu"></b><span id="lunom"></span><small>selon Pangram</small></div><svg id="iso" role="group" aria-label="Part des textes attribuée à l’IA, par candidat"></svg></div>
+<p class="leg">Un disque vaut 4 % des mots attribués à l’IA. Touchez une colonne pour changer de candidat.</p>
 
-<section id="classement"><h2>Du plus au moins</h2><p class="sous">Choisissez un nom pour voir le détail de la mesure.</p><ol class="class">
+<section id="classement"><h2>Du plus au moins</h2><p class="sous">@@SITES@@ candidats, @@N@@ extraits, @@MOTS@@ mots mesurés.</p><ol class="class">
 @@LIGNES@@
 </ol></section>
-
-<section id="detail" aria-live="polite"></section>
-
+<section id="detail"></section>
 <section class="listes"><div><h2>Hors classement</h2><ul>@@HORS@@</ul></div>
-<div><h2>En attente d’un site</h2><ul><li><b>David Lisnard</b><span>lisnard2027.fr</span><p>Le site de campagne est en ligne, mais encore vide.</p></li><li><b>Marine Le Pen, Éric Zemmour, Fabien Roussel</b><p>Pas de site de campagne trouvé à ce jour.</p></li><li><b>Dominique de Villepin</b><p>Site de son mouvement, pas de site de campagne trouvé.</p></li></ul></div></section>
-
+<div><h2>En attente</h2><ul><li><b>David Lisnard</b><span>lisnard2027.fr</span><p>Site de campagne encore vide.</p></li><li><b>Éric Zemmour</b><span>ericzemmour.fr</span><p>Site en ligne, mais sans texte assez long pour être mesuré.</p></li></ul></div></section>
 <section class="meth"><h2>Comment c’est mesuré</h2>
-<p>Pour chaque site, jusqu’à 30 extraits de 200 à 500 mots environ : la présentation du candidat, des pages du programme tirées au sort et les dernières actualités. Quand une catégorie manque de textes, l’autre complète. Les sites courts sont classés à partir de 10 extraits, avec la mention « site court ». En dessous, ils ne le sont pas.</p>
+<p>Pour chaque candidat, jusqu’à 30 extraits de 200 à 500 mots environ : sa présentation, des pages du programme tirées au sort et les dernières actualités. Quand une catégorie manque de textes, l’autre complète. Quand le site de campagne renvoie au projet publié par le parti, ce projet est compté.</p>
+<p>Les sites courts sont classés à partir de 10 extraits, avec la mention « site court ». En dessous, ils ne le sont pas.</p>
 <p>Chaque extrait passe dans <a href="https://www.pangram.com/">Pangram</a>, un détecteur de textes écrits par IA (version 4.1). Le score est la part des mots qu’il attribue à l’IA. Un extrait est dit « signalé » quand cette part atteint la moitié.</p>
-<p>C’est une estimation, pas une preuve. Un détecteur peut se tromper, et tout le site n’est pas lu. La fourchette indiquée pour chaque candidat montre de combien le score bougerait avec un autre tirage. Deux candidats dont les fourchettes se chevauchent peuvent changer de place.</p>
-<p>Les discours transcrits repérés comme tels et les listes de chiffres sont écartés.</p>
+<p>C’est une estimation, pas une preuve. Un détecteur peut se tromper, et tout le site n’est pas lu. La fourchette de chaque candidat montre de combien le score bougerait avec un autre tirage. Deux candidats dont les fourchettes se chevauchent peuvent changer de place.</p>
+<p>Les pages de discours, les documents PDF, les vidéos et les listes de chiffres ne sont pas comptés.</p>
 <h3>Les données</h3><p class="liens"><a href="donnees.csv" download>Tous les extraits (CSV)</a><a href="donnees.json" download>Données complètes (JSON)</a></p>
-<h3>Vous êtes dans une équipe de campagne ?</h3><p>Votre site a changé ? <a href="#tmf-pied">Écrivez-moi</a>, je referai la mesure.</p></section>
+<h3>Vous êtes dans une équipe de campagne ?</h3><p>Votre site a changé ? <a href="/#contact" data-mail>Écrivez-moi</a>, je referai la mesure.</p></section>
 </main>
-<div id="tmf-pied" data-vue="productions"></div>
+<footer class="bas"><p>Le Promptomètre, un projet de <a href="/">Tristan Mendès France</a></p><p><a href="/#contact" data-mail>Parlons-en</a></p></footer>
 <script id="d" type="application/json">@@JSON@@</script>
 <script>
-const D=JSON.parse(document.getElementById('d').textContent),$=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const lab=p=>p===0?'Rien détecté':p<1?'moins de 1 %':Math.round(p)+' %',nb=n=>n.toLocaleString('fr-FR'),calme=matchMedia('(prefers-reduced-motion:reduce)').matches;let anim=0,pos=0;
-function choisir(cle,defile){const c=D.find(x=>x.cle===cle);document.querySelectorAll('.rang').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cle));
-$('#lunom').textContent=c.nom;
-const lu=$('#lu');lu.classList.toggle('txt',c.part<1);cancelAnimationFrame(anim);const de=pos,t0=performance.now();
-const poser=(v,fin)=>{pos=v;$('#arc').style.strokeDashoffset=100-v;$('#arc').style.opacity=v>.05?1:0;$('#aig').style.transform='rotate('+(-90+v*1.8)+'deg)';lu.textContent=fin||c.part<1?lab(c.part):Math.round(v)+' %'};
-if(calme)poser(c.part,true);else(function pas(t){const k=Math.min(1,Math.max(0,(t-t0)/1100));poser(k<1?de+(c.part-de)*(1-Math.pow(1-k,4)):c.part,k===1);if(k<1)anim=requestAnimationFrame(pas)})(t0)
-$('#detail').innerHTML=`<h2>${esc(c.nom)}</h2><p class="sous" style="margin:0"><a href="https://${esc(c.site)}/" rel="nofollow noopener">${esc(c.site)}</a> · ${c.part?`score ${lab(c.part)}, fourchette de ${c.bas} à ${c.haut} %`:'aucun passage attribué à l’IA dans les extraits mesurés'}</p>
-<div class="cols"><div><h3>Part attribuée à l’IA, par type de texte</h3>${c.types.map(t=>`<div class="t"><span>${t.nom}</span><span class="b"><i style="width:${t.part||0}%"></i></span><span>${t.part===null?'aucun texte':t.part?t.part+' %':'rien'}</span></div>`).join('')}${c.note?`<p class="note">${esc(c.note)}</p>`:''}</div>
-<div><h3>Les ${c.n} extraits mesurés</h3><div class="cases">${c.extraits.map((x,i)=>`<a class="case" data-i="${i}" style="--p:${x.ia};--i:${i}" href="${esc(x.u)}" target="_blank" rel="nofollow noopener" aria-label="Extrait ${i+1}, ${x.t}, ${x.ia} % attribué à l’IA"><i></i></a>`).join('')}</div><div class="bulle" id="bulle">Une case par extrait, remplie selon la part attribuée à l’IA. Touchez ou survolez une case pour lire le début de l’extrait.</div></div></div>
+const D=JSON.parse(document.getElementById('d').textContent),K=D.filter(c=>c.n>=10),$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const lab=p=>p===0?'Rien détecté':p<1?'moins de 1 %':Math.round(p)+' %',calme=matchMedia('(prefers-reduced-motion:reduce)').matches,ease=k=>1-Math.pow(1-k,3);
+// Une seule horloge pour tout : le chiffre et le dessin ne peuvent pas se contredire.
+function jouer(ms,f){if(calme){f(1);return()=>{}}let id,t0=performance.now();const pas=t=>{const k=Math.min(1,Math.max(0,(t-t0)/ms));f(k);if(k<1)id=requestAnimationFrame(pas)};id=requestAnimationFrame(pas);return()=>cancelAnimationFrame(id)}
+// Contact : adresse reconstituée au clic, comme sur le reste du site.
+const A=[106,118,117,123,104,106,123],B=[123,121,112,122,123,104,117,53,119,121,118],m=a=>a.map(c=>String.fromCharCode(c-7)).join('');
+$$('[data-mail]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();location.href='mai'+'lto:'+m(A)+String.fromCharCode(64)+m(B)+'?subject='+encodeURIComponent('Le Promptomètre')}));
+// Colonnes de disques
+const PAS=4,TEINTES=[[0,138,43,255],[18,61,123,255],[38,25,216,232],[58,141,240,106],[80,246,240,74]];
+const teinte=(p,f=1)=>{let i=0;while(i<TEINTES.length-2&&p>TEINTES[i+1][0])i++;const a=TEINTES[i],b=TEINTES[i+1],k=Math.min(1,Math.max(0,(p-a[0])/(b[0]-a[0])));return'rgb('+[1,2,3].map(j=>Math.round((a[j]+(b[j]-a[j])*k)*f)).join()+')'};
+let cle=K[0].cle,avance=0,geo;
+function disque(x,y,r,h,p){const e=r*.42;return`<path d="M${x-r} ${y-h}V${y}A${r} ${e} 0 0 0 ${x+r} ${y}V${y-h}Z" fill="${teinte(p,.72)}"/><ellipse cx="${x}" cy="${y-h}" rx="${r}" ry="${e}" fill="${teinte(p)}"/>`}
+function pile(c,i,k){const g=geo,x=g.x(i),y=g.y(i),p=c.part*k;let s='';for(let v=0;v<p-.01;v+=PAS){const part=Math.min(PAS,p-v),h=Math.max(1,(g.dh-g.jeu)*part/PAS);s+=disque(x,y-v/PAS*g.dh,g.r,h,v+part)}
+const haut=y-p/PAS*g.dh-g.r*.42,t=c.part===0?'rien':c.part<1?'< 1 %':Math.round(p)+' %',w=t.length*6.6+8;return s+`<g class="pin" transform="translate(${x} ${haut-9})"><path d="M-4 -3L4 -3L0 4Z" fill="#fff"/><rect x="${-w/2}" y="-21" width="${w}" height="19" rx="5"/><text y="-7">${t}</text></g>`}
+function scene(){const W=$('#iso').clientWidth||335,n=K.length,mob=W<640,pad=mob?20:56,dx=(W-pad-(mob?16:50))/(n-1),r=Math.min(dx*(mob?.4:.36),34),pente=mob?3:9,maxi=Math.ceil(K[0].part/PAS),dh=mob?15.5:21,hautMax=maxi*dh,base=hautMax+50+(n-1)*pente*0,bas=mob?100:118,H=base+bas;
+geo={r,dh,jeu:mob?3:4,x:i=>pad+i*dx,y:i=>base+(n-1-i)*pente*.0+i*pente*.0};const svg=$('#iso');svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';
+svg.innerHTML=K.map((c,i)=>{const x=geo.x(i),y=geo.y(i),e=r*.42;return`<g class="col" tabindex="0" role="button" data-c="${esc(c.cle)}" aria-pressed="${c.cle===cle}" aria-label="${esc(c.nom)}, ${lab(c.part)}"><rect x="${x-dx/2}" y="0" width="${dx}" height="${H}" fill="transparent"/><ellipse class="socle" cx="${x}" cy="${y}" rx="${r*1.22}" ry="${e*1.22}"/><g class="pile">${pile(c,i,avance)}</g><text class="nom" text-anchor="end" transform="translate(${x+6} ${y+r*.6+14}) rotate(-52)">${esc(c.nom.replace(/^\S+ (de )?/,''))}</text></g>`}).join('');
+$$('.col').forEach(g=>{const f=()=>choisir(g.dataset.c);g.addEventListener('click',f);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})})}
+function dessiner(k){const n=K.length;$$('.pile').forEach((g,i)=>{const d=i*.05,q=Math.min(1,Math.max(0,(k-d)/(1-n*.05)));g.innerHTML=pile(K[i],i,ease(q))})}
+// Grand chiffre
+let stop=()=>{},vu=0;function compter(c,ms){stop();const de=vu,lu=$('#lu');$('#lunom').textContent=c.nom;lu.classList.toggle('txt',c.part<1);stop=jouer(ms,k=>{vu=de+(c.part-de)*ease(k);lu.textContent=c.part<1?lab(c.part):Math.round(vu)+' %'})}
+function barres(z,ms=900){z.forEach((b,i)=>{const v=+b.dataset.v,t=b.dataset.n&&$('#'+b.dataset.n);jouer(ms+i*90,k=>{const q=ease(k)*v;b.style.setProperty('--k',q);if(t&&v>=1)t.textContent=Math.round(q)+' %'})})}
+function choisir(x,defile,ms=700){const c=D.find(y=>y.cle===x);cle=x;$$('.rang,.col').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===x));compter(c,ms);
+$('#detail').innerHTML=`<h2>${esc(c.nom)}</h2><p class="sous" style="margin:0"><a href="https://${esc(c.site)}/" rel="nofollow noopener">${esc(c.site)}</a><br>${c.part>=1?`${lab(c.part)} des mots attribués à l’IA, fourchette de ${c.bas} à ${c.haut} %`:c.part?'Moins de 1 % des mots attribués à l’IA':'Aucun passage attribué à l’IA dans les extraits mesurés'}</p>
+<div class="cols"><div><h3>Par type de texte</h3>${c.types.map(t=>`<div class="t"><span>${t.nom}</span><span class="piste"><i data-v="${t.part||0}"></i></span><span>${t.part===null?'aucun texte':t.part?t.part+' %':'rien'}</span></div>`).join('')}${c.note?`<p class="note">${esc(c.note)}</p>`:''}</div>
+<div><h3>Les ${c.n} extraits mesurés</h3><div class="cases">${c.extraits.map((x,i)=>`<button type="button" class="case" data-i="${i}" style="--p:${x.ia};--i:${i}" aria-label="Extrait ${i+1}, ${x.t}, ${x.ia} % attribué à l’IA"><i></i></button>`).join('')}</div><div class="bulle" id="bulle">Une case par extrait, remplie selon la part attribuée à l’IA. Touchez une case pour lire le début du texte.</div></div></div>
 <details><summary>Voir le tableau des extraits</summary><div class="tab"><table><thead><tr><th>Type</th><th>Début de l’extrait</th><th class="n">Mots</th><th class="n">Selon Pangram</th></tr></thead><tbody>${c.extraits.map(x=>`<tr><td>${x.t}</td><td><a href="${esc(x.u)}" rel="nofollow noopener" target="_blank">${esc(x.d)}</a></td><td class="n">${x.m}</td><td class="n">${x.ia} %</td></tr>`).join('')}</tbody></table></div></details>`;
-const voir=ev=>{const a=ev.target.closest('.case');if(!a)return;const x=c.extraits[a.dataset.i];$('#bulle').innerHTML=`<b>${x.ia} % attribué à l’IA</b> · ${x.t}, ${x.m} mots<br>« ${esc(x.d)} »`};const k=$('.cases');k.addEventListener('mouseover',voir);k.addEventListener('focusin',voir);
-if(defile)$('#detail').scrollIntoView({block:'nearest',behavior:calme?'auto':'smooth'})}
-document.querySelectorAll('.rang').forEach(b=>b.addEventListener('click',()=>choisir(b.dataset.c,true)));
-new IntersectionObserver((es,o)=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vu');o.disconnect()}}),{threshold:.15}).observe($('.class'));
-setTimeout(()=>choisir(D[0].cle),calme?0:350);
+const z=$('.cases'),voir=ev=>{const a=ev.target.closest('.case');if(!a)return;const x=c.extraits[a.dataset.i];$$('.case.on').forEach(q=>q.classList.remove('on'));a.classList.add('on');$('#bulle').innerHTML=`<b>${x.ia} % attribué à l’IA</b>, ${x.t.toLowerCase()}, ${x.m} mots<br>« ${esc(x.d)} »<br><a href="${esc(x.u)}" target="_blank" rel="nofollow noopener">Ouvrir la page</a>`};z.addEventListener('click',voir);z.addEventListener('mouseover',voir);z.addEventListener('focusin',voir);
+barres($$('#detail [data-v]'));if(defile)$('#detail').scrollIntoView({behavior:calme?'auto':'smooth',block:'start'})}
+scene();choisir(cle,false,1900);jouer(2300,k=>{avance=k;dessiner(k)});
+$$('.rang').forEach(b=>b.addEventListener('click',()=>choisir(b.dataset.c,true)));
+let L=innerWidth;addEventListener('resize',()=>{if(innerWidth!==L){L=innerWidth;avance=1;scene();dessiner(1)}});
+// Barres du classement : elles partent de zéro quand on arrive dessus.
+new IntersectionObserver((es,o)=>{if(es.some(x=>x.isIntersecting)){o.disconnect();barres($$('.class [data-v]'),1000)}},{threshold:.05}).observe($('.class'));
 </script>
-<script src="/vendor/react.production.min.js"></script><script src="/vendor/react-dom.production.min.js"></script><script src="/vendor/framer-motion.js"></script><script src="/app.js"></script>
 </body></html>

@@ -380,6 +380,86 @@
    ]
   },
   {
+   "cle": "Roussel",
+   "nom": "Fabien Roussel",
+   "site": "fabienroussel2027.fr",
+   "part": 26.7,
+   "bas": 5,
+   "haut": 52,
+   "mots": 2832,
+   "n": 7,
+   "signales": 1,
+   "note": "Sept extraits utilisables.",
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 0,
+     "part": null
+    },
+    {
+     "nom": "Programme",
+     "n": 4,
+     "part": 42
+    },
+    {
+     "nom": "Actualités",
+     "n": 3,
+     "part": 5
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Programme",
+     "u": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "m": 488,
+     "ia": 83,
+     "d": "Après la forte hausse des prix de 2022-2023, qui a fait baisser…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "m": 487,
+     "ia": 20,
+     "d": "Pour la financer, il compte sur plus d'emplois et de meilleurs salaires…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "m": 486,
+     "ia": 41,
+     "d": "Après la suppression de la contribution à l'audiovisuel public en 2022, le…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "m": 215,
+     "ia": 0,
+     "d": "Parallèlement, deux millions de logements seraient produits en cinq ans, dont 200…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.fabienroussel2027.fr/posts",
+     "m": 414,
+     "ia": 0,
+     "d": "Invité de RCF Radio Notre-Dame le jour des annonces d'Emmanuel Macron sur…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.fabienroussel2027.fr/posts",
+     "m": 483,
+     "ia": 0,
+     "d": "Fabien Roussel a détaillé les votes du RN à l'Assemblée nationale :…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.fabienroussel2027.fr/posts",
+     "m": 259,
+     "ia": 21,
+     "d": "Fabien Roussel tend la main au monde du travail autour de priorités…"
+    }
+   ]
+  },
+  {
    "cle": "Attal",
    "nom": "Gabriel Attal",
    "site": "attalpresident.fr",
@@ -624,13 +704,13 @@
    "cle": "Dupont-Aignan",
    "nom": "Nicolas Dupont-Aignan",
    "site": "dupontaignan.fr",
-   "part": 12.5,
-   "bas": 0,
-   "haut": 44,
-   "mots": 2024,
-   "n": 5,
-   "signales": 1,
-   "note": "Cinq extraits utilisables seulement, dont un signalé.",
+   "part": 12.6,
+   "bas": 5,
+   "haut": 22,
+   "mots": 13162,
+   "n": 30,
+   "signales": 4,
+   "note": "Son site de campagne renvoie au projet de Debout la France. Seules les pages marquées « Projet 2027 » sont comptées.",
    "types": [
     {
      "nom": "Présentation",
@@ -639,8 +719,8 @@
     },
     {
      "nom": "Programme",
-     "n": 0,
-     "part": null
+     "n": 25,
+     "part": 13
     },
     {
      "nom": "Actualités",
@@ -655,6 +735,104 @@
      "m": 470,
      "ia": 0,
      "d": "Monique, 76 ans, 1 500 € de retraite après une vie de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/logement/",
+     "m": 500,
+     "ia": 0,
+     "d": "• Entrée en vigueur progressive de la loi Climat et résilience qui…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/produire-en-france/",
+     "m": 447,
+     "ia": 0,
+     "d": "Après vingt ans de délocalisations successives, notre industrie manufacturière s’est rétrécie, selon…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+     "m": 486,
+     "ia": 0,
+     "d": "Comment continuer à accepter l’inégalité absurde des revenus entre les femmes et…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/instruction-publique/",
+     "m": 488,
+     "ia": 0,
+     "d": "« Une société qui n’enseigne pas est une société qui ne s’aime…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/handicap/",
+     "m": 488,
+     "ia": 7,
+     "d": "Notre pays compte environ 12 millions de personnes en situation de handicap,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+     "m": 473,
+     "ia": 0,
+     "d": "Les gouvernements de la présidence Macron n’ont cessé de harceler les automobilistes…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/securite/",
+     "m": 409,
+     "ia": 92,
+     "d": "Jamais l’offensive contre l’ordre public n’a été aussi frontale. En une décennie,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+     "m": 435,
+     "ia": 28,
+     "d": "L’esprit de la Ve République a été trahi par les partis. Nos…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+     "m": 463,
+     "ia": 0,
+     "d": "« La France vient du fond des âges. Les siècles l’appellent. Mais…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/economie-travail/",
+     "m": 481,
+     "ia": 0,
+     "d": "La France paie le prix exorbitant de la politique dictée par l’Union…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+     "m": 494,
+     "ia": 0,
+     "d": "Dans ses « Mémoires d’espoir », le général de Gaulle écrivait :…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+     "m": 301,
+     "ia": 88,
+     "d": "On entend souvent dire que seule l’Europe peut garantir une vraie souveraineté…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/defense/",
+     "m": 440,
+     "ia": 0,
+     "d": "« Il faut que la défense de la France soit française. C’est…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+     "m": 464,
+     "ia": 0,
+     "d": "La France est une grande nation libre et millénaire. Son peuple s’est…"
     },
     {
      "t": "Actualités",
@@ -683,6 +861,83 @@
      "m": 309,
      "ia": 82,
      "d": "La petite Lyhanna a été arrachée à la vie dans des circonstances…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+     "m": 444,
+     "ia": 0,
+     "d": "La France, ayant renoncé à ses frontières, a aussi renoncé à son…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+     "m": 496,
+     "ia": 0,
+     "d": "Le nombre d’inscrits au registre des Français de l’Étranger au 31 décembre…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/famille/",
+     "m": 485,
+     "ia": 0,
+     "d": "La Déclaration universelle des droits de l’homme affirme dans son article 16…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/agriculture/",
+     "m": 494,
+     "ia": 37,
+     "d": "L’agriculture française traverse une période critique. Soumise à une pression constante de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+     "m": 492,
+     "ia": 19,
+     "d": "La culture n’est pas un luxe, mais une nécessité. La culture n’est…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/justice/",
+     "m": 497,
+     "ia": 67,
+     "d": "Depuis plus de vingt ans, l’institution judiciaire française s’enlise dans un double…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/logement/",
+     "m": 469,
+     "ia": 0,
+     "d": "La tension sur le marché locatif s’explique aussi par la concentration des…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/logement/",
+     "m": 415,
+     "ia": 0,
+     "d": "Réformer intégralement la loi Climat et Résilience pour mettre fin à l’objectif…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/produire-en-france/",
+     "m": 290,
+     "ia": 0,
+     "d": "Mettre en place un étiquetage obligatoire sur les marchandises pour indiquer précisément…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+     "m": 485,
+     "ia": 0,
+     "d": "Ce fait divers marque durablement l’opinion publique, entraînant en 1999 une réforme…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.debout-la-france.fr/projet/instruction-publique/",
+     "m": 202,
+     "ia": 0,
+     "d": "Recréer les écoles normales d’instituteurs et calquer leur fonctionnement sur celui des…"
     }
    ]
   },
@@ -924,6 +1179,128 @@
      "m": 402,
      "ia": 100,
      "d": "Interrogé par des parents, des professeurs et des élèves, Édouard Philippe défend…"
+    }
+   ]
+  },
+  {
+   "cle": "Le Pen",
+   "nom": "Marine Le Pen",
+   "site": "marinelepen.com",
+   "part": 6.0,
+   "bas": 0,
+   "haut": 16,
+   "mots": 5261,
+   "n": 13,
+   "signales": 1,
+   "note": "Site court. Les discours et les tracts en PDF ne sont pas comptés. Pas de programme détaillé en ligne sur ce site le jour de la mesure.",
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 1,
+     "part": 0
+    },
+    {
+     "nom": "Programme",
+     "n": 0,
+     "part": null
+    },
+    {
+     "nom": "Actualités",
+     "n": 12,
+     "part": 6
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://marinelepen.com/biographie",
+     "m": 368,
+     "ia": 0,
+     "d": "Marine Le Pen a grandi dans le tumulte. Avocate de formation, mère…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/acces-a-leau-dans-les-outremers-le-vote-sectaire-du-parlement-empeche-ladoption-de-la-resolution-du-rassemblement-national",
+     "m": 372,
+     "ia": 0,
+     "d": "Ce 8 octobre, unis dans le même sectarisme, la gauche et le…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/communique-de-marine-le-pen-et-jordan-bardella-sur-la-deterioration-de-la-situation-securitaire-en-europe-et-les-actions-hybrides-russes",
+     "m": 498,
+     "ia": 0,
+     "d": "Communiqué de Marine Le Pen et Jordan Bardella sur la détérioration de…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+     "m": 480,
+     "ia": 0,
+     "d": "À six mois de l’élection présidentielle française et dans un contexte européen…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+     "m": 455,
+     "ia": 0,
+     "d": "À l'occasion d'une grande conférence de presse, en présence de Jordan Bardella…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+     "m": 472,
+     "ia": 0,
+     "d": "Marine Le Pen s’est rendue, le jeudi 19 novembre, au Grand Oral…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+     "m": 500,
+     "ia": 0,
+     "d": "« Je refuse de n’avoir qu’à proposer aux Français, par lâcheté, que…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
+     "m": 478,
+     "ia": 0,
+     "d": "Le 12 octobre 2026, à Moissac (Tarn-et-Garonne), Marine Le Pen a fait…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/communique-de-marine-le-pen-et-jordan-bardella-sur-la-deterioration-de-la-situation-securitaire-en-europe-et-les-actions-hybrides-russes",
+     "m": 219,
+     "ia": 100,
+     "d": "La France ne saurait, de plus, laisser impunie toute action hostile entreprise…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+     "m": 214,
+     "ia": 0,
+     "d": "Marine Le Pen annonce deux premières mesures pour rétablir une fiscalité plus…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+     "m": 488,
+     "ia": 19,
+     "d": "Une fois élue présidente, Marine Le Pen fera voter une loi-programme sur…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+     "m": 460,
+     "ia": 0,
+     "d": "Pendant la vie active, les Français partent en moyenne avec 39 annuités…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
+     "m": 257,
+     "ia": 1,
+     "d": "Marine Le Pen veut aussi mettre fin aux ruptures qui « perturbent…"
     }
    ]
   },
@@ -1206,10 +1583,10 @@
    "part": 0.0,
    "bas": 0,
    "haut": 0,
-   "mots": 696,
-   "n": 2,
+   "mots": 4827,
+   "n": 13,
    "signales": 0,
-   "note": "Deux extraits utilisables seulement.",
+   "note": "Site court. Les vidéos et les tracts ne sont pas comptés.",
    "types": [
     {
      "nom": "Présentation",
@@ -1218,8 +1595,8 @@
     },
     {
      "nom": "Programme",
-     "n": 0,
-     "part": null
+     "n": 11,
+     "part": 0
     },
     {
      "nom": "Actualités",
@@ -1241,6 +1618,324 @@
      "m": 230,
      "ia": 0,
      "d": "Même dans les systèmes prétendument démocratiques, les ouvriers doivent faire grève pour…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir",
+     "m": 479,
+     "ia": 0,
+     "d": "La Fondation pour le logement des défavorisés (anciennement Fondation Abbé-Pierre) dénonce une…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/capitalisme-cest-guerre-165279",
+     "m": 425,
+     "ia": 0,
+     "d": "La guerre est omniprésente dans le monde parce qu’elle est au cœur…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-communisme",
+     "m": 430,
+     "ia": 0,
+     "d": "Le communisme est, au fond, une idée simple : mettre en commun…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-dans-les-entreprises",
+     "m": 317,
+     "ia": 0,
+     "d": "« Les idées deviennent une force quand les masses s'en emparent. »…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/libre-echange-protectionnisme-deux-politiques-bourgeoisie-165657",
+     "m": 344,
+     "ia": 0,
+     "d": "Les capitalistes sont partisans du libre-échange quand ils sont en position de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-internationalisme",
+     "m": 270,
+     "ia": 0,
+     "d": "Lutte Ouvrière se revendique de l’internationalisme. Le capitalisme s’est développé à l’échelle…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-classe-ouvriere",
+     "m": 465,
+     "ia": 0,
+     "d": "Ces dernières années, le discours dominant, celui des médias et de nombreux…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-renverser-le-capitalisme",
+     "m": 449,
+     "ia": 0,
+     "d": "Le capitalisme est un régime économique dans lequel les capitaux (usines, banques,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/lintelligence-artificielle-210673",
+     "m": 349,
+     "ia": 0,
+     "d": "L’intelligence artificielle (IA) fait le buzz. Et il y a de quoi…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-feminisme",
+     "m": 371,
+     "ia": 0,
+     "d": "L’inégalité sociale entre hommes et femmes n’est ni naturelle ni innée. Elle…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-feminisme",
+     "m": 232,
+     "ia": 0,
+     "d": "Alors on ne peut séparer le combat féministe de celui pour la…"
+    }
+   ]
+  },
+  {
+   "cle": "Villepin",
+   "nom": "Dominique de Villepin",
+   "site": "villepin.fr",
+   "part": 0.0,
+   "bas": 0,
+   "haut": 0,
+   "mots": 13747,
+   "n": 30,
+   "signales": 0,
+   "note": "Son site de campagne renvoie au programme publié par La France humaniste : les extraits viennent des deux sites.",
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 2,
+     "part": 0
+    },
+    {
+     "nom": "Programme",
+     "n": 28,
+     "part": 0
+    },
+    {
+     "nom": "Actualités",
+     "n": 0,
+     "part": null
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://lafrancehumaniste.fr/dominique-de-villepin.html",
+     "m": 265,
+     "ia": 1,
+     "d": "Diplomate de formation, écrivain et essayiste, Dominique de Villepin défend une France…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://villepin.fr/",
+     "m": 480,
+     "ia": 0,
+     "d": "Après plus d’un mois d’une crise sociale telle que nous n’en avions…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+     "m": 442,
+     "ia": 0,
+     "d": "La vie chère, c’est un symptôme criant de notre impuissance nationale. Vingt…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html",
+     "m": 495,
+     "ia": 0,
+     "d": "La promesse d’égalité de 1789 n’a pas été tenue. L’universalité de la…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+     "m": 490,
+     "ia": 0,
+     "d": "Chaque jour en France, l’école, les enseignants, les élèves accomplissent un petit…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+     "m": 491,
+     "ia": 0,
+     "d": "Nous vivons en France dans un nuage de mensonges. On refuse de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+     "m": 487,
+     "ia": 0,
+     "d": "Ceci est le premier projet présidentiel de 2027 à essayer de se…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+     "m": 429,
+     "ia": 0,
+     "d": "Je partage mes inquiétudes de longue date. Notre pays est fragile. La…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html",
+     "m": 469,
+     "ia": 0,
+     "d": "Nous sommes les héritiers d’un vaste aménagement du territoire par la génération…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+     "m": 488,
+     "ia": 0,
+     "d": "Première dérive, nous avons basculé dans l’illusion majoritaire. Tout le monde semble…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-19.html",
+     "m": 337,
+     "ia": 0,
+     "d": "J’ai proposé pour cette entreprise de maîtrise de notre destin et de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/justice-sociale.html",
+     "m": 474,
+     "ia": 0,
+     "d": "Quatre axes : renforcer la démocratie sociale, rendre sa valeur au travail,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
+     "m": 454,
+     "ia": 0,
+     "d": "À force de complexité, d’abandons, de contradictions, l’action de l’État est devenue…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html",
+     "m": 500,
+     "ia": 0,
+     "d": "La culture est la nouvelle ligne de front du monde. C’est là…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-9.html",
+     "m": 486,
+     "ia": 0,
+     "d": "Les Outre-mer incarnent la singularité de la France. Ils en sont les…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+     "m": 449,
+     "ia": 0,
+     "d": "Parler de sécurité et de souveraineté nationale il y a vingt ans,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html",
+     "m": 479,
+     "ia": 0,
+     "d": "Le premier legs de la France à l’humanité, ce sont ses découvertes…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+     "m": 479,
+     "ia": 0,
+     "d": "Notre modèle économique est à bout de souffle. Pire, il génère des…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+     "m": 458,
+     "ia": 0,
+     "d": "Je veux porter une écologie solidaire qui change radicalement notre regard. Nous…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+     "m": 466,
+     "ia": 0,
+     "d": "L’amélioration de la santé de la population française est le grand accomplissement…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+     "m": 423,
+     "ia": 0,
+     "d": "Jamais les défis intérieurs et les menaces extérieures de la France n’ont…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
+     "m": 462,
+     "ia": 0,
+     "d": "À chaque moment clé de la vie, l’action publique doit se fixer…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+     "m": 475,
+     "ia": 0,
+     "d": "La troisième vérité qui doit s’imposer à nous, c’est qu’il ne s’agit…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html",
+     "m": 493,
+     "ia": 0,
+     "d": "Il est un mot que nous avons abandonné dans les dernières années,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-4.html",
+     "m": 434,
+     "ia": 0,
+     "d": "Il est absurde aujourd’hui de vouloir construire un projet d’avenir sans partir…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html",
+     "m": 465,
+     "ia": 0,
+     "d": "La violence semble prendre possession de notre société, avec sa logique de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+     "m": 451,
+     "ia": 0,
+     "d": "Le travail structure la société. Il permet d’accomplir sa vie, de trouver…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+     "m": 446,
+     "ia": 0,
+     "d": "Tous les grands empires de notre temps préfèreraient voir l’Europe divisée plutôt…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+     "m": 497,
+     "ia": 0,
+     "d": "Les augmentations mécaniques ou volontaires du SMIC, aussi souhaitables qu’elles puissent être,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+     "m": 483,
+     "ia": 0,
+     "d": "Nous sommes assis sur un stock de logements et un modèle immobilier…"
     }
    ]
   }
