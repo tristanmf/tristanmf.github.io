@@ -42,6 +42,7 @@ h1{font:800 min(7.7vw,88px)/1 Unbounded,sans-serif;letter-spacing:-.045em;margin
 @keyframes onde{to{background-position:100% 0}}
 .quatre{position:relative;width:max-content}.beta{position:absolute;right:-.5em;bottom:-.1em;transform:rotate(-7deg);font:800 clamp(15px,1.9vw,22px)/1 Unbounded,sans-serif;letter-spacing:-.02em;color:var(--creux);background:var(--j);padding:.42em .6em .5em;border-radius:.4em;text-decoration:none;box-shadow:0 0 0 4px var(--fond);animation:colle .5s 1.2s both cubic-bezier(.2,1.6,.4,1)}.beta:hover{color:var(--creux);background:#fff}@keyframes colle{from{opacity:0;transform:rotate(12deg) scale(1.7)}}
 .qui small strong{color:#fff;font-weight:600}.petits{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 40px}.petits li{border-top:1px solid var(--trait);padding:14px 0}.petits li span{color:var(--gris);margin-left:10px;font-size:16px}.petits li p{margin:4px 0 0;color:var(--gris);font-size:16px}
+.but{max-width:44em;border-left:4px solid var(--j);padding-left:20px}.but p{margin:0 0 10px}.but p:last-child{margin:0}
 .chantier{margin:20px 0 0;color:var(--gris);max-width:40em;font-size:17px}.chantier b{color:var(--j);font-weight:600}
 .lead{font-size:clamp(23px,2.7vw,31px);line-height:1.2;font-weight:500;margin:0}.lead span{display:block}.lead em{display:block;font-style:normal;color:var(--c);margin-top:12px}.lead span,.lead em{white-space:nowrap}
 .sign{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin:0 0 8px}.tag{font:500 19px/1 Unbounded,sans-serif;color:var(--creux);background:var(--j);border-radius:8px;padding:13px 16px;text-decoration:none}.tag:hover{color:var(--creux);background:#fff}.sign p{margin:0}.sign small{display:block;color:var(--gris);font-size:15px}
@@ -77,6 +78,9 @@ details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.ta
 <div class="scene" id="scene"><div class="lu" aria-live="polite"><b id="lu">0 %</b><span id="lunom"></span><small>selon Pangram</small></div><svg id="iso" role="group" aria-label="Part des textes attribuée à l’IA, par candidat"></svg></div>
 <p class="leg"><span id="dix" hidden>Les dix premiers, la suite dans le classement. </span>Un disque vaut 4 % des mots attribués à l’IA. Touchez une colonne pour changer de candidat.</p>
 
+<section class="but" id="objectif"><h2>L’objectif</h2>
+<p>L’objectif de ce site, c’est de sensibiliser aux usages de l’IA. Et aussi d’inciter les équipes de campagne à être transparentes sur leurs usages. Le but n’est pas de les afficher.</p>
+<p>Je le fais moi-même ici : ce site a été fait avec de l’IA, avec des textes que j’ai retravaillés après.</p></section>
 <section id="classement"><h2>Du plus au moins</h2><p class="sous">Candidats à la présidentielle 2027 testés dans les sondages récents. Le pourcentage porte sur tous les mots analysés, dont le nombre est indiqué. Au total : @@SITES@@ candidats et @@MOTS@@ mots.</p><ol class="class">
 @@LIGNES@@
 </ol></section>

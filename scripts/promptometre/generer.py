@@ -65,6 +65,10 @@ Candidats testés par au moins deux instituts de sondage dans les 45 derniers jo
 
 """+"\n".join(f"- {c['nom']} ({c['site']}) : {lab(c['part'])} sur {nb(c['mots'])} mots, chiffre fragile" for c in H)+f"""
 
+## L’objectif
+
+Sensibiliser aux usages de l’IA et inciter les équipes de campagne à être transparentes sur leurs usages. Le but n’est pas de les afficher. Ce site a lui-même été fait avec de l’IA, avec des textes retravaillés ensuite par Tristan Mendès France.
+
 ## Comment lire ces chiffres
 
 - Version bêta : les sites se remplissent encore, les chiffres vont bouger. Citer la date de mesure et le nombre de mots analysés.
