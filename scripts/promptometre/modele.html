@@ -19,6 +19,8 @@ h1{font:800 min(7.7vw,88px)/1 Unbounded,sans-serif;letter-spacing:-.045em;margin
 .an{display:flex;align-items:center;gap:40px;margin:6px 0 30px}
 .an strong{font:800 min(18vw,200px)/.95 Unbounded,sans-serif;letter-spacing:-.07em;background:linear-gradient(100deg,var(--v) 0,var(--b) 28%,var(--c) 55%,var(--l) 80%,var(--j));background-size:180% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.07em;animation:onde 7s ease-in-out infinite alternate}
 @keyframes onde{to{background-position:100% 0}}
+.quatre{position:relative;width:max-content}.beta{position:absolute;right:-.5em;bottom:-.1em;transform:rotate(-7deg);font:800 clamp(15px,1.9vw,22px)/1 Unbounded,sans-serif;letter-spacing:-.02em;color:var(--creux);background:var(--j);padding:.42em .6em .5em;border-radius:.4em;text-decoration:none;box-shadow:0 0 0 4px var(--fond);animation:colle .5s 1.2s both cubic-bezier(.2,1.6,.4,1)}.beta:hover{color:var(--creux);background:#fff}@keyframes colle{from{opacity:0;transform:rotate(12deg) scale(1.7)}}
+.chantier{margin:20px 0 0;color:var(--gris);max-width:40em;font-size:17px}.chantier b{color:var(--j);font-weight:600}
 .lead{font-size:clamp(23px,2.7vw,31px);line-height:1.2;font-weight:500;margin:0}.lead span{display:block}.lead em{display:block;font-style:normal;color:var(--c);margin-top:12px}.lead span,.lead em{white-space:nowrap}
 .sign{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin:0 0 8px}.tag{font:500 19px/1 Unbounded,sans-serif;color:var(--creux);background:var(--j);border-radius:8px;padding:13px 16px;text-decoration:none}.tag:hover{color:var(--creux);background:#fff}.sign p{margin:0}.sign small{display:block;color:var(--gris);font-size:15px}
 .scene{position:relative;margin:26px 0 10px;user-select:none}.scene svg{display:block;width:100%;overflow:visible;touch-action:manipulation}
@@ -37,7 +39,7 @@ details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.ta
 .listes{display:grid;grid-template-columns:1fr 1fr;gap:40px}.listes ul{list-style:none;margin:0;padding:0}.listes li{border-top:1px solid var(--trait);padding:14px 0}.listes li span{color:var(--gris);margin-left:10px;font-size:16px}.listes li p{margin:4px 0 0;color:var(--gris);font-size:16px}
 .meth{max-width:44em}.meth p{margin:0 0 16px}.liens{display:flex;flex-wrap:wrap;gap:10px 24px}
 .bas{border-top:1px solid var(--trait);padding-top:18px;padding-bottom:30px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;font-size:15px;color:var(--gris)}.bas p{margin:0}
-@media(max-width:940px){.an{display:block;margin-bottom:26px}.an strong{display:block;font-size:25.5vw;margin-bottom:14px}}
+@media(max-width:940px){.beta{right:-1.75em;bottom:.1em}.an{display:block;margin-bottom:26px}.an strong{display:block;font-size:25.5vw;margin-bottom:14px}}
 @media(max-width:800px){.cols,.listes{grid-template-columns:1fr}.rang{grid-template-columns:26px 1fr auto;padding:14px 4px}.qui b{font-size:19px}.val{font-size:22px}#detail{padding:22px 16px;margin-left:-8px;margin-right:-8px}section{margin-bottom:54px}.leg{margin-bottom:48px}.col .nom{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
@@ -47,8 +49,9 @@ details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.ta
 <main>
 <p class="brouillon">Brouillon hors ligne, textes provisoires</p>
 <h1>Le Promptomètre</h1>
-<div class="an"><strong>2027</strong><p class="lead"><span>Quelle part des textes</span><span>des sites de campagne</span><span>a été rédigée par une IA ?</span><em>L’estimation, selon Pangram</em></p></div>
+<div class="an"><div class="quatre"><strong>2027</strong><a class="beta" href="#beta">bêta</a></div><p class="lead"><span>Quelle part des textes</span><span>des sites de campagne</span><span>a été rédigée par une IA ?</span><em>L’estimation, selon Pangram</em></p></div>
 <div class="sign"><a class="tag" href="https://x.com/intent/tweet?text=%23Prompt%C3%B4m%C3%A8tre&url=https%3A%2F%2Ftristan.pro%2Fpromptometre%2F">#Promptomètre</a><p>Un projet de Tristan Mendès France<small>Dernière mesure : @@DATE@@</small></p></div>
+<p class="chantier" id="beta"><b>Version bêta.</b> Les sites de campagne se remplissent encore et tous les textes ne sont pas captés. Les chiffres vont bouger.</p>
 <div class="scene" id="scene"><div class="lu" aria-live="polite"><b id="lu">0 %</b><span id="lunom"></span><small>selon Pangram</small></div><svg id="iso" role="group" aria-label="Part des textes attribuée à l’IA, par candidat"></svg></div>
 <p class="leg"><span id="dix" hidden>Les dix premiers, la suite dans le classement. </span>Un disque vaut 4 % des mots attribués à l’IA. Touchez une colonne pour changer de candidat.</p>
 

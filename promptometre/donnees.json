@@ -244,6 +244,51 @@
    ]
   },
   {
+   "cle": "Riner",
+   "nom": "Teddy Riner",
+   "site": "riner2027.fr",
+   "part": 45.3,
+   "bas": 0,
+   "haut": 100,
+   "mots": 455,
+   "n": 2,
+   "signales": 1,
+   "note": "",
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 2,
+     "part": 45
+    },
+    {
+     "nom": "Programme",
+     "n": 0,
+     "part": null
+    },
+    {
+     "nom": "Actualités",
+     "n": 0,
+     "part": null
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://www.riner2027.fr/",
+     "m": 206,
+     "ia": 100,
+     "d": "Chères Françaises, chers Français, Si vous prenez le temps de lire ces…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.riner2027.fr/",
+     "m": 249,
+     "ia": 0,
+     "d": "On ne gagne pas un combat depuis les tribunes. Je vais là…"
+    }
+   ]
+  },
+  {
    "cle": "Polony",
    "nom": "Natacha Polony",
    "site": "npolony.fr",
@@ -285,27 +330,6 @@
      "m": 482,
      "ia": 0,
      "d": "Pendant des années, j’ai observé, analysé, alerté. Mais arrive un moment où…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/natacha-polony/mes-principes",
-     "m": 486,
-     "ia": 0,
-     "d": "Enseignante, journaliste, citoyenne engagée : mon parcours a toujours été guidé par…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/natacha-polony/ma-vision",
-     "m": 246,
-     "ia": 15,
-     "d": "Nous voulons préparer la révolution de l’intelligence artificielle et de la robotisation…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/natacha-polony/mes-principes",
-     "m": 435,
-     "ia": 69,
-     "d": "À dix-sept ans, j’ai entendu Philippe Séguin à l’Assemblée nationale parler du…"
     },
     {
      "t": "Programme",
@@ -376,6 +400,27 @@
      "m": 498,
      "ia": 25,
      "d": "Il ne s’agit pas de reproduire le passé, mais de reprendre le…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/natacha-polony/mes-principes",
+     "m": 486,
+     "ia": 0,
+     "d": "Enseignante, journaliste, citoyenne engagée : mon parcours a toujours été guidé par…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/natacha-polony/ma-vision",
+     "m": 246,
+     "ia": 15,
+     "d": "Nous voulons préparer la révolution de l’intelligence artificielle et de la robotisation…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/natacha-polony/mes-principes",
+     "m": 435,
+     "ia": 69,
+     "d": "À dix-sept ans, j’ai entendu Philippe Séguin à l’Assemblée nationale parler du…"
     }
    ]
   },
@@ -1305,6 +1350,247 @@
    ]
   },
   {
+   "cle": "Villepin",
+   "nom": "Dominique de Villepin",
+   "site": "villepin.fr",
+   "part": 1.2,
+   "bas": 0,
+   "haut": 4,
+   "mots": 13408,
+   "n": 30,
+   "signales": 0,
+   "note": "Son site de campagne renvoie au programme publié par La France humaniste : les extraits viennent des deux sites.",
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 2,
+     "part": 0
+    },
+    {
+     "nom": "Programme",
+     "n": 14,
+     "part": 0
+    },
+    {
+     "nom": "Actualités",
+     "n": 14,
+     "part": 3
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://lafrancehumaniste.fr/dominique-de-villepin.html",
+     "m": 265,
+     "ia": 1,
+     "d": "Diplomate de formation, écrivain et essayiste, Dominique de Villepin défend une France…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://villepin.fr/",
+     "m": 480,
+     "ia": 0,
+     "d": "Après plus d’un mois d’une crise sociale telle que nous n’en avions…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+     "m": 442,
+     "ia": 0,
+     "d": "La vie chère, c’est un symptôme criant de notre impuissance nationale. Vingt…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html",
+     "m": 495,
+     "ia": 0,
+     "d": "La promesse d’égalité de 1789 n’a pas été tenue. L’universalité de la…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+     "m": 490,
+     "ia": 0,
+     "d": "Chaque jour en France, l’école, les enseignants, les élèves accomplissent un petit…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+     "m": 491,
+     "ia": 0,
+     "d": "Nous vivons en France dans un nuage de mensonges. On refuse de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+     "m": 487,
+     "ia": 0,
+     "d": "Ceci est le premier projet présidentiel de 2027 à essayer de se…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+     "m": 429,
+     "ia": 0,
+     "d": "Je partage mes inquiétudes de longue date. Notre pays est fragile. La…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html",
+     "m": 469,
+     "ia": 0,
+     "d": "Nous sommes les héritiers d’un vaste aménagement du territoire par la génération…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+     "m": 488,
+     "ia": 0,
+     "d": "Première dérive, nous avons basculé dans l’illusion majoritaire. Tout le monde semble…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-19.html",
+     "m": 337,
+     "ia": 0,
+     "d": "J’ai proposé pour cette entreprise de maîtrise de notre destin et de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/justice-sociale.html",
+     "m": 474,
+     "ia": 0,
+     "d": "Quatre axes : renforcer la démocratie sociale, rendre sa valeur au travail,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
+     "m": 454,
+     "ia": 0,
+     "d": "À force de complexité, d’abandons, de contradictions, l’action de l’État est devenue…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html",
+     "m": 500,
+     "ia": 0,
+     "d": "La culture est la nouvelle ligne de front du monde. C’est là…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-9.html",
+     "m": 486,
+     "ia": 0,
+     "d": "Les Outre-mer incarnent la singularité de la France. Ils en sont les…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+     "m": 449,
+     "ia": 0,
+     "d": "Parler de sécurité et de souveraineté nationale il y a vingt ans,…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/conference-de-la-paix.html",
+     "m": 463,
+     "ia": 0,
+     "d": "C’est le manque d’ambition des nations et l’abandon de politiques étrangères réalistes…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/appel-paix-civile-sociale.html",
+     "m": 437,
+     "ia": 0,
+     "d": "Face aux images insupportables des 17 et 18 octobre, face aux seuils…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/pour-les-etats-generaux-de-la-republique.html",
+     "m": 438,
+     "ia": 0,
+     "d": "La crise a cédé la place au chaos et, désormais, c’est tout…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/prenons-au-serieux-ce-que-dit-la-jeunesse-de-france.html",
+     "m": 409,
+     "ia": 0,
+     "d": "Dans le contexte d’une France éprouvée par les difficultés politiques, sociales et…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/dieu-la-republique-et-nous.html",
+     "m": 358,
+     "ia": 0,
+     "d": "Il faut savoir entendre le message qui nous est adressé, parce que…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html",
+     "m": 403,
+     "ia": 0,
+     "d": "L’école n’accompagne pas les plus fragiles vers un socle commun de connaissance.…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+     "m": 497,
+     "ia": 0,
+     "d": "Les faits sont là, disponibles à tous pour être vérifiés : une…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/la-dette-cest-la-defaite.html",
+     "m": 404,
+     "ia": 0,
+     "d": "Au-delà des inquiétudes nationales, le reflux des capitaux japonais et les 750…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/nous-sommes-cernes-par-les-flammes.html",
+     "m": 427,
+     "ia": 38,
+     "d": "Non seulement au Cap Ferret, à Fontainebleau, en Haute Marne où des…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/la-republique-culturelle.html",
+     "m": 432,
+     "ia": 0,
+     "d": "La culture est en péril en France et ce péril a trois…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/coupe-du-monde-souvenir-joie.html",
+     "m": 487,
+     "ia": 0,
+     "d": "Les maquillages bleu-blanc-rouge ont retrouvé les tiroirs, dans l’attente d’une prochaine compétition…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/la-france-au-rendez-vous-du-14-juillet.html",
+     "m": 476,
+     "ia": 0,
+     "d": "Ce matin, sur les Champs-Élysées, la France recevra les armées de trente-cinq…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/pourquoi-je-suis-ecogaulliste.html",
+     "m": 453,
+     "ia": 0,
+     "d": "D’abord notre impuissance collective. Et derrière elle, une irresponsabilité installée de longue…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://lafrancehumaniste.fr/articles/canicule-et-nos-villes.html",
+     "m": 488,
+     "ia": 0,
+     "d": "Nous ne cessons d’être alertés par les scientifiques et désormais nous voyons…"
+    }
+   ]
+  },
+  {
    "cle": "Glucksmann",
    "nom": "Raphaël Glucksmann",
    "site": "glucks2027.fr",
@@ -1464,59 +1750,10 @@
     },
     {
      "t": "Actualités",
-     "u": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
-     "m": 423,
-     "ia": 0,
-     "d": "Protéger les consommateurs, et en priorité les enfants, en rendant le Nutri-Score…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
-     "m": 389,
-     "ia": 0,
-     "d": "Nous souhaitons proposer aux agriculteurs des contrats de transition agroécologique sur plusieurs…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
-     "m": 417,
-     "ia": 0,
-     "d": "Pour protéger les écosystèmes marins, nous interdirons les pratiques de pêche destructrices…"
-    },
-    {
-     "t": "Actualités",
      "u": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
      "m": 469,
      "ia": 0,
      "d": "Avant de revenir point par point sur les critiques que Nicolas Goldberg,…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
-     "m": 475,
-     "ia": 0,
-     "d": "Les énergies renouvelables (éolien, solaire, hydro-électrique, hydrolien, géothermie…) sont le pilier de…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
-     "m": 412,
-     "ia": 0,
-     "d": "Nous refusons d’organiser la réduction de la consommation en en faisant une…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
-     "m": 450,
-     "ia": 0,
-     "d": "L’auteur de la note soutient que la maîtrise publique de l’énergie est…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
-     "m": 216,
-     "ia": 0,
-     "d": "Terra Nova s’emploie à dénigrer un programme énergétique ambitieux, à la hauteur…"
     },
     {
      "t": "Actualités",
@@ -1573,6 +1810,55 @@
      "m": 437,
      "ia": 0,
      "d": "La France insoumise publie son plan pour refonder l’enseignement supérieur, la recherche…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
+     "m": 423,
+     "ia": 0,
+     "d": "Protéger les consommateurs, et en priorité les enfants, en rendant le Nutri-Score…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
+     "m": 389,
+     "ia": 0,
+     "d": "Nous souhaitons proposer aux agriculteurs des contrats de transition agroécologique sur plusieurs…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
+     "m": 417,
+     "ia": 0,
+     "d": "Pour protéger les écosystèmes marins, nous interdirons les pratiques de pêche destructrices…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
+     "m": 475,
+     "ia": 0,
+     "d": "Les énergies renouvelables (éolien, solaire, hydro-électrique, hydrolien, géothermie…) sont le pilier de…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
+     "m": 412,
+     "ia": 0,
+     "d": "Nous refusons d’organiser la réduction de la consommation en en faisant une…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
+     "m": 450,
+     "ia": 0,
+     "d": "L’auteur de la note soutient que la maîtrise publique de l’énergie est…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
+     "m": 216,
+     "ia": 0,
+     "d": "Terra Nova s’emploie à dénigrer un programme énergétique ambitieux, à la hauteur…"
     }
    ]
   },
@@ -1695,247 +1981,6 @@
      "m": 232,
      "ia": 0,
      "d": "Alors on ne peut séparer le combat féministe de celui pour la…"
-    }
-   ]
-  },
-  {
-   "cle": "Villepin",
-   "nom": "Dominique de Villepin",
-   "site": "villepin.fr",
-   "part": 0.0,
-   "bas": 0,
-   "haut": 0,
-   "mots": 13747,
-   "n": 30,
-   "signales": 0,
-   "note": "Son site de campagne renvoie au programme publié par La France humaniste : les extraits viennent des deux sites.",
-   "types": [
-    {
-     "nom": "Présentation",
-     "n": 2,
-     "part": 0
-    },
-    {
-     "nom": "Programme",
-     "n": 28,
-     "part": 0
-    },
-    {
-     "nom": "Actualités",
-     "n": 0,
-     "part": null
-    }
-   ],
-   "extraits": [
-    {
-     "t": "Présentation",
-     "u": "https://lafrancehumaniste.fr/dominique-de-villepin.html",
-     "m": 265,
-     "ia": 1,
-     "d": "Diplomate de formation, écrivain et essayiste, Dominique de Villepin défend une France…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://villepin.fr/",
-     "m": 480,
-     "ia": 0,
-     "d": "Après plus d’un mois d’une crise sociale telle que nous n’en avions…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
-     "m": 442,
-     "ia": 0,
-     "d": "La vie chère, c’est un symptôme criant de notre impuissance nationale. Vingt…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html",
-     "m": 495,
-     "ia": 0,
-     "d": "La promesse d’égalité de 1789 n’a pas été tenue. L’universalité de la…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
-     "m": 490,
-     "ia": 0,
-     "d": "Chaque jour en France, l’école, les enseignants, les élèves accomplissent un petit…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
-     "m": 491,
-     "ia": 0,
-     "d": "Nous vivons en France dans un nuage de mensonges. On refuse de…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
-     "m": 487,
-     "ia": 0,
-     "d": "Ceci est le premier projet présidentiel de 2027 à essayer de se…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
-     "m": 429,
-     "ia": 0,
-     "d": "Je partage mes inquiétudes de longue date. Notre pays est fragile. La…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html",
-     "m": 469,
-     "ia": 0,
-     "d": "Nous sommes les héritiers d’un vaste aménagement du territoire par la génération…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
-     "m": 488,
-     "ia": 0,
-     "d": "Première dérive, nous avons basculé dans l’illusion majoritaire. Tout le monde semble…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-19.html",
-     "m": 337,
-     "ia": 0,
-     "d": "J’ai proposé pour cette entreprise de maîtrise de notre destin et de…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/justice-sociale.html",
-     "m": 474,
-     "ia": 0,
-     "d": "Quatre axes : renforcer la démocratie sociale, rendre sa valeur au travail,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
-     "m": 454,
-     "ia": 0,
-     "d": "À force de complexité, d’abandons, de contradictions, l’action de l’État est devenue…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html",
-     "m": 500,
-     "ia": 0,
-     "d": "La culture est la nouvelle ligne de front du monde. C’est là…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-9.html",
-     "m": 486,
-     "ia": 0,
-     "d": "Les Outre-mer incarnent la singularité de la France. Ils en sont les…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
-     "m": 449,
-     "ia": 0,
-     "d": "Parler de sécurité et de souveraineté nationale il y a vingt ans,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html",
-     "m": 479,
-     "ia": 0,
-     "d": "Le premier legs de la France à l’humanité, ce sont ses découvertes…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
-     "m": 479,
-     "ia": 0,
-     "d": "Notre modèle économique est à bout de souffle. Pire, il génère des…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
-     "m": 458,
-     "ia": 0,
-     "d": "Je veux porter une écologie solidaire qui change radicalement notre regard. Nous…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
-     "m": 466,
-     "ia": 0,
-     "d": "L’amélioration de la santé de la population française est le grand accomplissement…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
-     "m": 423,
-     "ia": 0,
-     "d": "Jamais les défis intérieurs et les menaces extérieures de la France n’ont…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
-     "m": 462,
-     "ia": 0,
-     "d": "À chaque moment clé de la vie, l’action publique doit se fixer…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
-     "m": 475,
-     "ia": 0,
-     "d": "La troisième vérité qui doit s’imposer à nous, c’est qu’il ne s’agit…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html",
-     "m": 493,
-     "ia": 0,
-     "d": "Il est un mot que nous avons abandonné dans les dernières années,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-4.html",
-     "m": 434,
-     "ia": 0,
-     "d": "Il est absurde aujourd’hui de vouloir construire un projet d’avenir sans partir…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html",
-     "m": 465,
-     "ia": 0,
-     "d": "La violence semble prendre possession de notre société, avec sa logique de…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
-     "m": 451,
-     "ia": 0,
-     "d": "Le travail structure la société. Il permet d’accomplir sa vie, de trouver…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
-     "m": 446,
-     "ia": 0,
-     "d": "Tous les grands empires de notre temps préfèreraient voir l’Europe divisée plutôt…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
-     "m": 497,
-     "ia": 0,
-     "d": "Les augmentations mécaniques ou volontaires du SMIC, aussi souhaitables qu’elles puissent être,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
-     "m": 483,
-     "ia": 0,
-     "d": "Nous sommes assis sur un stock de logements et un modèle immobilier…"
     }
    ]
   }
