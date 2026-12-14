@@ -730,6 +730,15 @@ pour Google et les assistants d'IA). Relevé de tristan.pro fait le même jour.
 - Toujours écrire « selon Pangram » : c'est une estimation. Aperçu `apercus/promptometre.jpg` sans score ni nom.
 - Textes et règles de mesure : Drive, « 05 - Recherche et veille/test-presidentielle-2027-ia/ ».
 
+## Page 404 (`404.html`, 14 décembre 2026)
+
+Servie par GitHub Pages pour toute adresse inconnue, à n'importe quelle profondeur : **chemins absolus
+obligatoires**. Fichier autonome, sans build : `vendor/three-r128.min.js` et `assets/fonts/site.css`.
+Le 404 en 3D tombe, s'excuse deux fois ; l'œil du zéro suit le pointeur ; un clic n'importe où (le
+lien « Retour à l'accueil » couvre la page) plonge dans la pupille, puis ouvre `/`. Phrase tirée au
+hasard dans le tableau `pensees`. Replis : 404 en texte sans WebGL ni JavaScript, scène fixe si
+l'appareil demande moins d'animations.
+
 ## Décisions prises (et pourquoi) — ne pas rouvrir sans raison
 
 **Contact**
