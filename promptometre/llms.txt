@@ -61,7 +61,7 @@ Sensibiliser aux usages de l’IA et inciter les équipes de campagne à être t
 
 ## Liens
 
-- [La page](https://tristan.pro/promptometre/)
+- [La page](https://tristan.pro/promptometre/), aussi à l’adresse courte https://promptometre.fr
 - [Tous les textes mesurés (CSV)](https://tristan.pro/promptometre/donnees.csv)
 - [Données complètes (JSON)](https://tristan.pro/promptometre/donnees.json)
 - [Tristan Mendès France](https://tristan.pro/)

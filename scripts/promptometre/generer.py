@@ -39,7 +39,7 @@ RESUME=f"Part des textes attribuée à une IA sur les sites de campagne de {len(
 MOTS_CLES=["présidentielle 2027","élection présidentielle 2027","intelligence artificielle","IA générative","sites de campagne","programmes des candidats","textes écrits par IA","détecteur d’IA","Pangram","ChatGPT","Promptomètre"]
 # Fiches pour Google et les assistants d'IA : elles suivent les chiffres du jour.
 LD={"@context":"https://schema.org","@graph":[
- {"@type":"WebPage","@id":URL,"url":URL,"name":"Le Promptomètre 2027 : la part d’IA dans les sites de campagne","description":RESUME,"inLanguage":"fr","datePublished":"2026-12-14","dateModified":ISO,"image":"https://tristan.pro/apercus/promptometre.jpg","keywords":MOTS_CLES,"author":QUI,"publisher":{"@id":QUI["@id"]},"isPartOf":{"@type":"WebSite","name":"Tristan Mendès France","url":"https://tristan.pro/"},"about":[{"@type":"Event","name":"Élection présidentielle française de 2027","startDate":"2027-04-18","endDate":"2027-05-02","location":{"@type":"Country","name":"France"}},{"@type":"Thing","name":"Intelligence artificielle générative"}],"mainEntity":{"@id":URL+"#donnees"}},
+ {"@type":"WebPage","@id":URL,"url":URL,"name":"Le Promptomètre 2027 : la part d’IA dans les sites de campagne","alternateName":["Le Promptomètre","promptometre.fr"],"sameAs":["https://promptometre.fr/"],"description":RESUME,"inLanguage":"fr","datePublished":"2026-12-14","dateModified":ISO,"image":"https://tristan.pro/apercus/promptometre.jpg","keywords":MOTS_CLES,"author":QUI,"publisher":{"@id":QUI["@id"]},"isPartOf":{"@type":"WebSite","name":"Tristan Mendès France","url":"https://tristan.pro/"},"about":[{"@type":"Event","name":"Élection présidentielle française de 2027","startDate":"2027-04-18","endDate":"2027-05-02","location":{"@type":"Country","name":"France"}},{"@type":"Thing","name":"Intelligence artificielle générative"}],"mainEntity":{"@id":URL+"#donnees"}},
  {"@type":"Dataset","@id":URL+"#donnees","name":"Le Promptomètre 2027, données","alternateName":"Promptomètre","description":RESUME,"url":URL,"inLanguage":"fr","isAccessibleForFree":True,"datePublished":"2026-12-14","dateModified":ISO,"creator":{"@id":QUI["@id"]},"keywords":MOTS_CLES,"spatialCoverage":{"@type":"Place","name":"France"},"measurementTechnique":"Lecture complète des textes politiques publiés sur chaque site, passés dans le détecteur Pangram 4.1","variableMeasured":[{"@type":"PropertyValue","name":"Part des mots attribuée à l’IA, selon Pangram : "+c["nom"],"value":c["part"],"unitText":"%"} for c in K],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":URL+"donnees.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":URL+"donnees.json"}]},
  {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tristan Mendès France","item":"https://tristan.pro/"},{"@type":"ListItem","position":2,"name":"Le Promptomètre","item":URL}]}]}
 sub["@@LD@@"]=json.dumps(LD,ensure_ascii=False).replace("</","<\\/")
@@ -78,7 +78,7 @@ Sensibiliser aux usages de l’IA et inciter les équipes de campagne à être t
 
 ## Liens
 
-- [La page]({URL})
+- [La page]({URL}), aussi à l’adresse courte https://promptometre.fr
 - [Tous les textes mesurés (CSV)]({URL}donnees.csv)
 - [Données complètes (JSON)]({URL}donnees.json)
 - [Tristan Mendès France](https://tristan.pro/)
