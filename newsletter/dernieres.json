@@ -1,6 +1,13 @@
 {
   "lettres": [
     {
+      "titre": "Je lance le Promptomètre",
+      "resume": "Un baromètre pour inciter les candidats à la présidentielle 2027 à la transparence sur leurs usages de l’IA.",
+      "date": "2026-12-15",
+      "url": "https://newsletter.tristan.pro/p/je-lance-le-promptometre",
+      "img": "/newsletter/img/je-lance-le-promptometre.jpg"
+    },
+    {
       "titre": "Des IA compagnons proposent nazis, terroristes, ravisseurs",
       "resume": "Sur Talkie et PolyBuzz, des personnages joués par une IA portent le nom de terroristes bien réels, ou font d’un officier SS un amoureux. Je leur ai parlé.",
       "date": "2026-12-14",
@@ -13,13 +20,6 @@
       "date": "2026-12-07",
       "url": "https://newsletter.tristan.pro/p/jai-cherche-vaccins-a-la-fnac-et",
       "img": "/newsletter/img/jai-cherche-vaccins-a-la-fnac-et.jpg"
-    },
-    {
-      "titre": "Pass Culture : quand l'aide de l'État sert à acheter Soral ou des livres antivax",
-      "resume": "Sur l'application de l'État, qui s'adresse aussi à des mineurs, les premiers livres proposés sur « vaccins » sont antivax, et « gouvernance globale » mène à Alain Soral.",
-      "date": "2026-12-01",
-      "url": "https://newsletter.tristan.pro/p/pass-culture-quand-laide-de-letat",
-      "img": "/newsletter/img/pass-culture-quand-laide-de-letat.jpg"
     }
   ]
 }
