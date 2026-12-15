@@ -73,7 +73,7 @@ details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.ta
 <main>
 <h1>Le Promptomètre</h1>
 <div class="an"><div class="quatre"><strong>2027</strong><a class="beta" href="#beta">bêta</a></div><p class="lead"><span>Quelle part des textes</span><span>des sites de campagne</span><span>aurait été rédigée par une IA ?</span><em>L’estimation, selon Pangram</em></p></div>
-<div class="sign"><a class="tag" href="https://x.com/intent/tweet?text=%23Prompt%C3%B4m%C3%A8tre&url=https%3A%2F%2Ftristan.pro%2Fpromptometre%2F">#Promptomètre</a><p>Un projet de Tristan Mendès France<small>Dernière mesure : @@DATE@@</small></p></div>
+<div class="sign"><a class="tag" href="https://x.com/intent/tweet?text=%23Prompt%C3%B4m%C3%A8tre&url=https%3A%2F%2Ftristan.pro%2Fpromptometre%2F">#Promptomètre</a><p>Un projet de Tristan Mendès France · <a href="https://promptometre.fr">promptometre.fr</a><small>Dernière mesure : @@DATE@@</small></p></div>
 <p class="chantier" id="beta"><b>Version bêta.</b> Les sites de campagne se remplissent encore. Les chiffres vont bouger.</p>
 <div class="scene" id="scene"><div class="lu" aria-live="polite"><b id="lu">0 %</b><span id="lunom"></span><small>selon Pangram</small></div><svg id="iso" role="group" aria-label="Part des textes attribuée à l’IA, par candidat"></svg></div>
 <p class="leg"><span id="dix" hidden>Les dix premiers, la suite dans le classement. </span>Un disque vaut 4 % des mots attribués à l’IA. Touchez une colonne pour changer de candidat.</p>
@@ -102,7 +102,7 @@ details{margin-top:16px}summary{cursor:pointer;font-weight:500;padding:8px 0}.ta
 <h3>Vous êtes dans une équipe de campagne ?</h3><p>Votre site a changé ? <a href="/#contact" data-mail>Écrivez-moi</a>, je referai la mesure.</p></section>
 <aside class="cafe"><p>Les mesures sont à mes frais. Pour soutenir le projet :</p><a href="https://ko-fi.com/tristanmf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5v3M12.5 2.5v3"/></svg>Offrir un café</a></aside>
 </main>
-<footer class="bas"><p>Le Promptomètre, un projet de <a href="/">Tristan Mendès France</a></p><p><a href="/#contact" data-mail>Parlons-en</a></p></footer>
+<footer class="bas"><p>Le Promptomètre (<a href="https://promptometre.fr">promptometre.fr</a>), un projet de <a href="/">Tristan Mendès France</a></p><p><a href="/#contact" data-mail>Parlons-en</a></p></footer>
 <script id="d" type="application/json">@@JSON@@</script>
 <script>
 const D=JSON.parse(document.getElementById('d').textContent),CL=D.filter(c=>c.groupe==='A'),K=CL.slice(0,10),$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
