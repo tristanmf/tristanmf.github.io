@@ -59,6 +59,8 @@ Sensibiliser aux usages de l’IA et inciter les équipes de campagne à être t
 - Sous 1 %, le score s’affiche « Presque rien » et les candidats sont à égalité, par ordre alphabétique.
 - Méthode : tous les textes politiques publiés sur le site sont lus, sans tirage au sort, et passés dans Pangram 4.1. Une phrase répétée ne compte qu’une fois. Ne sont pas comptés : discours, PDF, vidéos, agendas, infos pratiques, simples listes, textes d’autres personnes, textes d’avant 2025.
 
+- Contrôle : sans les textes de moins de 300 mots (9 % des mots), le classement bouge peu ; tableau sur la page, section « Et sans les textes courts ? ».
+
 ## Liens
 
 - [La page](https://tristan.pro/promptometre/), aussi à l’adresse courte https://promptometre.fr
