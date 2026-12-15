@@ -42,6 +42,20 @@ LD={"@context":"https://schema.org","@graph":[
  {"@type":"WebPage","@id":URL,"url":URL,"name":"Le Promptomètre 2027 : la part d’IA dans les sites de campagne","alternateName":["Le Promptomètre","promptometre.fr"],"sameAs":["https://promptometre.fr/"],"description":RESUME,"inLanguage":"fr","datePublished":"2026-12-14","dateModified":ISO,"image":"https://tristan.pro/apercus/promptometre.jpg","keywords":MOTS_CLES,"author":QUI,"publisher":{"@id":QUI["@id"]},"isPartOf":{"@type":"WebSite","name":"Tristan Mendès France","url":"https://tristan.pro/"},"about":[{"@type":"Event","name":"Élection présidentielle française de 2027","startDate":"2027-04-18","endDate":"2027-05-02","location":{"@type":"Country","name":"France"}},{"@type":"Thing","name":"Intelligence artificielle générative"}],"mainEntity":{"@id":URL+"#donnees"}},
  {"@type":"Dataset","@id":URL+"#donnees","name":"Le Promptomètre 2027, données","alternateName":"Promptomètre","description":RESUME,"url":URL,"inLanguage":"fr","isAccessibleForFree":True,"datePublished":"2026-12-14","dateModified":ISO,"creator":{"@id":QUI["@id"]},"keywords":MOTS_CLES,"spatialCoverage":{"@type":"Place","name":"France"},"measurementTechnique":"Lecture complète des textes politiques publiés sur chaque site, passés dans le détecteur Pangram 4.1","variableMeasured":[{"@type":"PropertyValue","name":"Part des mots attribuée à l’IA, selon Pangram : "+c["nom"],"value":c["part"],"unitText":"%"} for c in K],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":URL+"donnees.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":URL+"donnees.json"}]},
  {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tristan Mendès France","item":"https://tristan.pro/"},{"@type":"ListItem","position":2,"name":"Le Promptomètre","item":URL}]}]}
+# Contrôle « sans les textes courts » (ajouté le 15/12/2026, après des remarques sur Bluesky)
+def _pond(xs):
+    m=sum(x["m"] for x in xs); return (sum(x["m"]*x["ia"] for x in xs)/m if m else None, m, len(xs))
+def _pc(v): return "—" if v is None else ("presque rien" if v<1 else f"{round(v)}\u202f%")
+_tous=[x for c in C for x in c["extraits"]]; _court=sum(x["m"] for x in _tous if x["m"]<300)*100/max(1,sum(x["m"] for x in _tous))
+_lig="".join(f'<tr><td>{c["nom"]}</td><td class="n">{_pc(c["part"])}</td><td class="n">{_pc(_pond([x for x in c["extraits"] if x["m"]>=300])[0])}</td><td class="n">{_pond([x for x in c["extraits"] if x["m"]>=300])[1]:,}</td></tr>'.replace(",","\u202f") for c in K)
+_lim=[]
+for c in K:
+    s5,m5,n5=_pond([x for x in c["extraits"] if x["m"]>=500])
+    if c["mots"]>=10000 and m5<0.3*c["mots"]:
+        _lim.append(f"le site de {c['nom']} est fait surtout de fiches de 300 à 500 mots : avec un seuil à 500 mots, il ne resterait que {n5} textes, et son score passerait à {_pc(s5)}")
+sub["@@COURTS@@"]=(f'<h3>Et sans les textes courts ?</h3><p>Les détecteurs sont moins sûrs sur les textes courts. Les textes de moins de 100 mots sont déjà écartés, et chaque texte pèse selon sa longueur. Ceux de moins de 300 mots font {round(_court)}\u202f% des mots analysés. Si on les retire aussi, le classement bouge peu.</p>'
+  f'<details><summary>Voir le tableau</summary><div class="tab"><table><thead><tr><th>Candidat</th><th class="n">Tous les textes</th><th class="n">Sans les textes de moins de 300 mots</th><th class="n">Mots restants</th></tr></thead><tbody>{_lig}</tbody></table></div></details>'
+  +(f'<p>Une limite à connaître : {"; ".join(_lim)}.</p>' if _lim else ''))
 sub["@@LD@@"]=json.dumps(LD,ensure_ascii=False).replace("</","<\\/")
 md=f"""# Le Promptomètre 2027
 
@@ -75,6 +89,8 @@ Sensibiliser aux usages de l’IA et inciter les équipes de campagne à être t
 - Formule exacte : « part des mots attribuée à l’IA, selon Pangram ». Ce n’est pas une preuve qu’un candidat a utilisé une IA : un détecteur peut se tromper.
 - Sous 1 %, le score s’affiche « Presque rien » et les candidats sont à égalité, par ordre alphabétique.
 - Méthode : tous les textes politiques publiés sur le site sont lus, sans tirage au sort, et passés dans Pangram 4.1. Une phrase répétée ne compte qu’une fois. Ne sont pas comptés : discours, PDF, vidéos, agendas, infos pratiques, simples listes, textes d’autres personnes, textes d’avant 2025.
+
+- Contrôle : sans les textes de moins de 300 mots ({round(_court)} % des mots), le classement bouge peu ; tableau sur la page, section « Et sans les textes courts ? ».
 
 ## Liens
 
