@@ -588,6 +588,14 @@ const VIEW_NAV = {
 // tenir sur une ligne sur iPhone) ; toutes s'affichent sur /productions/.
 // `img` : l'aperçu de partage de la page (1200 × 630, scripts/apercus/).
 const PRODUCTIONS = [{
+  court: "Promptomètre 2027",
+  titre: "Le Promptomètre 2027",
+  quand: "Décembre 2026",
+  kicker: "Baromètre · IA et présidentielle",
+  href: "/promptometre/",
+  img: "/apercus/promptometre.jpg",
+  desc: "Selon le détecteur Pangram, quelle part des textes des sites de campagne 2027 aurait été rédigée par une IA ? Pour inciter les candidats à la transparence."
+}, {
   court: "Google IA & santé",
   titre: "Santé : l'aperçu IA de Google met en avant des figures complotistes",
   quand: "17 octobre 2026",
