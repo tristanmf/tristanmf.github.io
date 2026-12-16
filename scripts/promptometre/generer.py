@@ -13,11 +13,17 @@ HORS={"Riner": "Sa lettre aux Français, selon Pangram, est considérée comme d
 CAT={"presentation":"Présentation","programme":"Programme","actualite":"Actualités"}
 def part(L): 
     m=sum(r["mots"] for r in L); return sum(r["mots"]*r["ia"] for r in L)/m if m else None
+# Évolution (16/12/2026) : un point par jour de mesure, tiré de historique.csv, rangé à côté de resultats.json.
+HIST={}
+_h=pathlib.Path(sys.argv[1]).resolve().parent/"historique.csv"
+if _h.exists():
+    for _r in csv.DictReader(open(_h)):
+        if _r["date"]<=ISO: HIST.setdefault(_r["candidat"],[]).append({"d":_r["date"],"p":float(_r["part_ia"]),"b":float(_r["bas"]),"h":float(_r["haut"]),"n":int(_r["extraits"]),"m":int(_r["mots"])})
 C=[]
 for c,(nom,site) in {**NOM,**AUTRES}.items():
     L=[r for r in R if r["cand"]==c]
     if not L: continue
-    C.append({"cle":c,"nom":nom,"site":site,"part":round(part(L),1),"mots":sum(r["mots"] for r in L),"n":len(L),"pages":len({r["url"] for r in L}),"groupe":("A" if c in NOM else "B") if sum(r["mots"] for r in L)>=MIN else "petit","signales":sum(r["ia"]>=50 for r in L),"note":NOTE.get(c,""),
+    C.append({"cle":c,"nom":nom,"site":site,"part":round(part(L),1),"mots":sum(r["mots"] for r in L),"n":len(L),"pages":len({r["url"] for r in L}),"groupe":("A" if c in NOM else "B") if sum(r["mots"] for r in L)>=MIN else "petit","signales":sum(r["ia"]>=50 for r in L),"note":NOTE.get(c,""),"histo":sorted(HIST.get(c,[]),key=lambda x:x["d"]),
       "types":[{"nom":CAT[k],"n":len(X),"part":None if not X else round(part(X))} for k in CAT for X in [[r for r in L if r["cat"]==k]]],
       "extraits":[{"t":CAT[r["cat"]],"u":r["url"],"m":r["mots"],"ia":r["ia"],"d":" ".join(r["texte"].split()[:12])+"…"} for r in L]})
 # Sous 1 %, Pangram ne distingue pas un score de zéro : égalité, par ordre alphabétique (décision de Tristan, 14/12/2026).
@@ -40,7 +46,7 @@ MOTS_CLES=["présidentielle 2027","élection présidentielle 2027","intelligence
 # Fiches pour Google et les assistants d'IA : elles suivent les chiffres du jour.
 LD={"@context":"https://schema.org","@graph":[
  {"@type":"WebPage","@id":URL,"url":URL,"name":"Le Promptomètre 2027 : la part d’IA dans les sites de campagne","alternateName":["Le Promptomètre","promptometre.fr"],"sameAs":["https://promptometre.fr/"],"description":RESUME,"inLanguage":"fr","datePublished":"2026-12-14","dateModified":ISO,"image":"https://tristan.pro/apercus/promptometre.jpg","keywords":MOTS_CLES,"author":QUI,"publisher":{"@id":QUI["@id"]},"isPartOf":{"@type":"WebSite","name":"Tristan Mendès France","url":"https://tristan.pro/"},"about":[{"@type":"Thing","name":"Élection présidentielle française de 2027","sameAs":"https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"},{"@type":"Thing","name":"Intelligence artificielle générative"}],"mainEntity":{"@id":URL+"#donnees"}},
- {"@type":"Dataset","@id":URL+"#donnees","name":"Le Promptomètre 2027, données","alternateName":"Promptomètre","description":RESUME,"url":URL,"inLanguage":"fr","isAccessibleForFree":True,"license":"https://creativecommons.org/licenses/by/4.0/","datePublished":"2026-12-14","dateModified":ISO,"creator":{"@id":QUI["@id"]},"keywords":MOTS_CLES,"spatialCoverage":{"@type":"Place","name":"France"},"measurementTechnique":"Lecture complète des textes politiques publiés sur chaque site, passés dans le détecteur Pangram 4.1","variableMeasured":[{"@type":"PropertyValue","name":"Part des mots attribuée à l’IA, selon Pangram : "+c["nom"],"value":c["part"],"unitText":"%"} for c in K],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":URL+"donnees.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":URL+"donnees.json"}]},
+ {"@type":"Dataset","@id":URL+"#donnees","name":"Le Promptomètre 2027, données","alternateName":"Promptomètre","description":RESUME,"url":URL,"inLanguage":"fr","isAccessibleForFree":True,"license":"https://creativecommons.org/licenses/by/4.0/","datePublished":"2026-12-14","dateModified":ISO,"creator":{"@id":QUI["@id"]},"keywords":MOTS_CLES,"spatialCoverage":{"@type":"Place","name":"France"},"measurementTechnique":"Lecture complète des textes politiques publiés sur chaque site, passés dans le détecteur Pangram 4.1","variableMeasured":[{"@type":"PropertyValue","name":"Part des mots attribuée à l’IA, selon Pangram : "+c["nom"],"value":c["part"],"unitText":"%"} for c in K],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":URL+"donnees.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":URL+"donnees.json"},{"@type":"DataDownload","name":"Évolution des scores, mesure après mesure","encodingFormat":"text/csv","contentUrl":URL+"evolution.csv"}]},
  {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tristan Mendès France","item":"https://tristan.pro/"},{"@type":"ListItem","position":2,"name":"Le Promptomètre","item":URL}]}]}
 # Contrôle « sans les textes courts » (ajouté le 15/12/2026, après des remarques sur Bluesky)
 def _pond(xs):
@@ -97,12 +103,18 @@ Sensibiliser aux usages de l’IA et inciter les équipes de campagne à être t
 - [La page]({URL}), aussi à l’adresse courte https://promptometre.fr
 - [Tous les textes mesurés (CSV)]({URL}donnees.csv)
 - [Données complètes (JSON)]({URL}donnees.json)
+- [Les scores, mesure après mesure (CSV)]({URL}evolution.csv)
 - [Tristan Mendès France](https://tristan.pro/)
 """
 (OUT/"llms.txt").write_text(md)
 t=(pathlib.Path(__file__).parent/"modele.html").read_text()
 for k,v in sub.items(): t=t.replace(k,v)
-(OUT/"index.html").write_text(t); (OUT/"donnees.json").write_text(json.dumps({"date":ISO,"outil":"Pangram 4.1","candidats":C},ensure_ascii=False,indent=1))
+(OUT/"index.html").write_text(t)
+with open(OUT/"evolution.csv","w",newline="",encoding="utf-8-sig") as f:
+    w=csv.writer(f,delimiter=";"); w.writerow(["date_mesure","candidat","part_ia_selon_pangram","marge_basse","marge_haute","textes","mots"])
+    for c in C:
+        for x in c["histo"]: w.writerow([x["d"],c["nom"],x["p"],x["b"],x["h"],x["n"],x["m"]])
+(OUT/"donnees.json").write_text(json.dumps({"date":ISO,"outil":"Pangram 4.1","candidats":C},ensure_ascii=False,indent=1))
 with open(OUT/"donnees.csv","w",newline="",encoding="utf-8-sig") as f:
     w=csv.writer(f,delimiter=";"); w.writerow(["date_mesure","candidat","type","adresse","mots","part_ia_selon_pangram","debut_extrait"])
     for c in C:

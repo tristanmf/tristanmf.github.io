@@ -1,20 +1,20 @@
 # Le Promptomètre 2027
 
-> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 746 608 mots analysés, mesure du 14 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
+> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 740 071 mots analysés, mesure du 16 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
 
-## Classement au 14 décembre 2026, selon Pangram
+## Classement au 16 décembre 2026, selon Pangram
 
 Candidats testés par au moins deux instituts de sondage dans les 45 derniers jours, avec au moins 3 000 mots publiés.
 
 | Rang | Candidat | Part des mots attribuée à l’IA | Mots analysés | Pages | Site |
 |---|---|---|---|---|---|
-| 1 | Natacha Polony | 63 % | 22 498 | 8 | npolony.fr |
-| 2 | Bruno Retailleau | 61 % | 44 269 | 148 | avecretailleau.fr |
-| 3 | David Lisnard | 35 % | 23 357 | 20 | unenouvelleenergie.fr |
-| 4 | Gabriel Attal | 34 % | 91 767 | 286 | attalpresident.fr |
+| 1 | Bruno Retailleau | 62 % | 43 525 | 146 | avecretailleau.fr |
+| 2 | Natacha Polony | 60 % | 23 570 | 8 | npolony.fr |
+| 3 | Gabriel Attal | 36 % | 84 735 | 271 | attalpresident.fr |
+| 4 | David Lisnard | 35 % | 23 475 | 20 | unenouvelleenergie.fr |
 | 5 | Fabien Roussel | 21 % | 3 180 | 2 | fabienroussel2027.fr |
-| 6 | Nicolas Dupont-Aignan | 10 % | 33 981 | 34 | dupontaignan.fr |
-| 7 | Édouard Philippe | 10 % | 34 079 | 65 | edouardphilippe.fr |
+| 6 | Nicolas Dupont-Aignan | 10 % | 33 410 | 33 | dupontaignan.fr |
+| 7 | Édouard Philippe | 10 % | 34 699 | 68 | edouardphilippe.fr |
 | 8 | Marine Le Pen | 10 % | 5 891 | 8 | marinelepen.com |
 | 9 | Dominique de Villepin | 9 % | 160 445 | 85 | lafrancehumaniste.fr |
 | 10 | Jean-Luc Mélenchon | 1 % | 137 028 | 64 | melenchon2027.fr |
@@ -66,4 +66,5 @@ Sensibiliser aux usages de l’IA et inciter les équipes de campagne à être t
 - [La page](https://tristan.pro/promptometre/), aussi à l’adresse courte https://promptometre.fr
 - [Tous les textes mesurés (CSV)](https://tristan.pro/promptometre/donnees.csv)
 - [Données complètes (JSON)](https://tristan.pro/promptometre/donnees.json)
+- [Les scores, mesure après mesure (CSV)](https://tristan.pro/promptometre/evolution.csv)
 - [Tristan Mendès France](https://tristan.pro/)

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "outil": "Pangram 4.1",
  "candidats": [
   {
@@ -13,6 +13,24 @@
    "groupe": "B",
    "signales": 15,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 84.3,
+     "b": 68.0,
+     "h": 97.0,
+     "n": 18,
+     "m": 8749
+    },
+    {
+     "d": "2026-12-16",
+     "p": 84.3,
+     "b": 68.0,
+     "h": 97.0,
+     "n": 18,
+     "m": 8749
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -170,6 +188,24 @@
    "groupe": "B",
    "signales": 22,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 72.9,
+     "b": 60.0,
+     "h": 85.0,
+     "n": 28,
+     "m": 14216
+    },
+    {
+     "d": "2026-12-16",
+     "p": 72.9,
+     "b": 60.0,
+     "h": 85.0,
+     "n": 28,
+     "m": 14216
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -387,180 +423,34 @@
    ]
   },
   {
-   "cle": "Polony",
-   "nom": "Natacha Polony",
-   "site": "npolony.fr",
-   "part": 63.3,
-   "mots": 22498,
-   "n": 19,
-   "pages": 8,
-   "groupe": "A",
-   "signales": 15,
-   "note": "Une seule page fait 60 % des mots analysés, c’est son programme sur les Outre-mer. Sans elle, son score descend à 43 %. Ne sont pas comptés les témoignages de son cahier citoyen et les messages de soutien.",
-   "types": [
-    {
-     "nom": "Présentation",
-     "n": 4,
-     "part": 40
-    },
-    {
-     "nom": "Programme",
-     "n": 14,
-     "part": 69
-    },
-    {
-     "nom": "Actualités",
-     "n": 1,
-     "part": 74
-    }
-   ],
-   "extraits": [
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/",
-     "m": 1350,
-     "ia": 0,
-     "d": "Nous pouvons continuer à regarder notre pays s’affaiblir, nous habituer au déclassement,…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/natacha-polony",
-     "m": 615,
-     "ia": 88,
-     "d": "Je suis née à Paris en 1975 et j’ai grandi à Deuil-la-Barre,…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/natacha-polony/ma-vision",
-     "m": 1231,
-     "ia": 52,
-     "d": "Pendant des années, j’ai observé, analysé, alerté. La France peut retrouver la…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/natacha-polony/mes-principes",
-     "m": 1171,
-     "ia": 48,
-     "d": "Mes principes ne changent pas au gré du vent – ils guident…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/handicap",
-     "m": 1394,
-     "ia": 50,
-     "d": "Plus de 12 millions de nos compatriotes vivent avec un handicap, visible…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/handicap",
-     "m": 955,
-     "ia": 62,
-     "d": "Former les médecins généralistes et les professionnels de la petite enfance au…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/mesures",
-     "m": 1279,
-     "ia": 3,
-     "d": "Reconstruire notre puissance économique, sauver notre école, restaurer notre démocratie et l’autorité…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/mesures",
-     "m": 259,
-     "ia": 100,
-     "d": "Ces engagements s’inscrivent dans une trajectoire budgétaire visant à ramener le déficit…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/outre-mer",
-     "m": 1356,
-     "ia": 52,
-     "d": "Natacha Polony défend une République entière, présente partout, qui protège ses citoyens…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/outre-mer",
-     "m": 1411,
-     "ia": 61,
-     "d": "La France doit réinvestir les ports de commerce et de pêche, les…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/outre-mer",
-     "m": 1312,
-     "ia": 77,
-     "d": "Contraintes réelles : 38 000 à 43 000 hectares agricoles, dont une…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/outre-mer",
-     "m": 1327,
-     "ia": 34,
-     "d": "Propositions Il faut des classes de soutien intensif à la lecture et…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/outre-mer",
-     "m": 1387,
-     "ia": 72,
-     "d": "Le constat En 2025, le taux d’emploi des 15-29 ans était de…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/outre-mer",
-     "m": 1448,
-     "ia": 77,
-     "d": "Propositions Moderniser les débarcadères, les halles, les chaînes du froid, les ateliers…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/outre-mer",
-     "m": 1459,
-     "ia": 100,
-     "d": "100 joursConférence nationale avec les collectivités ; audits des réseaux d'eau les…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/outre-mer",
-     "m": 1479,
-     "ia": 100,
-     "d": "Trois ans : premiers ateliers industriels et navals opérationnels, premiers investissements du…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/outre-mer",
-     "m": 1414,
-     "ia": 95,
-     "d": "Développer agrotransformation contrôlée, laboratoires, réparation navale et logistique ; organiser une réponse…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.npolony.fr/projet/outre-mer",
-     "m": 1006,
-     "ia": 100,
-     "d": "Toute nouvelle exploration d’hydrocarbures exigerait une modification du droit actuel, des études…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.npolony.fr/actualites/pourquoi-nous-devons-agir",
-     "m": 645,
-     "ia": 74,
-     "d": "Je voulais tout simplement commencer par vous dire merci. Merci d’avoir pris…"
-    }
-   ]
-  },
-  {
    "cle": "Retailleau",
    "nom": "Bruno Retailleau",
    "site": "avecretailleau.fr",
-   "part": 60.6,
-   "mots": 44269,
-   "n": 148,
-   "pages": 148,
+   "part": 61.7,
+   "mots": 43525,
+   "n": 146,
+   "pages": 146,
    "groupe": "A",
    "signales": 90,
    "note": "Un discours, celui de sa déclaration de candidature, n’est pas compté.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 60.6,
+     "b": 54.0,
+     "h": 67.0,
+     "n": 148,
+     "m": 44269
+    },
+    {
+     "d": "2026-12-16",
+     "p": 61.7,
+     "b": 55.0,
+     "h": 68.0,
+     "n": 146,
+     "m": 43525
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -569,8 +459,8 @@
     },
     {
      "nom": "Programme",
-     "n": 142,
-     "part": 63
+     "n": 140,
+     "part": 64
     },
     {
      "nom": "Actualités",
@@ -679,13 +569,6 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/combattre-les-filieres-de-passeurs",
-     "m": 127,
-     "ia": 100,
-     "d": "Les passeurs vendent des traversées plusieurs milliers d'euros, entassent des familles dans…"
-    },
-    {
-     "t": "Programme",
      "u": "https://www.avecretailleau.fr/projet/mesure/concentrer-la-recherche-sur-sept-priorites-industrielles",
      "m": 178,
      "ia": 100,
@@ -704,13 +587,6 @@
      "m": 241,
      "ia": 48,
      "d": "« Cinq ans de séjour régulier et de travail avant les prestations…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/conditionner-visas-aides-et-accords-aux-reconduites",
-     "m": 143,
-     "ia": 100,
-     "d": "Certains États refusent, traînent, font mine de ne pas identifier leurs propres…"
     },
     {
      "t": "Programme",
@@ -840,13 +716,6 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/etre-juste-fraude-fiscale-et-aux-aides-publiques-abus-des",
-     "m": 100,
-     "ia": 0,
-     "d": "Le recouvrement fiscal a reculé de 12,2 à 11,4 Md€ en dix…"
-    },
-    {
-     "t": "Programme",
      "u": "https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et",
      "m": 283,
      "ia": 0,
@@ -882,13 +751,6 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
-     "m": 179,
-     "ia": 0,
-     "d": "Le cœur du problème tient en une règle : quand l'État ordonne…"
-    },
-    {
-     "t": "Programme",
      "u": "https://www.avecretailleau.fr/projet/mesure/faire-fixer-par-la-loi-des-quotas-migratoires",
      "m": 253,
      "ia": 100,
@@ -900,13 +762,6 @@
      "m": 309,
      "ia": 24,
      "d": "« Reprendre un emploi rapportera toujours plus que rester sans activité.. »…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/faire-payer-aux-etrangers-les-couts-de-la-politique-d",
-     "m": 103,
-     "ia": 0,
-     "d": "La première délivrance d'un titre de séjour coûte 350 euros et redéposer…"
     },
     {
      "t": "Programme",
@@ -1008,13 +863,6 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/la-regle-d-or-de-2011",
-     "m": 177,
-     "ia": 0,
-     "d": "Aujourd'hui, la loi de programmation est une loi ordinaire sans force contraignante…"
-    },
-    {
-     "t": "Programme",
      "u": "https://www.avecretailleau.fr/projet/mesure/lever-les-freins-reglementaires-a-l-innovation-en-ia",
      "m": 135,
      "ia": 100,
@@ -1050,31 +898,10 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/limiter-strictement-l-immigration-de-travail-a-nos-besoins",
-     "m": 119,
-     "ia": 0,
-     "d": "287 000 étrangers venus de pays hors UE sont sans activité et…"
-    },
-    {
-     "t": "Programme",
      "u": "https://www.avecretailleau.fr/projet/mesure/logement-social-priorite-aux-actifs-et-aux-familles",
      "m": 375,
      "ia": 44,
      "d": "Le logement social doit redevenir un filet de sécurité pour ceux qui…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi",
-     "m": 178,
-     "ia": 0,
-     "d": "Neuf membres nommés, non élus et non révocables peuvent définitivement anéantir une…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/mettre-fin-au-devoiement-du-droit-d-asile-et-examiner-les",
-     "m": 138,
-     "ia": 0,
-     "d": "La France refuse une demande sur deux mais n'éloigne presque aucun débouté,…"
     },
     {
      "t": "Programme",
@@ -1089,13 +916,6 @@
      "m": 303,
      "ia": 75,
      "d": "L'IA n'est pas seulement un levier de croissance : elle est aussi…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/n-accueillir-que-les-etudiants-dont-la-france-a-besoin",
-     "m": 118,
-     "ia": 0,
-     "d": "En 2018 l'État s'est fixé un objectif de 500 000 étudiants étrangers…"
     },
     {
      "t": "Programme",
@@ -1117,20 +937,6 @@
      "m": 238,
      "ia": 82,
      "d": "L'ANSES recommence des évaluations complètes sur des produits déjà autorisés par des…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/orienter-chaque-jeune-vers-la-reussite",
-     "m": 103,
-     "ia": 0,
-     "d": "Trois étudiants sur dix obtiennent leur licence en trois ans, un sur…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/ouvrir-des-centres-de-retour-vers-des-pays-tiers-comme-d",
-     "m": 159,
-     "ia": 100,
-     "d": "Le refus d'un État de reprendre ses ressortissants vaut, de fait, titre…"
     },
     {
      "t": "Programme",
@@ -1246,13 +1052,6 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/recompenser-l-etudiant-qui-s-investit-et-lui-donner-les",
-     "m": 109,
-     "ia": 0,
-     "d": "Le système actuel de bourses est généreux sur le papier mais injuste,…"
-    },
-    {
-     "t": "Programme",
      "u": "https://www.avecretailleau.fr/projet/mesure/reconquerir-les-friches-industrielles",
      "m": 391,
      "ia": 100,
@@ -1278,20 +1077,6 @@
      "m": 237,
      "ia": 89,
      "d": "L'accès à la propriété dépend désormais de la capacité d'emprunt et de…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md",
-     "m": 109,
-     "ia": 0,
-     "d": "Un pays qui émet 340 Md€ de dette par an ne décide…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
-     "m": 152,
-     "ia": 100,
-     "d": "Des droits s'ouvrent vite et ne se contrôlent presque jamais, et des…"
     },
     {
      "t": "Programme",
@@ -1351,13 +1136,6 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
-     "m": 152,
-     "ia": 0,
-     "d": "Ce n'est pas la France qui choisit ces arrivées, elles s'imposent à…"
-    },
-    {
-     "t": "Programme",
      "u": "https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-apres-65-ans",
      "m": 334,
      "ia": 68,
@@ -1376,13 +1154,6 @@
      "m": 319,
      "ia": 100,
      "d": "La lutte informationnelle est un champ de bataille à part entière, et…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/reprendre-le-controle-de-nos-frontieres-de-chez-nous-jusqu",
-     "m": 136,
-     "ia": 0,
-     "d": "Depuis 2024, un étranger interpellé à la frontière espagnole, italienne ou suisse…"
     },
     {
      "t": "Programme",
@@ -1460,13 +1231,6 @@
      "m": 220,
      "ia": 0,
      "d": "Aujourd'hui, celle qui s'est arrêtée pour élever ses enfants ou celui qui…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
-     "m": 142,
-     "ia": 0,
-     "d": "57% des acquisitions de nationalité sont automatiques, l'État n'a pas son mot…"
     },
     {
      "t": "Programme",
@@ -1603,17 +1367,339 @@
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/ancrer-la-republique-dans-les-amphitheatres-assurer-le",
-     "m": 426,
-     "ia": 0,
-     "d": "Le wokisme, l'islamisme politique et l'antisémitisme s'affichent dans nombre d'établissements, relayés par…"
+     "u": "https://www.avecretailleau.fr/projet/mesure/combattre-les-filieres-de-passeurs",
+     "m": 127,
+     "ia": 100,
+     "d": "Les passeurs vendent des traversées plusieurs milliers d'euros, entassent des familles dans…"
     },
     {
      "t": "Programme",
-     "u": "https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques",
-     "m": 428,
+     "u": "https://www.avecretailleau.fr/projet/mesure/conditionner-visas-aides-et-accords-aux-reconduites",
+     "m": 143,
+     "ia": 100,
+     "d": "Certains États refusent, traînent, font mine de ne pas identifier leurs propres…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/etre-juste-fraude-fiscale-et-aux-aides-publiques-abus-des",
+     "m": 157,
      "ia": 0,
-     "d": "Des dizaines de milliers de clandestins obtiennent des papiers non pas parce…"
+     "d": "Être juste : fraude fiscale et aux aides publiques, abus des associations…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
+     "m": 179,
+     "ia": 0,
+     "d": "Le cœur du problème tient en une règle : quand l'État ordonne…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/faire-payer-aux-etrangers-les-couts-de-la-politique-d",
+     "m": 103,
+     "ia": 0,
+     "d": "La première délivrance d'un titre de séjour coûte 350 euros et redéposer…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/la-regle-d-or-de-2011",
+     "m": 177,
+     "ia": 0,
+     "d": "Aujourd'hui, la loi de programmation est une loi ordinaire sans force contraignante…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/limiter-strictement-l-immigration-de-travail-a-nos-besoins",
+     "m": 119,
+     "ia": 0,
+     "d": "287 000 étrangers venus de pays hors UE sont sans activité et…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi",
+     "m": 207,
+     "ia": 0,
+     "d": "Thème 01 · Pour le peuple et par le peuple. Nous ne…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/mettre-fin-au-devoiement-du-droit-d-asile-et-examiner-les",
+     "m": 138,
+     "ia": 0,
+     "d": "La France refuse une demande sur deux mais n'éloigne presque aucun débouté,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/n-accueillir-que-les-etudiants-dont-la-france-a-besoin",
+     "m": 118,
+     "ia": 0,
+     "d": "En 2018 l'État s'est fixé un objectif de 500 000 étudiants étrangers…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/orienter-chaque-jeune-vers-la-reussite",
+     "m": 115,
+     "ia": 0,
+     "d": "Thème 19 · L'enseignement supérieur. Réussir ses études. Rendre l'université aux Français…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/ouvrir-des-centres-de-retour-vers-des-pays-tiers-comme-d",
+     "m": 159,
+     "ia": 100,
+     "d": "Le refus d'un État de reprendre ses ressortissants vaut, de fait, titre…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/recompenser-l-etudiant-qui-s-investit-et-lui-donner-les",
+     "m": 121,
+     "ia": 0,
+     "d": "Thème 19 · L'enseignement supérieur. Réussir ses études. Rendre l'université aux Français…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md",
+     "m": 109,
+     "ia": 0,
+     "d": "Un pays qui émet 340 Md€ de dette par an ne décide…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
+     "m": 152,
+     "ia": 100,
+     "d": "Des droits s'ouvrent vite et ne se contrôlent presque jamais, et des…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
+     "m": 152,
+     "ia": 0,
+     "d": "Ce n'est pas la France qui choisit ces arrivées, elles s'imposent à…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/reprendre-le-controle-de-nos-frontieres-de-chez-nous-jusqu",
+     "m": 136,
+     "ia": 0,
+     "d": "Depuis 2024, un étranger interpellé à la frontière espagnole, italienne ou suisse…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+     "m": 142,
+     "ia": 0,
+     "d": "57% des acquisitions de nationalité sont automatiques, l'État n'a pas son mot…"
+    }
+   ]
+  },
+  {
+   "cle": "Polony",
+   "nom": "Natacha Polony",
+   "site": "npolony.fr",
+   "part": 60.4,
+   "mots": 23570,
+   "n": 23,
+   "pages": 8,
+   "groupe": "A",
+   "signales": 15,
+   "note": "Une seule page fait 60 % des mots analysés, c’est son programme sur les Outre-mer. Sans elle, son score descend à 43 %. Ne sont pas comptés les témoignages de son cahier citoyen et les messages de soutien.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 63.3,
+     "b": 49.0,
+     "h": 77.0,
+     "n": 19,
+     "m": 22498
+    },
+    {
+     "d": "2026-12-16",
+     "p": 60.4,
+     "b": 46.0,
+     "h": 73.0,
+     "n": 23,
+     "m": 23570
+    }
+   ],
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 8,
+     "part": 32
+    },
+    {
+     "nom": "Programme",
+     "n": 14,
+     "part": 69
+    },
+    {
+     "nom": "Actualités",
+     "n": 1,
+     "part": 74
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/natacha-polony",
+     "m": 615,
+     "ia": 88,
+     "d": "Je suis née à Paris en 1975 et j’ai grandi à Deuil-la-Barre,…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/natacha-polony/ma-vision",
+     "m": 1231,
+     "ia": 52,
+     "d": "Pendant des années, j’ai observé, analysé, alerté. La France peut retrouver la…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/natacha-polony/mes-principes",
+     "m": 1171,
+     "ia": 48,
+     "d": "Mes principes ne changent pas au gré du vent – ils guident…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/handicap",
+     "m": 1394,
+     "ia": 50,
+     "d": "Plus de 12 millions de nos compatriotes vivent avec un handicap, visible…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/handicap",
+     "m": 955,
+     "ia": 62,
+     "d": "Former les médecins généralistes et les professionnels de la petite enfance au…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/mesures",
+     "m": 1279,
+     "ia": 3,
+     "d": "Reconstruire notre puissance économique, sauver notre école, restaurer notre démocratie et l’autorité…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/mesures",
+     "m": 259,
+     "ia": 100,
+     "d": "Ces engagements s’inscrivent dans une trajectoire budgétaire visant à ramener le déficit…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/outre-mer",
+     "m": 1356,
+     "ia": 52,
+     "d": "Natacha Polony défend une République entière, présente partout, qui protège ses citoyens…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/outre-mer",
+     "m": 1411,
+     "ia": 61,
+     "d": "La France doit réinvestir les ports de commerce et de pêche, les…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/outre-mer",
+     "m": 1312,
+     "ia": 77,
+     "d": "Contraintes réelles : 38 000 à 43 000 hectares agricoles, dont une…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/outre-mer",
+     "m": 1327,
+     "ia": 34,
+     "d": "Propositions Il faut des classes de soutien intensif à la lecture et…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/outre-mer",
+     "m": 1387,
+     "ia": 72,
+     "d": "Le constat En 2025, le taux d’emploi des 15-29 ans était de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/outre-mer",
+     "m": 1448,
+     "ia": 77,
+     "d": "Propositions Moderniser les débarcadères, les halles, les chaînes du froid, les ateliers…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/outre-mer",
+     "m": 1459,
+     "ia": 100,
+     "d": "100 joursConférence nationale avec les collectivités ; audits des réseaux d'eau les…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/outre-mer",
+     "m": 1479,
+     "ia": 100,
+     "d": "Trois ans : premiers ateliers industriels et navals opérationnels, premiers investissements du…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/outre-mer",
+     "m": 1414,
+     "ia": 95,
+     "d": "Développer agrotransformation contrôlée, laboratoires, réparation navale et logistique ; organiser une réponse…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/outre-mer",
+     "m": 1006,
+     "ia": 100,
+     "d": "Toute nouvelle exploration d’hydrocarbures exigerait une modification du droit actuel, des études…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.npolony.fr/actualites/pourquoi-nous-devons-agir",
+     "m": 645,
+     "ia": 74,
+     "d": "Je voulais tout simplement commencer par vous dire merci. Merci d’avoir pris…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/",
+     "m": 476,
+     "ia": 0,
+     "d": "Vous étiez plus de 1 500 sur place, à l’Espace Charenton, et…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/",
+     "m": 492,
+     "ia": 0,
+     "d": "Sauver l’école implique de donner aux professeurs les leviers pour faire réussir…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/",
+     "m": 488,
+     "ia": 0,
+     "d": "3Je crois à la transmissionNous ne naissons pas de rien. Nous recevons…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/",
+     "m": 494,
+     "ia": 0,
+     "d": "Ils se sont réunis ces dernières semainesComité du GardComité du CherComité de…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/",
+     "m": 472,
+     "ia": 0,
+     "d": "Natacha Polony revendique 1 300 personnes à Paris et dévoile ses 15…"
     }
    ]
   },
@@ -1628,6 +1714,24 @@
    "groupe": "B",
    "signales": 2,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-16",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -1694,6 +1798,24 @@
    "groupe": "petit",
    "signales": 2,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    },
+    {
+     "d": "2026-12-16",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -1753,6 +1875,24 @@
    "groupe": "B",
    "signales": 5,
    "note": "Un seul texte analysé, sa longue « Lettre aux Français ».",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 42.6,
+     "b": 27.0,
+     "h": 59.0,
+     "n": 13,
+     "m": 17282
+    },
+    {
+     "d": "2026-12-16",
+     "p": 42.6,
+     "b": 27.0,
+     "h": 59.0,
+     "n": 13,
+     "m": 17282
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -1875,6 +2015,24 @@
    "groupe": "B",
    "signales": 14,
    "note": "L’essentiel des textes analyse surtout les programmes des autres candidats.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 40.1,
+     "b": 27.0,
+     "h": 52.0,
+     "n": 41,
+     "m": 19823
+    },
+    {
+     "d": "2026-12-16",
+     "p": 40.1,
+     "b": 27.0,
+     "h": 52.0,
+     "n": 41,
+     "m": 19823
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -2193,6 +2351,24 @@
    "groupe": "petit",
    "signales": 1,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 36.5,
+     "b": 0.0,
+     "h": 75.0,
+     "n": 4,
+     "m": 1896
+    },
+    {
+     "d": "2026-12-16",
+     "p": 36.5,
+     "b": 0.0,
+     "h": 75.0,
+     "n": 4,
+     "m": 1896
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -2242,236 +2418,34 @@
    ]
   },
   {
-   "cle": "Lisnard",
-   "nom": "David Lisnard",
-   "site": "unenouvelleenergie.fr",
-   "part": 35.0,
-   "mots": 23357,
-   "n": 27,
-   "pages": 20,
-   "groupe": "A",
-   "signales": 12,
-   "note": "On attend l’ouverture de son site de campagne. En attendant, les textes viennent de son parti, Nouvelle Énergie.",
-   "types": [
-    {
-     "nom": "Présentation",
-     "n": 2,
-     "part": 0
-    },
-    {
-     "nom": "Programme",
-     "n": 15,
-     "part": 21
-    },
-    {
-     "nom": "Actualités",
-     "n": 10,
-     "part": 74
-    }
-   ],
-   "extraits": [
-    {
-     "t": "Actualités",
-     "u": "https://www.unenouvelleenergie.fr/david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/",
-     "m": 1269,
-     "ia": 80,
-     "d": "« Je ne cherche pas à faire carrière, je cherche à redresser…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.unenouvelleenergie.fr/david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/",
-     "m": 275,
-     "ia": 94,
-     "d": "Des expériences qui illustrent sa conception d’une action publique pragmatique, humaine et…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.unenouvelleenergie.fr/david-lisnard-sur-cnews-et-europe-1-je-ne-suis-pas-candidat-pour-un-poste-je-viens-pour-redresser-le-pays/",
-     "m": 1474,
-     "ia": 94,
-     "d": "« Je ne suis pas candidat pour un poste. Je viens pour…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.unenouvelleenergie.fr/david-lisnard-sur-cnews-et-europe-1-je-ne-suis-pas-candidat-pour-un-poste-je-viens-pour-redresser-le-pays/",
-     "m": 905,
-     "ia": 84,
-     "d": "Interrogé sur les éventuels obstacles constitutionnels à certaines mesures, David Lisnard a…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/david-lisnard-devoile-son-plan-pour-en-finir-avec-la-bureaucratie/",
-     "m": 349,
-     "ia": 92,
-     "d": "Devant un public mobilisé, David Lisnard a dressé un constat sans détour…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.unenouvelleenergie.fr/david-lisnard/",
-     "m": 1379,
-     "ia": 0,
-     "d": "David Lisnard est président de Nouvelle Énergie, maire de Cannes depuis 2014…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.unenouvelleenergie.fr/david-lisnard/",
-     "m": 1133,
-     "ia": 0,
-     "d": "La dynamique dans laquelle David Lisnard a entraîné la ville de Cannes,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
-     "m": 1118,
-     "ia": 28,
-     "d": "Compétitivité du capital et du travail, débureaucratisation, souveraineté énergétique, accès au foncier,…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.unenouvelleenergie.fr/les-robots-le-pape-lia-et-nous-le-nouveau-livre-de-david-lisnard-est-disponible-en-librairie/",
-     "m": 379,
-     "ia": 100,
-     "d": "« Produire plutôt que subir. Transmettre plutôt que remplacer. Libérer plutôt qu’administrer.…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/",
-     "m": 608,
-     "ia": 0,
-     "d": "Trois axes pour la France : être maître de notre destin, réussir…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
-     "m": 756,
-     "ia": 90,
-     "d": "Quand un pays empêche ses agriculteurs de produire ce qu’il importe à…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/education/",
-     "m": 676,
-     "ia": 100,
-     "d": "L’effondrement de notre école est un désastre national. L’égalitarisme, la démagogie, le…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
-     "m": 1184,
-     "ia": 0,
-     "d": "L’impératif absolu de la maîtrise des déficits publics et de la dette.…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
-     "m": 1471,
-     "ia": 0,
-     "d": "André Siegfried commençait son cours à Science-Po sous la IIIème République par…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
-     "m": 1407,
-     "ia": 0,
-     "d": "La IIIème République a réalisé l’école de la République. Nous devons aujourd’hui…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
-     "m": 1138,
-     "ia": 0,
-     "d": "L’autonomie du pouvoir réglementaire local permettrait à la fois d’adapter les politiques…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
-     "m": 161,
-     "ia": 0,
-     "d": "Exercer des pressions diplomatiques et prendre des mesures de rétorsion à l’égard…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
-     "m": 1430,
-     "ia": 0,
-     "d": "Le « mal français » du chômage structurel, également qualifiable de «…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
-     "m": 1390,
-     "ia": 0,
-     "d": "La redistribution effectuée par le « modèle français » est devenue insoutenable,…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
-     "m": 841,
-     "ia": 0,
-     "d": "Le budget de la justice est de loin le plus faible d’Europe…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
-     "m": 655,
-     "ia": 100,
-     "d": "Garantir l’accès aux soins est une exigence de justice, mais aussi un…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
-     "m": 583,
-     "ia": 49,
-     "d": "La France vit une crise sécuritaire profonde, devenue structurelle. Les chiffres le…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.unenouvelleenergie.fr/a-cannes-pres-de-2-000-personnes-rassemblees-autour-de-david-lisnard-pour-defendre-la-republique-et-ses-libertes/",
-     "m": 497,
-     "ia": 26,
-     "d": "À l’appel de l’Association des maires de France (AMF), présidée par David…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.unenouvelleenergie.fr/a-salon-de-provence-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne-presidentielle/",
-     "m": 462,
-     "ia": 76,
-     "d": "Une quarantaine de maires et d’élus s’engagent aux côtés de David Lisnard…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.unenouvelleenergie.fr/david-lisnard-alerte-sur-lexplosion-des-normes-la-crise-sociale-et-le-narcotrafic-la-democratie-ne-doit-pas-etre-limpuissance/",
-     "m": 249,
-     "ia": 100,
-     "d": "David Lisnard rappelle que le narcotrafic ne concerne plus seulement les grandes…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
-     "m": 1051,
-     "ia": 39,
-     "d": "Activité économique majeure, créatrice de richesse et d’emplois, le tourisme doit retrouver…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.unenouvelleenergie.fr/limoges-sera-le-nom-du-premier-jour-du-sursaut-republicain-et-civique-pour-redonner-a-la-france-une-esperance-dimanche-18-octobre-david-lisnard-sest-rendu-a-limoges-aux-cotes-de-guillaume-guerin-apres-lincendie-de-lhotel-de-ville-et-les-violences-qui-ont-frappe-la-commune-devant-les-habitants-rassembles-place-de-la-republique-le-president-de-nouvelle-energie-a-exprime-son-soutien-aux-elus-aux-forces-de-lordre-aux-agents-publics-et-aux-commercants-touches-il-a-appele-a-etablir-les-responsabilites-et-a-restaurer-lautorite-de-letat-concluant-son-discours-par-un-appel-au-sursaut-republicain-et-civique-un-hommage-a-ceux-qui-font-face-aux-violences-face-aux-habitants-de-limoges-david-lisnard-a-dabord-tenu-a-saluer-les-elus-locaux-les-policiers-nationaux-et-municipaux-les-gendarmes-les-pompiers-et-lensemble-des-agents-du-service-public-mobilises-lors-des-violences-il-a-egalement-rendu-hommage-aux-commercants-quil-considere-comme-les-grands-oublies-des-mouvements-marques-par-les-pillages-et-les-destructions-ces-commercants-qui-voient-leur-outil-de-travail-detruit-qui-se-voient-agresses-qui-se-voient-pilles-qui-ne-peuvent-pas-toujours-etre-rembourses-le-maire-de-cannes-a-notamment-evoque-sa-rencontre-avec-philippe-gardien-de-la-mairie-de-limoges-confronte-aux-violences-lors-de-lincendie-il-la-decrit-comme-un-homme-dhonneur-un-homme-de-coeur-un-homme-humble-pour-david-lisnard-lincendie-dun-hotel-de-ville-constitue-une-atteinte-particulierement-grave-a-une-institution-qui-incarne-la-republique-au-quotidien-une-mairie-a-bruler-cest-insense-les-premiers-coupables-ce-sont-les-casseurs-david-lisnard-a-appele-a-rechercher-les-responsabilites-avec-methode-et-determination-en-rappelant-le-principe-de-responsabilite-individuelle-les-premiers-coupables-ce-sont-les-casseurs-la-responsabilite-nest-quindividuelle-il-a-egalement-mis-en-cause-le-role-de-certains-groupes-dextreme-gauche-quil-accuse-dinstrumentaliser-les-mouvements-sociaux-et-dencourager-les-violences-oui-lfi-aujourdhui-se-comporte-en-ingenieur-du-chaos-de-la-destruction-mais-le-president-de-nouvelle-energie-a-aussi-pointe-la-responsabilite-des-gouvernements-successifs-estimant-quils-ont-laisse-se-degrader-la-situation-securitaire-et-civique-depuis-plusieurs-annees-il-a-mis-en-garde-contre-laggravation-des-violences-observee-selon-lui-a-chaque-nouvelle-vague-demeutes-letat-de-droit-ce-nest-pas-limpuissance-de-letat-au-coeur-de-son-intervention-david-lisnard-a-defendu-la-necessite-de-restaurer-les-missions-fondamentales-de-letat-et-de-garantir-les-libertes-des-francais-liberte-de-travailler-de-commercer-de-circuler-dassurer-le-service-public-et-de-manifester-autant-de-droits-quil-estime-menaces-lorsque-les-pouvoirs-publics-ne-parviennent-plus-a-empecher-les-violences-il-a-reaffirme-son-attachement-a-la-liberte-de-manifestation-y-compris-lorsque-les-revendications-exprimees-ne-sont-pas-partagees-nous-sommes-des-democrates-nous-sommes-des-republicains-pour-david-lisnard-la-reponse-aux-violences-ne-peut-se-limiter-aux-declarations-politiques-elle-doit-se-traduire-par-des-decisions-concretes-une-action-efficace-des-pouvoirs-publics-et-des-sanctions-contre-les-auteurs-de-destructions-dans-le-respect-du-droit-letat-de-droit-ce-nest-pas-limpuissance-de-letat-limoges-ne-sera-pas-le-symbole-de-la-republique-en-cendres-david-lisnard-a-conclu-son-discours-par-un-message-de-determination-et-desperance-adresse-aux-habitants-de-limoges-comme-a-lensemble-des-francais-nous-ne-baissons-pas-les-yeux-et-nous-ne-baisserons-pas-les-bras-il-a-appele-a-faire-entendre-la-voix-de-lordre-de-la-justice-et-de-la-republique-en-saluant-cette-france-humble-simple-discrete-qui-travaille-respecte-les-regles-et-refuse-de-se-soumettre-a-la-violence-nous-ne-voulons-plus-le-voir-bafoue-nous-ne-voulons-plus-le-voir-soumis-a-la-loi-de-ceux-qui-cassent-qui-incendient-qui-brisent-et-qui-nous-oppriment-avant-de-prononcer-ces-mots-en-conclusion-de-son-intervention-limoges-ne-sera-pas-le-symbole-de-la-republique-en-cendres-limoges-sera-le-nom-du-premier-jour-du-sursaut-republicain-et-civique-pour-redonner-a-la-france-une-esperance-tout-doit-changer-pour-que-nous-retrouvions-notre-france-un-discours-qui-sest-acheve-par-un-hommage-a-limoges-aux-communes-de-france-et-a-la-republique/",
-     "m": 517,
-     "ia": 60,
-     "d": "Face aux habitants de Limoges, David Lisnard a d’abord tenu à saluer…"
-    }
-   ]
-  },
-  {
    "cle": "Attal",
    "nom": "Gabriel Attal",
    "site": "attalpresident.fr",
-   "part": 34.2,
-   "mots": 91767,
-   "n": 286,
-   "pages": 286,
+   "part": 35.6,
+   "mots": 84735,
+   "n": 271,
+   "pages": 271,
    "groupe": "A",
-   "signales": 85,
+   "signales": 83,
    "note": "Ne sont pas comptés les pages de son équipe et les résumés.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 34.2,
+     "b": 29.0,
+     "h": 39.0,
+     "n": 286,
+     "m": 91767
+    },
+    {
+     "d": "2026-12-16",
+     "p": 35.6,
+     "b": 30.0,
+     "h": 41.0,
+     "n": 271,
+     "m": 84735
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -2480,8 +2454,8 @@
     },
     {
      "nom": "Programme",
-     "n": 150,
-     "part": 22
+     "n": 135,
+     "part": 23
     },
     {
      "nom": "Actualités",
@@ -4383,114 +4357,247 @@
     {
      "t": "Programme",
      "u": "https://attalpresident.fr/programme/autre-presidence",
-     "m": 426,
+     "m": 111,
      "ia": 0,
      "d": "On ne change pas un pays seul, c’est en embarquant toute une…"
+    }
+   ]
+  },
+  {
+   "cle": "Lisnard",
+   "nom": "David Lisnard",
+   "site": "unenouvelleenergie.fr",
+   "part": 34.8,
+   "mots": 23475,
+   "n": 27,
+   "pages": 20,
+   "groupe": "A",
+   "signales": 12,
+   "note": "On attend l’ouverture de son site de campagne. En attendant, les textes viennent de son parti, Nouvelle Énergie.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 35.0,
+     "b": 20.0,
+     "h": 52.0,
+     "n": 27,
+     "m": 23357
+    },
+    {
+     "d": "2026-12-16",
+     "p": 34.8,
+     "b": 20.0,
+     "h": 53.0,
+     "n": 27,
+     "m": 23475
+    }
+   ],
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 2,
+     "part": 0
+    },
+    {
+     "nom": "Programme",
+     "n": 15,
+     "part": 21
+    },
+    {
+     "nom": "Actualités",
+     "n": 10,
+     "part": 74
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/",
+     "m": 1269,
+     "ia": 80,
+     "d": "« Je ne cherche pas à faire carrière, je cherche à redresser…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/david-lisnard-dans-legend-les-confidences-et-les-ambitions-dun-candidat-qui-veut-redresser-la-france/",
+     "m": 275,
+     "ia": 94,
+     "d": "Des expériences qui illustrent sa conception d’une action publique pragmatique, humaine et…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/david-lisnard-sur-cnews-et-europe-1-je-ne-suis-pas-candidat-pour-un-poste-je-viens-pour-redresser-le-pays/",
+     "m": 1474,
+     "ia": 94,
+     "d": "« Je ne suis pas candidat pour un poste. Je viens pour…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/david-lisnard-sur-cnews-et-europe-1-je-ne-suis-pas-candidat-pour-un-poste-je-viens-pour-redresser-le-pays/",
+     "m": 905,
+     "ia": 84,
+     "d": "Interrogé sur les éventuels obstacles constitutionnels à certaines mesures, David Lisnard a…"
     },
     {
      "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/amende-des-le-premier-acte-maltraitance",
-     "m": 480,
+     "u": "https://www.unenouvelleenergie.fr/david-lisnard-devoile-son-plan-pour-en-finir-avec-la-bureaucratie/",
+     "m": 349,
+     "ia": 92,
+     "d": "Devant un public mobilisé, David Lisnard a dressé un constat sans détour…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.unenouvelleenergie.fr/david-lisnard/",
+     "m": 1379,
      "ia": 0,
-     "d": "Aujourd'hui, le premier acte de maltraitance animale vaut trop souvent simple avertissement.…"
+     "d": "David Lisnard est président de Nouvelle Énergie, maire de Cannes depuis 2014…"
     },
     {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/bonus-voiture-electrique-occasion",
-     "m": 464,
+     "t": "Présentation",
+     "u": "https://www.unenouvelleenergie.fr/david-lisnard/",
+     "m": 1133,
      "ia": 0,
-     "d": "La fermeture du détroit d'Ormuz fait flamber les prix du carburant. Les…"
+     "d": "La dynamique dans laquelle David Lisnard a entraîné la ville de Cannes,…"
     },
     {
      "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois",
-     "m": 418,
-     "ia": 61,
-     "d": "Nos frontières passent aussi par nos ports, nos réseaux de télécommunications et…"
+     "u": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+     "m": 1118,
+     "ia": 28,
+     "d": "Compétitivité du capital et du travail, débureaucratisation, souveraineté énergétique, accès au foncier,…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/les-robots-le-pape-lia-et-nous-le-nouveau-livre-de-david-lisnard-est-disponible-en-librairie/",
+     "m": 379,
+     "ia": 100,
+     "d": "« Produire plutôt que subir. Transmettre plutôt que remplacer. Libérer plutôt qu’administrer.…"
     },
     {
      "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/dome-de-fer-europeen",
-     "m": 460,
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "m": 608,
      "ia": 0,
-     "d": "Le parapluie américain s'effrite et les États-Unis tournent progressivement le dos à…"
+     "d": "Trois axes pour la France : être maître de notre destin, réussir…"
     },
     {
      "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/epreuves-terminales-bac",
-     "m": 449,
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+     "m": 756,
+     "ia": 90,
+     "d": "Quand un pays empêche ses agriculteurs de produire ce qu’il importe à…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+     "m": 676,
+     "ia": 100,
+     "d": "L’effondrement de notre école est un désastre national. L’égalitarisme, la démagogie, le…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+     "m": 1184,
      "ia": 0,
-     "d": "Aujourd'hui, chaque note compte dès la classe de première, pour le bac…"
+     "d": "L’impératif absolu de la maîtrise des déficits publics et de la dette.…"
     },
     {
      "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/fichier-interdits-de-detention",
-     "m": 460,
-     "ia": 32,
-     "d": "Une interdiction de détenir un animal ne protège qu'à condition d'être connue…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/garantie-universelle-des-loyers",
-     "m": 443,
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+     "m": 1471,
      "ia": 0,
-     "d": "Sans garant, impossible de louer. Les jeunes, les indépendants ou les familles…"
+     "d": "André Siegfried commençait son cours à Science-Po sous la IIIème République par…"
     },
     {
      "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/juge-statue-sous-quarante-huit-heures",
-     "m": 470,
-     "ia": 36,
-     "d": "Quand un terrain est occupé illégalement, le temps joue contre celui qui…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/operations-coup-de-poing-frontieres-ports-aeroports",
-     "m": 468,
-     "ia": 89,
-     "d": "La drogue qui inonde les villes françaises entre d'abord par les frontières.…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/plus-de-douaniers-grands-ports-et-ports-de-plaisance",
-     "m": 496,
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+     "m": 1407,
      "ia": 0,
-     "d": "Une très grande partie de la cocaïne saisie en France arrive par…"
+     "d": "La IIIème République a réalisé l’école de la République. Nous devons aujourd’hui…"
     },
     {
      "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/recherche-causes-infertilite",
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+     "m": 1138,
+     "ia": 0,
+     "d": "L’autonomie du pouvoir réglementaire local permettrait à la fois d’adapter les politiques…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+     "m": 1430,
+     "ia": 0,
+     "d": "Le « mal français » du chômage structurel, également qualifiable de «…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+     "m": 1390,
+     "ia": 0,
+     "d": "La redistribution effectuée par le « modèle français » est devenue insoutenable,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+     "m": 841,
+     "ia": 0,
+     "d": "Le budget de la justice est de loin le plus faible d’Europe…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+     "m": 655,
+     "ia": 100,
+     "d": "Garantir l’accès aux soins est une exigence de justice, mais aussi un…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+     "m": 583,
+     "ia": 49,
+     "d": "La France vit une crise sécuritaire profonde, devenue structurelle. Les chiffres le…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/a-cannes-pres-de-2-000-personnes-rassemblees-autour-de-david-lisnard-pour-defendre-la-republique-et-ses-libertes/",
+     "m": 497,
+     "ia": 26,
+     "d": "À l’appel de l’Association des maires de France (AMF), présidée par David…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/a-salon-de-provence-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne-presidentielle/",
      "m": 462,
+     "ia": 76,
+     "d": "Une quarantaine de maires et d’élus s’engagent aux côtés de David Lisnard…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/david-lisnard-alerte-sur-lexplosion-des-normes-la-crise-sociale-et-le-narcotrafic-la-democratie-ne-doit-pas-etre-limpuissance/",
+     "m": 249,
+     "ia": 100,
+     "d": "David Lisnard rappelle que le narcotrafic ne concerne plus seulement les grandes…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+     "m": 1051,
+     "ia": 39,
+     "d": "Activité économique majeure, créatrice de richesse et d’emplois, le tourisme doit retrouver…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/limoges-sera-le-nom-du-premier-jour-du-sursaut-republicain-et-civique-pour-redonner-a-la-france-une-esperance-dimanche-18-octobre-david-lisnard-sest-rendu-a-limoges-aux-cotes-de-guillaume-guerin-apres-lincendie-de-lhotel-de-ville-et-les-violences-qui-ont-frappe-la-commune-devant-les-habitants-rassembles-place-de-la-republique-le-president-de-nouvelle-energie-a-exprime-son-soutien-aux-elus-aux-forces-de-lordre-aux-agents-publics-et-aux-commercants-touches-il-a-appele-a-etablir-les-responsabilites-et-a-restaurer-lautorite-de-letat-concluant-son-discours-par-un-appel-au-sursaut-republicain-et-civique-un-hommage-a-ceux-qui-font-face-aux-violences-face-aux-habitants-de-limoges-david-lisnard-a-dabord-tenu-a-saluer-les-elus-locaux-les-policiers-nationaux-et-municipaux-les-gendarmes-les-pompiers-et-lensemble-des-agents-du-service-public-mobilises-lors-des-violences-il-a-egalement-rendu-hommage-aux-commercants-quil-considere-comme-les-grands-oublies-des-mouvements-marques-par-les-pillages-et-les-destructions-ces-commercants-qui-voient-leur-outil-de-travail-detruit-qui-se-voient-agresses-qui-se-voient-pilles-qui-ne-peuvent-pas-toujours-etre-rembourses-le-maire-de-cannes-a-notamment-evoque-sa-rencontre-avec-philippe-gardien-de-la-mairie-de-limoges-confronte-aux-violences-lors-de-lincendie-il-la-decrit-comme-un-homme-dhonneur-un-homme-de-coeur-un-homme-humble-pour-david-lisnard-lincendie-dun-hotel-de-ville-constitue-une-atteinte-particulierement-grave-a-une-institution-qui-incarne-la-republique-au-quotidien-une-mairie-a-bruler-cest-insense-les-premiers-coupables-ce-sont-les-casseurs-david-lisnard-a-appele-a-rechercher-les-responsabilites-avec-methode-et-determination-en-rappelant-le-principe-de-responsabilite-individuelle-les-premiers-coupables-ce-sont-les-casseurs-la-responsabilite-nest-quindividuelle-il-a-egalement-mis-en-cause-le-role-de-certains-groupes-dextreme-gauche-quil-accuse-dinstrumentaliser-les-mouvements-sociaux-et-dencourager-les-violences-oui-lfi-aujourdhui-se-comporte-en-ingenieur-du-chaos-de-la-destruction-mais-le-president-de-nouvelle-energie-a-aussi-pointe-la-responsabilite-des-gouvernements-successifs-estimant-quils-ont-laisse-se-degrader-la-situation-securitaire-et-civique-depuis-plusieurs-annees-il-a-mis-en-garde-contre-laggravation-des-violences-observee-selon-lui-a-chaque-nouvelle-vague-demeutes-letat-de-droit-ce-nest-pas-limpuissance-de-letat-au-coeur-de-son-intervention-david-lisnard-a-defendu-la-necessite-de-restaurer-les-missions-fondamentales-de-letat-et-de-garantir-les-libertes-des-francais-liberte-de-travailler-de-commercer-de-circuler-dassurer-le-service-public-et-de-manifester-autant-de-droits-quil-estime-menaces-lorsque-les-pouvoirs-publics-ne-parviennent-plus-a-empecher-les-violences-il-a-reaffirme-son-attachement-a-la-liberte-de-manifestation-y-compris-lorsque-les-revendications-exprimees-ne-sont-pas-partagees-nous-sommes-des-democrates-nous-sommes-des-republicains-pour-david-lisnard-la-reponse-aux-violences-ne-peut-se-limiter-aux-declarations-politiques-elle-doit-se-traduire-par-des-decisions-concretes-une-action-efficace-des-pouvoirs-publics-et-des-sanctions-contre-les-auteurs-de-destructions-dans-le-respect-du-droit-letat-de-droit-ce-nest-pas-limpuissance-de-letat-limoges-ne-sera-pas-le-symbole-de-la-republique-en-cendres-david-lisnard-a-conclu-son-discours-par-un-message-de-determination-et-desperance-adresse-aux-habitants-de-limoges-comme-a-lensemble-des-francais-nous-ne-baissons-pas-les-yeux-et-nous-ne-baisserons-pas-les-bras-il-a-appele-a-faire-entendre-la-voix-de-lordre-de-la-justice-et-de-la-republique-en-saluant-cette-france-humble-simple-discrete-qui-travaille-respecte-les-regles-et-refuse-de-se-soumettre-a-la-violence-nous-ne-voulons-plus-le-voir-bafoue-nous-ne-voulons-plus-le-voir-soumis-a-la-loi-de-ceux-qui-cassent-qui-incendient-qui-brisent-et-qui-nous-oppriment-avant-de-prononcer-ces-mots-en-conclusion-de-son-intervention-limoges-ne-sera-pas-le-symbole-de-la-republique-en-cendres-limoges-sera-le-nom-du-premier-jour-du-sursaut-republicain-et-civique-pour-redonner-a-la-france-une-esperance-tout-doit-changer-pour-que-nous-retrouvions-notre-france-un-discours-qui-sest-acheve-par-un-hommage-a-limoges-aux-communes-de-france-et-a-la-republique/",
+     "m": 517,
+     "ia": 60,
+     "d": "Face aux habitants de Limoges, David Lisnard a d’abord tenu à saluer…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+     "m": 279,
      "ia": 0,
-     "d": "On sait encore trop peu de choses sur les raisons de la…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/renforts-zones-grand-passage",
-     "m": 474,
-     "ia": 14,
-     "d": "Les règles contre les occupations illégales de terrain par les gens du…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/sanctions-alertes-secheresse",
-     "m": 468,
-     "ia": 44,
-     "d": "Pendant les alertes sécheresse, les restrictions ne valent que si elles sont…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/statut-du-bailleur-prive",
-     "m": 487,
-     "ia": 0,
-     "d": "Les particuliers qui louent un logement possèdent la majorité du parc locatif…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://attalpresident.fr/programme/mesures/valoriser-dechets-nucleaires",
-     "m": 218,
-     "ia": 0,
-     "d": "Nos centrales consomment de l'uranium importé et produisent des déchets à stocker…"
+     "d": "Exercer des pressions diplomatiques et prendre des mesures de rétorsion à l’égard…"
     }
    ]
   },
@@ -4505,6 +4612,24 @@
    "groupe": "A",
    "signales": 0,
    "note": "Juste au-dessus du seuil des 3 000 mots.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 20.8,
+     "b": 0.0,
+     "h": 36.0,
+     "n": 3,
+     "m": 3180
+    },
+    {
+     "d": "2026-12-16",
+     "p": 20.8,
+     "b": 0.0,
+     "h": 36.0,
+     "n": 3,
+     "m": 3180
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -4557,6 +4682,24 @@
    "groupe": "petit",
    "signales": 3,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-16",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -4623,17 +4766,35 @@
    "cle": "Dupont-Aignan",
    "nom": "Nicolas Dupont-Aignan",
    "site": "dupontaignan.fr",
-   "part": 10.2,
-   "mots": 33981,
-   "n": 44,
-   "pages": 34,
+   "part": 10.3,
+   "mots": 33410,
+   "n": 45,
+   "pages": 33,
    "groupe": "A",
    "signales": 6,
    "note": "Son site renvoie au projet de Debout la France, et donc seules les pages dédiées au projet 2027 sont comptées.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 10.2,
+     "b": 5.0,
+     "h": 17.0,
+     "n": 44,
+     "m": 33981
+    },
+    {
+     "d": "2026-12-16",
+     "p": 10.3,
+     "b": 5.0,
+     "h": 17.0,
+     "n": 45,
+     "m": 33410
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
-     "n": 1,
+     "n": 3,
      "part": 0
     },
     {
@@ -4643,18 +4804,11 @@
     },
     {
      "nom": "Actualités",
-     "n": 13,
-     "part": 27
+     "n": 12,
+     "part": 31
     }
    ],
    "extraits": [
-    {
-     "t": "Présentation",
-     "u": "https://www.dupontaignan.fr/",
-     "m": 1160,
-     "ia": 0,
-     "d": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! Skip to contentSkip…"
-    },
     {
      "t": "Programme",
      "u": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
@@ -4943,18 +5097,32 @@
      "d": "Présentation du projet économique 2027 - DUPONT-AIGNAN 2027 Skip to contentSkip to…"
     },
     {
-     "t": "Actualités",
-     "u": "https://www.dupontaignan.fr/actualite/assez-de-ce-climat-de-haine/",
-     "m": 434,
+     "t": "Présentation",
+     "u": "https://www.dupontaignan.fr/",
+     "m": 489,
      "ia": 0,
-     "d": "Assez de ce climat de haine ! - DUPONT-AIGNAN 2027 Skip to…"
+     "d": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! Skip to contentSkip…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.dupontaignan.fr/",
+     "m": 498,
+     "ia": 0,
+     "d": "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Sad…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.dupontaignan.fr/",
+     "m": 187,
+     "ia": 0,
+     "d": "À l’occasion des fêtes de Noël, découvrez ou offrez mon livre «…"
     },
     {
      "t": "Actualités",
      "u": "https://www.dupontaignan.fr/actualite/nicolas-dupont-aignan-a-la-rencontre-des-dromois-a-valence%c2%b7-16-10-2026/",
-     "m": 270,
-     "ia": 9,
-     "d": "Nicolas Dupont-Aignan était à Valence, la ville des amoureux de Peynet, pour…"
+     "m": 119,
+     "ia": 0,
+     "d": "Nicolas Dupont-Aignan à la rencontre des Drômois à Valence· 16/10/2026 - DUPONT-AIGNAN…"
     }
    ]
   },
@@ -4962,13 +5130,31 @@
    "cle": "Philippe",
    "nom": "Édouard Philippe",
    "site": "edouardphilippe.fr",
-   "part": 10.1,
-   "mots": 34079,
-   "n": 69,
-   "pages": 65,
+   "part": 9.9,
+   "mots": 34699,
+   "n": 72,
+   "pages": 68,
    "groupe": "A",
    "signales": 8,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 10.1,
+     "b": 5.0,
+     "h": 16.0,
+     "n": 69,
+     "m": 34079
+    },
+    {
+     "d": "2026-12-16",
+     "p": 9.9,
+     "b": 5.0,
+     "h": 15.0,
+     "n": 72,
+     "m": 34699
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -4982,8 +5168,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 43,
-     "part": 23
+     "n": 46,
+     "part": 22
     }
    ],
    "extraits": [
@@ -5227,13 +5413,6 @@
     },
     {
      "t": "Actualités",
-     "u": "https://www.edouardphilippe.fr/actualites/a-la-provence-edouard-philippe-echange-avec-des-lyceens-puis-avec-des-lecteurs",
-     "m": 112,
-     "ia": 0,
-     "d": "LA PROVENCE – Édouard Philippe échange avec des lycéens et des lecteurs…"
-    },
-    {
-     "t": "Actualités",
      "u": "https://www.edouardphilippe.fr/actualites/a-mayotte-edouard-philippe-veut-maitriser-l-immigration-et-accelerer-la",
      "m": 203,
      "ia": 0,
@@ -5294,13 +5473,6 @@
      "m": 365,
      "ia": 92,
      "d": "Podcast : Édouard Philippe, invité de Pauline Laigneau, raconte la responsabilité de…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.edouardphilippe.fr/actualites/dans-la-voix-du-nord-edouard-philippe-alerte-sur-l-avenir-de-l-automobile",
-     "m": 152,
-     "ia": 0,
-     "d": "LA VOIX DU NORD – Édouard Philippe alerte sur l’avenir de l’automobile…"
     },
     {
      "t": "Actualités",
@@ -5437,24 +5609,10 @@
     },
     {
      "t": "Actualités",
-     "u": "https://www.edouardphilippe.fr/actualites/sur-france-2-edouard-philippe-veut-donner-plus-de-pouvoirs-aux-policiers",
-     "m": 111,
-     "ia": 0,
-     "d": "FRANCE 2 – Édouard Philippe veut donner plus de pouvoirs aux policiers…"
-    },
-    {
-     "t": "Actualités",
      "u": "https://www.edouardphilippe.fr/actualites/sur-franceinfo-edouard-philippe-appelle-la-droite-et-le-centre-a-leurs",
      "m": 150,
      "ia": 0,
      "d": "FRANCEINFO – Édouard Philippe appelle la droite et le centre à prendre…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.edouardphilippe.fr/actualites/sur-rtl-edouard-philippe-defend-une-aide-aux-carburants-financee-par-des",
-     "m": 109,
-     "ia": 0,
-     "d": "RTL – Édouard Philippe défend une aide aux carburants financée par des…"
     },
     {
      "t": "Actualités",
@@ -5469,6 +5627,55 @@
      "m": 347,
      "ia": 0,
      "d": "Aux travailleurs, Édouard Philippe propose un « travailler plus pour gagner plus…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/a-la-provence-edouard-philippe-echange-avec-des-lyceens-puis-avec-des-lecteurs",
+     "m": 155,
+     "ia": 0,
+     "d": "LA PROVENCE – Édouard Philippe échange avec des lycéens et des lecteurs…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/dans-la-voix-du-nord-edouard-philippe-alerte-sur-l-avenir-de-l-automobile",
+     "m": 152,
+     "ia": 0,
+     "d": "LA VOIX DU NORD – Édouard Philippe alerte sur l’avenir de l’automobile…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/sur-france-2-edouard-philippe-veut-donner-plus-de-pouvoirs-aux-policiers",
+     "m": 111,
+     "ia": 0,
+     "d": "FRANCE 2 – Édouard Philippe veut donner plus de pouvoirs aux policiers…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/sur-rtl-edouard-philippe-defend-une-aide-aux-carburants-financee-par-des",
+     "m": 109,
+     "ia": 0,
+     "d": "RTL – Édouard Philippe défend une aide aux carburants financée par des…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/bfmtv-dissuasion-nucleaire-il-y-a-des-sujets-plus-grands-que-nous",
+     "m": 184,
+     "ia": 0,
+     "d": "BFMTV – Dissuasion nucléaire : « Il y a des sujets plus…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/bfmtv-ordre-et-progres-edouard-philippe-face-a-apolline-de-malherbe",
+     "m": 181,
+     "ia": 0,
+     "d": "BFMTV – Ordre et progrès : Édouard Philippe face à Apolline de…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/france-inter-france-2-travailler-plus-travailler-mieux-edouard-philippe-dans-franc-jeu",
+     "m": 212,
+     "ia": 0,
+     "d": "FRANCE INTER - FRANCE 2 – Travailler plus, travailler mieux : Édouard…"
     }
    ]
   },
@@ -5483,6 +5690,24 @@
    "groupe": "A",
    "signales": 0,
    "note": "Au jour de la mesure, pas de programme détaillé en ligne sur son site. Ses grands discours et ses tracts ne sont pas comptés.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-16",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -5570,6 +5795,24 @@
    "groupe": "A",
    "signales": 5,
    "note": "L’essentiel des textes vient de La France humaniste, où son programme et ses chroniques sont publiés. On ne compte pas son discours de la Sorbonne.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 9.4,
+     "b": 7.0,
+     "h": 12.0,
+     "n": 154,
+     "m": 160445
+    },
+    {
+     "d": "2026-12-16",
+     "p": 9.4,
+     "b": 7.0,
+     "h": 12.0,
+     "n": 154,
+     "m": 160445
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -6679,6 +6922,24 @@
    "groupe": "petit",
    "signales": 1,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 8.6,
+     "b": 0.0,
+     "h": 58.0,
+     "n": 3,
+     "m": 812
+    },
+    {
+     "d": "2026-12-16",
+     "p": 8.6,
+     "b": 0.0,
+     "h": 58.0,
+     "n": 3,
+     "m": 812
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -6731,6 +6992,24 @@
    "groupe": "B",
    "signales": 1,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 6.8,
+     "b": 4.0,
+     "h": 10.0,
+     "n": 47,
+     "m": 42504
+    },
+    {
+     "d": "2026-12-16",
+     "p": 6.8,
+     "b": 4.0,
+     "h": 10.0,
+     "n": 47,
+     "m": 42504
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -7091,6 +7370,24 @@
    "groupe": "B",
    "signales": 0,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 3.5,
+     "b": 0.0,
+     "h": 9.0,
+     "n": 8,
+     "m": 8054
+    },
+    {
+     "d": "2026-12-16",
+     "p": 3.5,
+     "b": 0.0,
+     "h": 9.0,
+     "n": 8,
+     "m": 8054
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -7178,6 +7475,24 @@
    "groupe": "B",
    "signales": 0,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 2.0,
+     "b": 0.0,
+     "h": 5.0,
+     "n": 26,
+     "m": 33167
+    },
+    {
+     "d": "2026-12-16",
+     "p": 2.0,
+     "b": 0.0,
+     "h": 5.0,
+     "n": 26,
+     "m": 33167
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -7391,6 +7706,24 @@
    "groupe": "A",
    "signales": 0,
    "note": "Sont comptés son livre-programme, les plans thématiques, les communiqués et sa lettre. Sont exclues ses archives de 2022-2025, comme les accords écrits avec d’autres partis.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 1.4,
+     "b": 0.0,
+     "h": 3.0,
+     "n": 133,
+     "m": 137028
+    },
+    {
+     "d": "2026-12-16",
+     "p": 1.4,
+     "b": 0.0,
+     "h": 3.0,
+     "n": 133,
+     "m": 137028
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -8353,6 +8686,24 @@
    "groupe": "A",
    "signales": 0,
    "note": "Les tracts et les vidéos ne sont pas comptés.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 11,
+     "m": 4879
+    },
+    {
+     "d": "2026-12-16",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 11,
+     "m": 4879
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -8461,6 +8812,24 @@
    "groupe": "B",
    "signales": 0,
    "note": "Ne sont pas comptés les entretiens à la radio, à la télé et dans la presse.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 0.2,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 50,
+     "m": 16296
+    },
+    {
+     "d": "2026-12-16",
+     "p": 0.2,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 50,
+     "m": 16296
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -8842,6 +9211,24 @@
    "groupe": "petit",
    "signales": 0,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 337
+    },
+    {
+     "d": "2026-12-16",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 337
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -8880,6 +9267,24 @@
    "groupe": "A",
    "signales": 0,
    "note": "Ne sont pas comptées les pages pratiques et de meeting.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 8,
+     "m": 4273
+    },
+    {
+     "d": "2026-12-16",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 8,
+     "m": 4273
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -8967,6 +9372,24 @@
    "groupe": "petit",
    "signales": 0,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 2,
+     "m": 665
+    },
+    {
+     "d": "2026-12-16",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 2,
+     "m": 665
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -9012,6 +9435,24 @@
    "groupe": "B",
    "signales": 0,
    "note": "L’essentiel de ses textes vient du site de son parti. Les discours de meeting ne sont pas comptés.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 4,
+     "m": 3103
+    },
+    {
+     "d": "2026-12-16",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 4,
+     "m": 3103
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -9071,6 +9512,24 @@
    "groupe": "petit",
    "signales": 0,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 138
+    },
+    {
+     "d": "2026-12-16",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 138
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -9109,6 +9568,24 @@
    "groupe": "B",
    "signales": 0,
    "note": "Les textes viennent des pages 2027 de son parti, Équinoxe.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 0.3,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 6,
+     "m": 5863
+    },
+    {
+     "d": "2026-12-16",
+     "p": 0.3,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 6,
+     "m": 5863
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
@@ -9182,6 +9659,24 @@
    "groupe": "petit",
    "signales": 0,
    "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 236
+    },
+    {
+     "d": "2026-12-16",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 236
+    }
+   ],
    "types": [
     {
      "nom": "Présentation",
