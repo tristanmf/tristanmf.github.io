@@ -1,20 +1,20 @@
 # Le Promptomètre 2027
 
-> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 740 071 mots analysés, mesure du 16 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
+> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 741 967 mots analysés, mesure du 18 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
 
-## Classement au 16 décembre 2026, selon Pangram
+## Classement au 18 décembre 2026, selon Pangram
 
 Candidats testés par au moins deux instituts de sondage dans les 45 derniers jours, avec au moins 3 000 mots publiés.
 
 | Rang | Candidat | Part des mots attribuée à l’IA | Mots analysés | Pages | Site |
 |---|---|---|---|---|---|
-| 1 | Bruno Retailleau | 62 % | 43 525 | 146 | avecretailleau.fr |
-| 2 | Natacha Polony | 60 % | 23 570 | 8 | npolony.fr |
-| 3 | Gabriel Attal | 36 % | 84 735 | 271 | attalpresident.fr |
-| 4 | David Lisnard | 35 % | 23 475 | 20 | unenouvelleenergie.fr |
-| 5 | Fabien Roussel | 21 % | 3 180 | 2 | fabienroussel2027.fr |
-| 6 | Nicolas Dupont-Aignan | 10 % | 33 410 | 33 | dupontaignan.fr |
-| 7 | Édouard Philippe | 10 % | 34 699 | 68 | edouardphilippe.fr |
+| 1 | Bruno Retailleau | 60 % | 43 835 | 150 | avecretailleau.fr |
+| 2 | Natacha Polony | 60 % | 23 928 | 8 | npolony.fr |
+| 3 | Gabriel Attal | 36 % | 84 748 | 271 | attalpresident.fr |
+| 4 | David Lisnard | 34 % | 24 293 | 21 | unenouvelleenergie.fr |
+| 5 | Fabien Roussel | 16 % | 3 237 | 2 | fabienroussel2027.fr |
+| 6 | Nicolas Dupont-Aignan | 10 % | 33 199 | 33 | dupontaignan.fr |
+| 7 | Édouard Philippe | 10 % | 35 250 | 72 | edouardphilippe.fr |
 | 8 | Marine Le Pen | 10 % | 5 891 | 8 | marinelepen.com |
 | 9 | Dominique de Villepin | 9 % | 160 445 | 85 | lafrancehumaniste.fr |
 | 10 | Jean-Luc Mélenchon | 1 % | 137 028 | 64 | melenchon2027.fr |
@@ -59,7 +59,7 @@ Sensibiliser aux usages de l’IA et inciter les équipes de campagne à être t
 - Sous 1 %, le score s’affiche « Presque rien » et les candidats sont à égalité, par ordre alphabétique.
 - Méthode : tous les textes politiques publiés sur le site sont lus, sans tirage au sort, et passés dans Pangram 4.1. Une phrase répétée ne compte qu’une fois. Ne sont pas comptés : discours, PDF, vidéos, agendas, infos pratiques, simples listes, textes d’autres personnes, textes d’avant 2025.
 
-- Contrôle : sans les textes de moins de 300 mots (9 % des mots), le classement bouge peu ; tableau sur la page, section « Et sans les textes courts ? ».
+- Contrôle : sans les textes de moins de 300 mots (10 % des mots), le classement bouge peu ; tableau sur la page, section « Et sans les textes courts ? ».
 
 ## Liens
 
