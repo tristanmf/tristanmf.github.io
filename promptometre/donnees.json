@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "outil": "Pangram 4.1",
  "candidats": [
   {
@@ -56,6 +56,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 84.3,
+     "b": 68.0,
+     "h": 97.0,
+     "n": 18,
+     "m": 8749
+    },
+    {
+     "d": "2026-12-21",
      "p": 84.3,
      "b": 68.0,
      "h": 97.0,
@@ -263,6 +271,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 72.9,
+     "b": 60.0,
+     "h": 85.0,
+     "n": 28,
+     "m": 14216
+    },
+    {
+     "d": "2026-12-21",
      "p": 72.9,
      "b": 60.0,
      "h": 85.0,
@@ -540,6 +556,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 60.3,
+     "b": 54.0,
+     "h": 67.0,
+     "n": 151,
+     "m": 43966
+    },
+    {
+     "d": "2026-12-21",
      "p": 60.3,
      "b": 54.0,
      "h": 67.0,
@@ -1628,9 +1652,9 @@
    "cle": "Polony",
    "nom": "Natacha Polony",
    "site": "npolony.fr",
-   "part": 59.1,
-   "mots": 24067,
-   "n": 25,
+   "part": 59.6,
+   "mots": 23903,
+   "n": 24,
    "pages": 8,
    "groupe": "A",
    "signales": 15,
@@ -1683,13 +1707,21 @@
      "h": 71.0,
      "n": 25,
      "m": 24067
+    },
+    {
+     "d": "2026-12-21",
+     "p": 59.6,
+     "b": 45.0,
+     "h": 72.0,
+     "n": 24,
+     "m": 23903
     }
    ],
    "types": [
     {
      "nom": "Présentation",
-     "n": 10,
-     "part": 29
+     "n": 9,
+     "part": 30
     },
     {
      "nom": "Programme",
@@ -1853,13 +1885,6 @@
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 500,
-     "ia": 0,
-     "d": "« Son dernier livre « la FRANCE corps et âmes » décrit…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/",
      "m": 486,
      "ia": 0,
      "d": "Création IA ou création humaine : déposez votre morceau avant le jeudi…"
@@ -1867,16 +1892,16 @@
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 474,
+     "m": 481,
      "ia": 0,
      "d": "Dites ce que vous vivez. Ce qui ne va plus. Ce qui…"
     },
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 160,
+     "m": 489,
      "ia": 0,
-     "d": "« Je soutiens une vision sur le long terme, une stratégie pour…"
+     "d": "« Après 40 années de gauche, de droite et de macronisme, construisons…"
     }
    ]
   },
@@ -1934,6 +1959,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-21",
      "p": 57.3,
      "b": 32.0,
      "h": 89.0,
@@ -2055,6 +2088,14 @@
      "h": 100.0,
      "n": 4,
      "m": 734
+    },
+    {
+     "d": "2026-12-21",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
     }
    ],
    "types": [
@@ -2159,6 +2200,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 42.6,
+     "b": 27.0,
+     "h": 59.0,
+     "n": 13,
+     "m": 17282
+    },
+    {
+     "d": "2026-12-21",
      "p": 42.6,
      "b": 27.0,
      "h": 59.0,
@@ -2331,6 +2380,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 40.1,
+     "b": 27.0,
+     "h": 52.0,
+     "n": 41,
+     "m": 19823
+    },
+    {
+     "d": "2026-12-21",
      "p": 40.1,
      "b": 27.0,
      "h": 52.0,
@@ -2704,6 +2761,14 @@
      "h": 75.0,
      "n": 4,
      "m": 1896
+    },
+    {
+     "d": "2026-12-21",
+     "p": 36.5,
+     "b": 0.0,
+     "h": 75.0,
+     "n": 4,
+     "m": 1896
     }
    ],
    "types": [
@@ -2758,8 +2823,8 @@
    "cle": "Attal",
    "nom": "Gabriel Attal",
    "site": "attalpresident.fr",
-   "part": 34.4,
-   "mots": 89130,
+   "part": 34.5,
+   "mots": 89102,
    "n": 285,
    "pages": 284,
    "groupe": "A",
@@ -2813,6 +2878,14 @@
      "h": 39.0,
      "n": 285,
      "m": 89130
+    },
+    {
+     "d": "2026-12-21",
+     "p": 34.5,
+     "b": 29.0,
+     "h": 39.0,
+     "n": 285,
+     "m": 89102
     }
    ],
    "types": [
@@ -4809,13 +4882,6 @@
     },
     {
      "t": "Actualités",
-     "u": "https://attalpresident.fr/actualites/gabriel-attal-kyiv-deputees-ukrainiennes-holos",
-     "m": 185,
-     "ia": 20,
-     "d": "À Kyiv, au premier jour de son déplacement en Ukraine, Gabriel Attal…"
-    },
-    {
-     "t": "Actualités",
      "u": "https://attalpresident.fr/actualites/gabriel-attal-projet-ecole",
      "m": 402,
      "ia": 0,
@@ -4827,6 +4893,13 @@
      "m": 468,
      "ia": 0,
      "d": "Soutiens la candidature en quelques secondes, depuis le web ou l’app campagne.…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-kyiv-deputees-ukrainiennes-holos",
+     "m": 157,
+     "ia": 27,
+     "d": "À Kyiv, au premier jour de son déplacement en Ukraine, Gabriel Attal…"
     }
    ]
   },
@@ -4834,12 +4907,12 @@
    "cle": "Lisnard",
    "nom": "David Lisnard",
    "site": "unenouvelleenergie.fr",
-   "part": 33.6,
-   "mots": 24312,
-   "n": 29,
-   "pages": 21,
+   "part": 27.9,
+   "mots": 30438,
+   "n": 43,
+   "pages": 24,
    "groupe": "A",
-   "signales": 12,
+   "signales": 13,
    "note": "On attend l’ouverture de son site de campagne. En attendant, les textes viennent de son parti, Nouvelle Énergie.",
    "histo": [
     {
@@ -4889,6 +4962,14 @@
      "h": 50.0,
      "n": 29,
      "m": 24312
+    },
+    {
+     "d": "2026-12-21",
+     "p": 27.9,
+     "b": 16.0,
+     "h": 42.0,
+     "n": 43,
+     "m": 30438
     }
    ],
    "types": [
@@ -4904,8 +4985,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 12,
-     "part": 66
+     "n": 26,
+     "part": 40
     }
    ],
    "extraits": [
@@ -5111,6 +5192,104 @@
      "m": 375,
      "ia": 0,
      "d": "Sur RTL, David Lisnard précise son projet : libérer le travail, sauver…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+     "m": 479,
+     "ia": 50,
+     "d": "Interrogé sur sa dynamique politique et sur les conséquences concrètes de ses…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+     "m": 479,
+     "ia": 0,
+     "d": "C’est le phénomène politique de l’automne. Il y a trois mois encore,…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+     "m": 485,
+     "ia": 0,
+     "d": "Comment passer en quelques minutes d’une réunion de service à la mairie…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+     "m": 489,
+     "ia": 3,
+     "d": "Il a également dénoncé les contradictions d’une politique qui interdit certaines activités…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+     "m": 480,
+     "ia": 7,
+     "d": "Vous voulez supprimer la carte scolaire et faire en sorte que «…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+     "m": 474,
+     "ia": 0,
+     "d": "Vous faites du collège unique l’une des causes du déclin scolaire. Par…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+     "m": 395,
+     "ia": 0,
+     "d": "Oui. C’est déjà le cas dans l’armée ou dans les collectivités, où…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+     "m": 497,
+     "ia": 0,
+     "d": "En 2028, première année pleine, je vise 4 à 5 % d’économies…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+     "m": 368,
+     "ia": 0,
+     "d": "Bruno Retailleau vous oppose son expérience de l’État et estime qu’il faut…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+     "m": 351,
+     "ia": 0,
+     "d": "Je ne gouvernerai pas avec le RN, pas plus que je ne…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+     "m": 349,
+     "ia": 9,
+     "d": "C’est toujours très compliqué de revenir sur un texte qui crée un…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+     "m": 397,
+     "ia": 0,
+     "d": "Il y en a tant… Je commencerais par citer Raymond Aron et…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+     "m": 477,
+     "ia": 0,
+     "d": "Il avait compris qu’un pays qui s’affaiblit sur le plan économique et…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+     "m": 406,
+     "ia": 0,
+     "d": "Pour autant, ma politique étrangère ne sera jamais cynique : elle aura…"
     }
    ]
   },
@@ -5168,6 +5347,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 24.2,
+     "b": 16.0,
+     "h": 35.0,
+     "n": 56,
+     "m": 38918
+    },
+    {
+     "d": "2026-12-21",
      "p": 24.2,
      "b": 16.0,
      "h": 35.0,
@@ -5646,6 +5833,14 @@
      "h": 59.0,
      "n": 6,
      "m": 2708
+    },
+    {
+     "d": "2026-12-21",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
     }
    ],
    "types": [
@@ -5769,6 +5964,14 @@
      "h": 31.0,
      "n": 6,
      "m": 3365
+    },
+    {
+     "d": "2026-12-21",
+     "p": 17.7,
+     "b": 0.0,
+     "h": 31.0,
+     "n": 6,
+     "m": 3365
     }
    ],
    "types": [
@@ -5887,6 +6090,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 10.0,
+     "b": 6.0,
+     "h": 15.0,
+     "n": 76,
+     "m": 35250
+    },
+    {
+     "d": "2026-12-21",
      "p": 10.0,
      "b": 6.0,
      "h": 15.0,
@@ -6505,6 +6716,14 @@
      "h": 21.0,
      "n": 8,
      "m": 5891
+    },
+    {
+     "d": "2026-12-21",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
     }
    ],
    "types": [
@@ -6637,6 +6856,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 9.4,
+     "b": 7.0,
+     "h": 12.0,
+     "n": 154,
+     "m": 160445
+    },
+    {
+     "d": "2026-12-21",
      "p": 9.4,
      "b": 7.0,
      "h": 12.0,
@@ -7801,6 +8028,14 @@
      "h": 58.0,
      "n": 3,
      "m": 812
+    },
+    {
+     "d": "2026-12-21",
+     "p": 8.6,
+     "b": 0.0,
+     "h": 58.0,
+     "n": 3,
+     "m": 812
     }
    ],
    "types": [
@@ -7898,6 +8133,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 6.8,
+     "b": 4.0,
+     "h": 10.0,
+     "n": 47,
+     "m": 42504
+    },
+    {
+     "d": "2026-12-21",
      "p": 6.8,
      "b": 4.0,
      "h": 10.0,
@@ -8313,6 +8556,14 @@
      "h": 9.0,
      "n": 8,
      "m": 8054
+    },
+    {
+     "d": "2026-12-21",
+     "p": 3.5,
+     "b": 0.0,
+     "h": 9.0,
+     "n": 8,
+     "m": 8054
     }
    ],
    "types": [
@@ -8445,6 +8696,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 2.0,
+     "b": 0.0,
+     "h": 5.0,
+     "n": 26,
+     "m": 33167
+    },
+    {
+     "d": "2026-12-21",
      "p": 2.0,
      "b": 0.0,
      "h": 5.0,
@@ -8708,6 +8967,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 1.4,
+     "b": 0.0,
+     "h": 3.0,
+     "n": 133,
+     "m": 137028
+    },
+    {
+     "d": "2026-12-21",
      "p": 1.4,
      "b": 0.0,
      "h": 3.0,
@@ -9725,6 +9992,14 @@
      "h": 0.0,
      "n": 11,
      "m": 4879
+    },
+    {
+     "d": "2026-12-21",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 11,
+     "m": 4879
     }
    ],
    "types": [
@@ -9878,6 +10153,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 0.2,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 50,
+     "m": 16296
+    },
+    {
+     "d": "2026-12-21",
      "p": 0.2,
      "b": 0.0,
      "h": 1.0,
@@ -10314,6 +10597,14 @@
      "h": 0.0,
      "n": 1,
      "m": 337
+    },
+    {
+     "d": "2026-12-21",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 337
     }
    ],
    "types": [
@@ -10397,6 +10688,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 8,
+     "m": 4273
+    },
+    {
+     "d": "2026-12-21",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -10539,6 +10838,14 @@
      "h": 0.0,
      "n": 2,
      "m": 665
+    },
+    {
+     "d": "2026-12-21",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 2,
+     "m": 665
     }
    ],
    "types": [
@@ -10629,6 +10936,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 4,
+     "m": 3103
+    },
+    {
+     "d": "2026-12-21",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -10743,6 +11058,14 @@
      "h": 0.0,
      "n": 1,
      "m": 138
+    },
+    {
+     "d": "2026-12-21",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 138
     }
    ],
    "types": [
@@ -10826,6 +11149,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 0.3,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 6,
+     "m": 5863
+    },
+    {
+     "d": "2026-12-21",
      "p": 0.3,
      "b": 0.0,
      "h": 1.0,
@@ -10949,6 +11280,14 @@
     },
     {
      "d": "2026-12-20",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 236
+    },
+    {
+     "d": "2026-12-21",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
