@@ -1,6 +1,13 @@
 {
   "lettres": [
     {
+      "titre": "Les candidats de 2027 vus par Pravda France",
+      "resume": "Une petite exploration dans près de 45 000 articles d’un site de propagande russe.",
+      "date": "2026-12-21",
+      "url": "https://newsletter.tristan.pro/p/les-candidats-de-2027-vus-par-pravda",
+      "img": "/newsletter/img/les-candidats-de-2027-vus-par-pravda.jpg"
+    },
+    {
       "titre": "Je lance le Promptomètre",
       "resume": "Un baromètre pour inciter les candidats à la présidentielle 2027 à la transparence sur leurs usages de l’IA.",
       "date": "2026-12-15",
@@ -13,13 +20,6 @@
       "date": "2026-12-14",
       "url": "https://newsletter.tristan.pro/p/des-ia-compagnons-proposent-nazis",
       "img": "/newsletter/img/des-ia-compagnons-proposent-nazis.jpg"
-    },
-    {
-      "titre": "J’ai cherché « vaccins » à la Fnac et « sida » sur Amazon. Je n’aurais pas dû",
-      "resume": "Ces livres de santé inquiétants qui arrivent en tête à la Fnac et sur Amazon",
-      "date": "2026-12-07",
-      "url": "https://newsletter.tristan.pro/p/jai-cherche-vaccins-a-la-fnac-et",
-      "img": "/newsletter/img/jai-cherche-vaccins-a-la-fnac-et.jpg"
     }
   ]
 }
