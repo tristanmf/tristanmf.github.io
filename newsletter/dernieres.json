@@ -1,6 +1,13 @@
 {
   "lettres": [
     {
+      "titre": "J’ai testé Steward, l’appli d’embrigadement des enfants assistée par IA",
+      "resume": "Lancée par le patron de Gab, cette appli nationaliste chrétienne souffle aux parents quoi répondre à leurs enfants.",
+      "date": "2026-12-22",
+      "url": "https://newsletter.tristan.pro/p/jai-teste-steward-lappli-dembrigadement",
+      "img": "/newsletter/img/jai-teste-steward-lappli-dembrigadement.jpg"
+    },
+    {
       "titre": "Les candidats de 2027 vus par Pravda France",
       "resume": "Une petite exploration dans près de 45 000 articles d’un site de propagande russe.",
       "date": "2026-12-21",
@@ -13,13 +20,6 @@
       "date": "2026-12-15",
       "url": "https://newsletter.tristan.pro/p/je-lance-le-promptometre",
       "img": "/newsletter/img/je-lance-le-promptometre.jpg"
-    },
-    {
-      "titre": "Des IA compagnons proposent nazis, terroristes, ravisseurs",
-      "resume": "Sur Talkie et PolyBuzz, des personnages joués par une IA portent le nom de terroristes bien réels, ou font d’un officier SS un amoureux. Je leur ai parlé.",
-      "date": "2026-12-14",
-      "url": "https://newsletter.tristan.pro/p/des-ia-compagnons-proposent-nazis",
-      "img": "/newsletter/img/des-ia-compagnons-proposent-nazis.jpg"
     }
   ]
 }
