@@ -1,20 +1,20 @@
 # Le Promptomètre 2027
 
-> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 758 419 mots analysés, mesure du 21 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
+> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 763 832 mots analysés, mesure du 22 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
 
-## Classement au 21 décembre 2026, selon Pangram
+## Classement au 22 décembre 2026, selon Pangram
 
 Candidats testés par au moins deux instituts de sondage dans les 45 derniers jours, avec au moins 3 000 mots publiés.
 
 | Rang | Candidat | Part des mots attribuée à l’IA | Mots analysés | Pages | Site |
 |---|---|---|---|---|---|
 | 1 | Bruno Retailleau | 60 % | 43 966 | 151 | avecretailleau.fr |
-| 2 | Natacha Polony | 60 % | 23 903 | 8 | npolony.fr |
-| 3 | Gabriel Attal | 34 % | 89 102 | 284 | attalpresident.fr |
-| 4 | David Lisnard | 28 % | 30 438 | 24 | unenouvelleenergie.fr |
-| 5 | Nicolas Dupont-Aignan | 24 % | 38 918 | 34 | dupontaignan.fr |
+| 2 | Natacha Polony | 60 % | 23 930 | 8 | npolony.fr |
+| 3 | Gabriel Attal | 34 % | 89 081 | 284 | attalpresident.fr |
+| 4 | Nicolas Dupont-Aignan | 24 % | 39 205 | 34 | dupontaignan.fr |
+| 5 | David Lisnard | 24 % | 35 525 | 24 | unenouvelleenergie.fr |
 | 6 | Fabien Roussel | 18 % | 3 365 | 2 | fabienroussel2027.fr |
-| 7 | Édouard Philippe | 10 % | 35 250 | 72 | edouardphilippe.fr |
+| 7 | Édouard Philippe | 10 % | 35 283 | 72 | edouardphilippe.fr |
 | 8 | Marine Le Pen | 10 % | 5 891 | 8 | marinelepen.com |
 | 9 | Dominique de Villepin | 9 % | 160 445 | 85 | lafrancehumaniste.fr |
 | 10 | Jean-Luc Mélenchon | 1 % | 137 028 | 64 | melenchon2027.fr |
