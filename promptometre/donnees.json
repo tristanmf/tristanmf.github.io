@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "outil": "Pangram 4.1",
  "candidats": [
   {
@@ -72,6 +72,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 84.3,
+     "b": 68.0,
+     "h": 97.0,
+     "n": 18,
+     "m": 8749
+    },
+    {
+     "d": "2026-12-23",
      "p": 84.3,
      "b": 68.0,
      "h": 97.0,
@@ -295,6 +303,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 72.9,
+     "b": 60.0,
+     "h": 85.0,
+     "n": 28,
+     "m": 14216
+    },
+    {
+     "d": "2026-12-23",
      "p": 72.9,
      "b": 60.0,
      "h": 85.0,
@@ -588,6 +604,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 60.3,
+     "b": 54.0,
+     "h": 67.0,
+     "n": 151,
+     "m": 43966
+    },
+    {
+     "d": "2026-12-23",
      "p": 60.3,
      "b": 54.0,
      "h": 67.0,
@@ -1676,8 +1700,8 @@
    "cle": "Polony",
    "nom": "Natacha Polony",
    "site": "npolony.fr",
-   "part": 60.0,
-   "mots": 23930,
+   "part": 60.2,
+   "mots": 23851,
    "n": 24,
    "pages": 8,
    "groupe": "A",
@@ -1747,13 +1771,21 @@
      "h": 72.0,
      "n": 24,
      "m": 23930
+    },
+    {
+     "d": "2026-12-23",
+     "p": 60.2,
+     "b": 46.0,
+     "h": 72.0,
+     "n": 24,
+     "m": 23851
     }
    ],
    "types": [
     {
      "nom": "Présentation",
      "n": 9,
-     "part": 32
+     "part": 33
     },
     {
      "nom": "Programme",
@@ -1910,6 +1942,13 @@
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
+     "m": 316,
+     "ia": 39,
+     "d": "Les tracts sur les marchés, les affiches des comités, les salles des…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/",
      "m": 486,
      "ia": 0,
      "d": "Création IA ou création humaine : déposez votre morceau avant le jeudi…"
@@ -1917,23 +1956,16 @@
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 498,
+     "m": 480,
      "ia": 0,
-     "d": "Nous voulons une école de l’exigence et de la responsabilisation, mais protectrice…"
+     "d": "Défaillances d'entreprises industrielles4 403en 2025 · entreprises en redressement ou en liquidation…"
     },
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 492,
+     "m": 431,
      "ia": 0,
-     "d": "Je crois aux hussards de la République, il faut les adapter au…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/",
-     "m": 316,
-     "ia": 39,
-     "d": "Les tracts sur les marchés, les affiches des comités, les salles des…"
+     "d": "Je ne me vois pas continuer à commenter le désastre. Et nous…"
     }
    ]
   },
@@ -2007,6 +2039,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-23",
      "p": 57.3,
      "b": 32.0,
      "h": 89.0,
@@ -2144,6 +2184,14 @@
      "h": 100.0,
      "n": 4,
      "m": 734
+    },
+    {
+     "d": "2026-12-23",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
     }
    ],
    "types": [
@@ -2264,6 +2312,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 42.6,
+     "b": 27.0,
+     "h": 59.0,
+     "n": 13,
+     "m": 17282
+    },
+    {
+     "d": "2026-12-23",
      "p": 42.6,
      "b": 27.0,
      "h": 59.0,
@@ -2452,6 +2508,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 40.1,
+     "b": 27.0,
+     "h": 52.0,
+     "n": 41,
+     "m": 19823
+    },
+    {
+     "d": "2026-12-23",
      "p": 40.1,
      "b": 27.0,
      "h": 52.0,
@@ -2841,6 +2905,14 @@
      "h": 75.0,
      "n": 4,
      "m": 1896
+    },
+    {
+     "d": "2026-12-23",
+     "p": 36.5,
+     "b": 0.0,
+     "h": 75.0,
+     "n": 4,
+     "m": 1896
     }
    ],
    "types": [
@@ -2895,12 +2967,12 @@
    "cle": "Attal",
    "nom": "Gabriel Attal",
    "site": "attalpresident.fr",
-   "part": 34.5,
-   "mots": 89081,
-   "n": 285,
-   "pages": 284,
+   "part": 34.0,
+   "mots": 93013,
+   "n": 296,
+   "pages": 295,
    "groupe": "A",
-   "signales": 85,
+   "signales": 87,
    "note": "Ne sont pas comptés les pages de son équipe et les résumés.",
    "histo": [
     {
@@ -2966,6 +3038,14 @@
      "h": 39.0,
      "n": 285,
      "m": 89081
+    },
+    {
+     "d": "2026-12-23",
+     "p": 34.0,
+     "b": 29.0,
+     "h": 39.0,
+     "n": 296,
+     "m": 93013
     }
    ],
    "types": [
@@ -2981,8 +3061,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 148,
-     "part": 39
+     "n": 159,
+     "part": 38
     }
    ],
    "extraits": [
@@ -4980,6 +5060,83 @@
      "m": 447,
      "ia": 0,
      "d": "Soutiens la candidature en quelques secondes, depuis le web ou l’app campagne.…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais",
+     "m": 442,
+     "ia": 14,
+     "d": "La France a manqué le virage du numérique au début des années…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+     "m": 484,
+     "ia": 0,
+     "d": "Depuis Kyiv, où il se rend pour la cinquième fois, Gabriel Attal…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations",
+     "m": 442,
+     "ia": 0,
+     "d": "Dans un entretien au Financial Times publié le 19 décembre, Gabriel Attal…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-kyiv-deuxieme-jour-anciens-combattants",
+     "m": 299,
+     "ia": 50,
+     "d": "Après une première journée à Kyiv consacrée au soutien de la France,…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-irpin-natalia-guerre-nous-concerne",
+     "m": 295,
+     "ia": 0,
+     "d": "Pour sa première soirée en Ukraine, Gabriel Attal a dîné vendredi chez…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-pershyi-suspilne-television-ukrainienne",
+     "m": 479,
+     "ia": 18,
+     "d": "En déplacement de trois jours à Kyiv, pour sa cinquième visite en…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/jean-francois-rousset-lettre-medecins-soignants",
+     "m": 451,
+     "ia": 16,
+     "d": "Chirurgien de métier, installé dans le Rougier, en Aveyron, je connais la…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/joel-intelligence-artificielle-campagne-gabriel-attal-noel",
+     "m": 143,
+     "ia": 0,
+     "d": "Il ne porte ni barbe blanche ni bonnet rouge, mais il arrive…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-hopital-pediatrique-kyiv",
+     "m": 118,
+     "ia": 0,
+     "d": "Pendant son déplacement en Ukraine, Gabriel Attal s'est rendu à l'hôpital pédiatrique…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/hugo-weber-ambassadeur-tech-ia-gabriel-attal",
+     "m": 285,
+     "ia": 100,
+     "d": "Depuis plus de quinze ans, je travaille au cœur de l'écosystème technologique.…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-ukraine-kyiv-recit-deplacement",
+     "m": 494,
+     "ia": 49,
+     "d": "Du 18 au 20 décembre, Gabriel Attal s'est rendu en Ukraine pour…"
     }
    ]
   },
@@ -4988,8 +5145,8 @@
    "nom": "Nicolas Dupont-Aignan",
    "site": "dupontaignan.fr",
    "part": 24.2,
-   "mots": 39205,
-   "n": 57,
+   "mots": 39503,
+   "n": 58,
    "pages": 34,
    "groupe": "A",
    "signales": 19,
@@ -5058,13 +5215,21 @@
      "h": 35.0,
      "n": 57,
      "m": 39205
+    },
+    {
+     "d": "2026-12-23",
+     "p": 24.2,
+     "b": 16.0,
+     "h": 34.0,
+     "n": 58,
+     "m": 39503
     }
    ],
    "types": [
     {
      "nom": "Présentation",
-     "n": 2,
-     "part": 9
+     "n": 3,
+     "part": 13
     },
     {
      "nom": "Programme",
@@ -5466,16 +5631,23 @@
     {
      "t": "Présentation",
      "u": "https://www.dupontaignan.fr/",
-     "m": 488,
-     "ia": 14,
+     "m": 486,
+     "ia": 25,
      "d": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! Skip to contentSkip…"
     },
     {
      "t": "Présentation",
      "u": "https://www.dupontaignan.fr/",
-     "m": 291,
+     "m": 469,
+     "ia": 5,
+     "d": "Manque de conscience professionnelle ou de moyens, des ordres ou des services…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.dupontaignan.fr/",
+     "m": 122,
      "ia": 0,
-     "d": "À moins de quatre mois de la présidentielle, où est passé le…"
+     "d": "Il faut changer de cap : protéger nos producteurs, soutenir nos fermes…"
     }
    ]
   },
@@ -5483,9 +5655,9 @@
    "cle": "Lisnard",
    "nom": "David Lisnard",
    "site": "unenouvelleenergie.fr",
-   "part": 23.9,
-   "mots": 35525,
-   "n": 54,
+   "part": 23.8,
+   "mots": 35726,
+   "n": 55,
    "pages": 24,
    "groupe": "A",
    "signales": 13,
@@ -5554,6 +5726,14 @@
      "h": 36.0,
      "n": 54,
      "m": 35525
+    },
+    {
+     "d": "2026-12-23",
+     "p": 23.8,
+     "b": 13.0,
+     "h": 35.0,
+     "n": 55,
+     "m": 35726
     }
    ],
    "types": [
@@ -5569,7 +5749,7 @@
     },
     {
      "nom": "Actualités",
-     "n": 37,
+     "n": 38,
      "part": 29
     }
    ],
@@ -5951,6 +6131,13 @@
      "m": 475,
      "ia": 0,
      "d": "Abattre cette carte de la reconnaissance de l’Etat palestinien dans le prolongement…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+     "m": 201,
+     "ia": 0,
+     "d": "Si je vous répondais par la négative, je serais d’une inconséquence totale.…"
     }
    ]
   },
@@ -6029,6 +6216,14 @@
      "h": 59.0,
      "n": 6,
      "m": 2708
+    },
+    {
+     "d": "2026-12-23",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
     }
    ],
    "types": [
@@ -6097,9 +6292,9 @@
    "cle": "Roussel",
    "nom": "Fabien Roussel",
    "site": "fabienroussel2027.fr",
-   "part": 17.7,
-   "mots": 3365,
-   "n": 6,
+   "part": 16.1,
+   "mots": 3225,
+   "n": 5,
    "pages": 2,
    "groupe": "A",
    "signales": 0,
@@ -6168,6 +6363,14 @@
      "h": 31.0,
      "n": 6,
      "m": 3365
+    },
+    {
+     "d": "2026-12-23",
+     "p": 16.1,
+     "b": 0.0,
+     "h": 30.0,
+     "n": 5,
+     "m": 3225
     }
    ],
    "types": [
@@ -6183,8 +6386,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 4,
-     "part": 5
+     "n": 3,
+     "part": 0
     }
    ],
    "extraits": [
@@ -6219,16 +6422,9 @@
     {
      "t": "Actualités",
      "u": "https://www.fabienroussel2027.fr/posts",
-     "m": 445,
+     "m": 465,
      "ia": 0,
-     "d": "À Échirolles, Fabien Roussel a répondu pendant près de deux heures aux…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.fabienroussel2027.fr/posts",
-     "m": 160,
-     "ia": 47,
-     "d": "Fabien Roussel a détaillé les votes du RN à l'Assemblée nationale :…"
+     "d": "« La santé n'a pas de prix » : sur BFMTV, Fabien…"
     }
    ]
   },
@@ -6236,12 +6432,12 @@
    "cle": "Philippe",
    "nom": "Édouard Philippe",
    "site": "edouardphilippe.fr",
-   "part": 10.0,
-   "mots": 35283,
-   "n": 76,
-   "pages": 72,
+   "part": 10.3,
+   "mots": 36016,
+   "n": 79,
+   "pages": 75,
    "groupe": "A",
-   "signales": 9,
+   "signales": 10,
    "note": "",
    "histo": [
     {
@@ -6307,6 +6503,14 @@
      "h": 15.0,
      "n": 76,
      "m": 35283
+    },
+    {
+     "d": "2026-12-23",
+     "p": 10.3,
+     "b": 6.0,
+     "h": 16.0,
+     "n": 79,
+     "m": 36016
     }
    ],
    "types": [
@@ -6322,8 +6526,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 50,
-     "part": 21
+     "n": 53,
+     "part": 22
     }
    ],
    "extraits": [
@@ -6858,6 +7062,27 @@
      "m": 188,
      "ia": 0,
      "d": "LA PROVENCE – Édouard Philippe échange avec des lycéens et des lecteurs…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/lancement-de-l-application-avec-edouard",
+     "m": 285,
+     "ia": 62,
+     "d": "L’application « Avec Édouard » est désormais disponible sur l’App Store et…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/devant-france-industrie-edouard-philippe-veut-redonner-aux-industriels-un-cadre-stable-et-favorable",
+     "m": 214,
+     "ia": 0,
+     "d": "Devant France Industrie, Édouard Philippe veut redonner aux industriels un cadre stable…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+     "m": 234,
+     "ia": 0,
+     "d": "Édouard Philippe s’est rendu à l’Institut Curie le 26 novembre, jour où…"
     }
    ]
   },
@@ -6931,6 +7156,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-23",
      "p": 9.7,
      "b": 0.0,
      "h": 21.0,
@@ -7084,6 +7317,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 9.4,
+     "b": 7.0,
+     "h": 12.0,
+     "n": 154,
+     "m": 160445
+    },
+    {
+     "d": "2026-12-23",
      "p": 9.4,
      "b": 7.0,
      "h": 12.0,
@@ -8264,6 +8505,14 @@
      "h": 58.0,
      "n": 3,
      "m": 812
+    },
+    {
+     "d": "2026-12-23",
+     "p": 8.6,
+     "b": 0.0,
+     "h": 58.0,
+     "n": 3,
+     "m": 812
     }
    ],
    "types": [
@@ -8377,6 +8626,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 6.8,
+     "b": 4.0,
+     "h": 10.0,
+     "n": 47,
+     "m": 42504
+    },
+    {
+     "d": "2026-12-23",
      "p": 6.8,
      "b": 4.0,
      "h": 10.0,
@@ -8808,6 +9065,14 @@
      "h": 9.0,
      "n": 8,
      "m": 8054
+    },
+    {
+     "d": "2026-12-23",
+     "p": 3.5,
+     "b": 0.0,
+     "h": 9.0,
+     "n": 8,
+     "m": 8054
     }
    ],
    "types": [
@@ -8956,6 +9221,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 2.0,
+     "b": 0.0,
+     "h": 5.0,
+     "n": 26,
+     "m": 33167
+    },
+    {
+     "d": "2026-12-23",
      "p": 2.0,
      "b": 0.0,
      "h": 5.0,
@@ -9235,6 +9508,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 1.4,
+     "b": 0.0,
+     "h": 3.0,
+     "n": 133,
+     "m": 137028
+    },
+    {
+     "d": "2026-12-23",
      "p": 1.4,
      "b": 0.0,
      "h": 3.0,
@@ -10268,6 +10549,14 @@
      "h": 0.0,
      "n": 11,
      "m": 4879
+    },
+    {
+     "d": "2026-12-23",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 11,
+     "m": 4879
     }
    ],
    "types": [
@@ -10437,6 +10726,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 0.2,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 50,
+     "m": 16296
+    },
+    {
+     "d": "2026-12-23",
      "p": 0.2,
      "b": 0.0,
      "h": 1.0,
@@ -10889,6 +11186,14 @@
      "h": 0.0,
      "n": 1,
      "m": 337
+    },
+    {
+     "d": "2026-12-23",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 337
     }
    ],
    "types": [
@@ -10988,6 +11293,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 8,
+     "m": 4273
+    },
+    {
+     "d": "2026-12-23",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -11146,6 +11459,14 @@
      "h": 0.0,
      "n": 2,
      "m": 665
+    },
+    {
+     "d": "2026-12-23",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 2,
+     "m": 665
     }
    ],
    "types": [
@@ -11252,6 +11573,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 4,
+     "m": 3103
+    },
+    {
+     "d": "2026-12-23",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -11382,6 +11711,14 @@
      "h": 0.0,
      "n": 1,
      "m": 138
+    },
+    {
+     "d": "2026-12-23",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 138
     }
    ],
    "types": [
@@ -11481,6 +11818,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 0.3,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 6,
+     "m": 5863
+    },
+    {
+     "d": "2026-12-23",
      "p": 0.3,
      "b": 0.0,
      "h": 1.0,
@@ -11620,6 +11965,14 @@
     },
     {
      "d": "2026-12-22",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 236
+    },
+    {
+     "d": "2026-12-23",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
