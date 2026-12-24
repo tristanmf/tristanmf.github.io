@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "outil": "Pangram (version 4.1 jusqu’au 23 décembre 2026, version 4.2 ensuite)",
  "candidats": [
   {
@@ -80,6 +80,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 84.3,
+     "b": 68.0,
+     "h": 97.0,
+     "n": 18,
+     "m": 8749
+    },
+    {
+     "d": "2026-12-24",
      "p": 84.3,
      "b": 68.0,
      "h": 97.0,
@@ -311,6 +319,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 72.9,
+     "b": 60.0,
+     "h": 85.0,
+     "n": 28,
+     "m": 14216
+    },
+    {
+     "d": "2026-12-24",
      "p": 72.9,
      "b": 60.0,
      "h": 85.0,
@@ -612,6 +628,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 60.3,
+     "b": 54.0,
+     "h": 67.0,
+     "n": 151,
+     "m": 43966
+    },
+    {
+     "d": "2026-12-24",
      "p": 60.3,
      "b": 54.0,
      "h": 67.0,
@@ -1697,13 +1721,302 @@
    ]
   },
   {
+   "cle": "Revillon d'Apreval",
+   "nom": "Rémi Revillon d’Apreval",
+   "site": "2027.odanie.org",
+   "part": 57.3,
+   "mots": 4378,
+   "n": 5,
+   "pages": 3,
+   "groupe": "B",
+   "signales": 2,
+   "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-16",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-17",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-18",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-19",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-20",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-21",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-22",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-23",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    },
+    {
+     "d": "2026-12-24",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
+    }
+   ],
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 2,
+     "part": 31
+    },
+    {
+     "nom": "Programme",
+     "n": 3,
+     "part": 69
+    },
+    {
+     "nom": "Actualités",
+     "n": 0,
+     "part": null
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://2027.odanie.org/",
+     "m": 859,
+     "ia": 36,
+     "d": "Il est temps pour les Français de prendre leurs responsabilités et d’assumer…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://revodemo.fr/",
+     "m": 518,
+     "ia": 23,
+     "d": "Révodémo est une association de bâtisseurs, d'ingénieurs et de citoyens qui proposent…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://revodemo.fr/fr/faq",
+     "m": 1372,
+     "ia": 100,
+     "d": "REVODEMO (Révolution Démocratique) est le mouvement fondé par ce manifeste. Il se…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://revodemo.fr/fr/faq",
+     "m": 1396,
+     "ia": 34,
+     "d": "Face à l'automatisation massive par les robots et l'IA, le manifeste propose…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://revodemo.fr/fr/faq",
+     "m": 233,
+     "ia": 100,
+     "d": "Ils seraient transformés en « Ruches à VAC » : stockage tampon…"
+    }
+   ]
+  },
+  {
+   "cle": "Riner",
+   "nom": "Teddy Riner",
+   "site": "riner2027.fr",
+   "part": 56.7,
+   "mots": 734,
+   "n": 4,
+   "pages": 3,
+   "groupe": "petit",
+   "signales": 2,
+   "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    },
+    {
+     "d": "2026-12-16",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    },
+    {
+     "d": "2026-12-17",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    },
+    {
+     "d": "2026-12-18",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    },
+    {
+     "d": "2026-12-19",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    },
+    {
+     "d": "2026-12-20",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    },
+    {
+     "d": "2026-12-21",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    },
+    {
+     "d": "2026-12-22",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    },
+    {
+     "d": "2026-12-23",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    },
+    {
+     "d": "2026-12-24",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
+    }
+   ],
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 3,
+     "part": 60
+    },
+    {
+     "nom": "Programme",
+     "n": 0,
+     "part": null
+    },
+    {
+     "nom": "Actualités",
+     "n": 1,
+     "part": 42
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://www.riner2027.fr/pourquoi-je-mengage",
+     "m": 160,
+     "ia": 100,
+     "d": "Parce que refuser la résignation, c’est choisir de redonner à la France…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.riner2027.fr/article/fonds-de-dotation-femme-et-avenir-monoparentalite",
+     "m": 119,
+     "ia": 42,
+     "d": "Élever seul ses enfants est un défi de chaque instant. Il y'a…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.riner2027.fr/",
+     "m": 206,
+     "ia": 100,
+     "d": "Chères Françaises, chers Français, Si vous prenez le temps de lire ces…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.riner2027.fr/",
+     "m": 249,
+     "ia": 0,
+     "d": "On ne gagne pas un combat depuis les tribunes. Je vais là…"
+    }
+   ]
+  },
+  {
    "cle": "Polony",
    "nom": "Natacha Polony",
    "site": "npolony.fr",
-   "part": 60.2,
-   "mots": 23851,
-   "n": 24,
-   "pages": 8,
+   "part": 49.0,
+   "mots": 29209,
+   "n": 36,
+   "pages": 9,
    "groupe": "A",
    "signales": 15,
    "note": "Une seule page fait 60 % des mots analysés, c’est son programme sur les Outre-mer. Sans elle, son score descend à 43 %. Ne sont pas comptés les témoignages de son cahier citoyen et les messages de soutien.",
@@ -1779,18 +2092,26 @@
      "h": 72.0,
      "n": 24,
      "m": 23851
+    },
+    {
+     "d": "2026-12-24",
+     "p": 49.0,
+     "b": 36.0,
+     "h": 61.0,
+     "n": 36,
+     "m": 29209
     }
    ],
    "types": [
     {
      "nom": "Présentation",
      "n": 9,
-     "part": 33
+     "part": 31
     },
     {
      "nom": "Programme",
-     "n": 14,
-     "part": 69
+     "n": 26,
+     "part": 53
     },
     {
      "nom": "Actualités",
@@ -1942,303 +2263,114 @@
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 316,
-     "ia": 39,
-     "d": "Les tracts sur les marchés, les affiches des comités, les salles des…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/",
      "m": 486,
      "ia": 0,
      "d": "Création IA ou création humaine : déposez votre morceau avant le jeudi…"
     },
     {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 470,
+     "ia": 0,
+     "d": "Elle doit transmettre à tous un patrimoine intellectuel et culturel commun, former…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 496,
+     "ia": 0,
+     "d": "De 1980 à 2021, des effectifs de l’enseignement supérieur qui ont été…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 492,
+     "ia": 0,
+     "d": "De très fortes inégalités de réussite selon le milieu d’origine, une ségrégation…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 486,
+     "ia": 0,
+     "d": "140 000 personnels Accompagnants des Élèves en Situation de Handicap (AESH) aujourd’hui…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 497,
+     "ia": 0,
+     "d": "Placer la pédagogie au cœur de la refonte du système éducatif, en…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 440,
+     "ia": 0,
+     "d": "L’école française fixe aux élèves des ambitions démesurées, avec des programmes que…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 438,
+     "ia": 0,
+     "d": "Dans le second degré et en particulier au lycée, il faut réduire…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 465,
+     "ia": 0,
+     "d": "De remplacer les examens nationaux (baccalauréat, brevet) par des certifications nationales dans…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 478,
+     "ia": 0,
+     "d": "L’orientation post-3ème et post-2de générale et technologique est profondément inégalitaire : à…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 466,
+     "ia": 0,
+     "d": "Les politiques publiques se succèdent à un rythme effréné, sans être évaluées,…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 406,
+     "ia": 0,
+     "d": "Cela ne veut pas dire qu’il faut remettre en cause le principe…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://www.npolony.fr/projet/ecole",
+     "m": 128,
+     "ia": 0,
+     "d": "De redéfinir les modalités du mouvement des enseignants, qui freine actuellement les…"
+    },
+    {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 480,
+     "m": 497,
      "ia": 0,
-     "d": "Défaillances d'entreprises industrielles4 403en 2025 · entreprises en redressement ou en liquidation…"
+     "d": "Dites ce que vous vivez. Ce qui ne va plus. Ce qui…"
     },
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 431,
+     "m": 488,
      "ia": 0,
-     "d": "Je ne me vois pas continuer à commenter le désastre. Et nous…"
-    }
-   ]
-  },
-  {
-   "cle": "Revillon d'Apreval",
-   "nom": "Rémi Revillon d’Apreval",
-   "site": "2027.odanie.org",
-   "part": 57.3,
-   "mots": 4378,
-   "n": 5,
-   "pages": 3,
-   "groupe": "B",
-   "signales": 2,
-   "note": "",
-   "histo": [
-    {
-     "d": "2026-12-14",
-     "p": 57.3,
-     "b": 32.0,
-     "h": 89.0,
-     "n": 5,
-     "m": 4378
-    },
-    {
-     "d": "2026-12-16",
-     "p": 57.3,
-     "b": 32.0,
-     "h": 89.0,
-     "n": 5,
-     "m": 4378
-    },
-    {
-     "d": "2026-12-17",
-     "p": 57.3,
-     "b": 32.0,
-     "h": 89.0,
-     "n": 5,
-     "m": 4378
-    },
-    {
-     "d": "2026-12-18",
-     "p": 57.3,
-     "b": 32.0,
-     "h": 89.0,
-     "n": 5,
-     "m": 4378
-    },
-    {
-     "d": "2026-12-19",
-     "p": 57.3,
-     "b": 32.0,
-     "h": 89.0,
-     "n": 5,
-     "m": 4378
-    },
-    {
-     "d": "2026-12-20",
-     "p": 57.3,
-     "b": 32.0,
-     "h": 89.0,
-     "n": 5,
-     "m": 4378
-    },
-    {
-     "d": "2026-12-21",
-     "p": 57.3,
-     "b": 32.0,
-     "h": 89.0,
-     "n": 5,
-     "m": 4378
-    },
-    {
-     "d": "2026-12-22",
-     "p": 57.3,
-     "b": 32.0,
-     "h": 89.0,
-     "n": 5,
-     "m": 4378
-    },
-    {
-     "d": "2026-12-23",
-     "p": 57.3,
-     "b": 32.0,
-     "h": 89.0,
-     "n": 5,
-     "m": 4378
-    }
-   ],
-   "types": [
-    {
-     "nom": "Présentation",
-     "n": 2,
-     "part": 31
-    },
-    {
-     "nom": "Programme",
-     "n": 3,
-     "part": 69
-    },
-    {
-     "nom": "Actualités",
-     "n": 0,
-     "part": null
-    }
-   ],
-   "extraits": [
-    {
-     "t": "Présentation",
-     "u": "https://2027.odanie.org/",
-     "m": 859,
-     "ia": 36,
-     "d": "Il est temps pour les Français de prendre leurs responsabilités et d’assumer…"
+     "d": "Julien DUMARCEYArtiste lyrique, expert en Art lyrique, gestion de théâtre lyrique, organisateur…"
     },
     {
      "t": "Présentation",
-     "u": "https://revodemo.fr/",
-     "m": 518,
-     "ia": 23,
-     "d": "Révodémo est une association de bâtisseurs, d'ingénieurs et de citoyens qui proposent…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://revodemo.fr/fr/faq",
-     "m": 1372,
-     "ia": 100,
-     "d": "REVODEMO (Révolution Démocratique) est le mouvement fondé par ce manifeste. Il se…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://revodemo.fr/fr/faq",
-     "m": 1396,
-     "ia": 34,
-     "d": "Face à l'automatisation massive par les robots et l'IA, le manifeste propose…"
-    },
-    {
-     "t": "Programme",
-     "u": "https://revodemo.fr/fr/faq",
-     "m": 233,
-     "ia": 100,
-     "d": "Ils seraient transformés en « Ruches à VAC » : stockage tampon…"
-    }
-   ]
-  },
-  {
-   "cle": "Riner",
-   "nom": "Teddy Riner",
-   "site": "riner2027.fr",
-   "part": 56.7,
-   "mots": 734,
-   "n": 4,
-   "pages": 3,
-   "groupe": "petit",
-   "signales": 2,
-   "note": "",
-   "histo": [
-    {
-     "d": "2026-12-14",
-     "p": 56.7,
-     "b": 14.0,
-     "h": 100.0,
-     "n": 4,
-     "m": 734
-    },
-    {
-     "d": "2026-12-16",
-     "p": 56.7,
-     "b": 14.0,
-     "h": 100.0,
-     "n": 4,
-     "m": 734
-    },
-    {
-     "d": "2026-12-17",
-     "p": 56.7,
-     "b": 14.0,
-     "h": 100.0,
-     "n": 4,
-     "m": 734
-    },
-    {
-     "d": "2026-12-18",
-     "p": 56.7,
-     "b": 14.0,
-     "h": 100.0,
-     "n": 4,
-     "m": 734
-    },
-    {
-     "d": "2026-12-19",
-     "p": 56.7,
-     "b": 14.0,
-     "h": 100.0,
-     "n": 4,
-     "m": 734
-    },
-    {
-     "d": "2026-12-20",
-     "p": 56.7,
-     "b": 14.0,
-     "h": 100.0,
-     "n": 4,
-     "m": 734
-    },
-    {
-     "d": "2026-12-21",
-     "p": 56.7,
-     "b": 14.0,
-     "h": 100.0,
-     "n": 4,
-     "m": 734
-    },
-    {
-     "d": "2026-12-22",
-     "p": 56.7,
-     "b": 14.0,
-     "h": 100.0,
-     "n": 4,
-     "m": 734
-    },
-    {
-     "d": "2026-12-23",
-     "p": 56.7,
-     "b": 14.0,
-     "h": 100.0,
-     "n": 4,
-     "m": 734
-    }
-   ],
-   "types": [
-    {
-     "nom": "Présentation",
-     "n": 3,
-     "part": 60
-    },
-    {
-     "nom": "Programme",
-     "n": 0,
-     "part": null
-    },
-    {
-     "nom": "Actualités",
-     "n": 1,
-     "part": 42
-    }
-   ],
-   "extraits": [
-    {
-     "t": "Présentation",
-     "u": "https://www.riner2027.fr/pourquoi-je-mengage",
-     "m": 160,
-     "ia": 100,
-     "d": "Parce que refuser la résignation, c’est choisir de redonner à la France…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.riner2027.fr/article/fonds-de-dotation-femme-et-avenir-monoparentalite",
-     "m": 119,
-     "ia": 42,
-     "d": "Élever seul ses enfants est un défi de chaque instant. Il y'a…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.riner2027.fr/",
-     "m": 206,
-     "ia": 100,
-     "d": "Chères Françaises, chers Français, Si vous prenez le temps de lire ces…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.riner2027.fr/",
-     "m": 249,
-     "ia": 0,
-     "d": "On ne gagne pas un combat depuis les tribunes. Je vais là…"
+     "u": "https://www.npolony.fr/",
+     "m": 338,
+     "ia": 26,
+     "d": "Gentside «Ma candidature ne clive pas» Natacha Polony annonce avoir réuni 324…"
     }
    ]
   },
@@ -2320,6 +2452,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 42.6,
+     "b": 27.0,
+     "h": 59.0,
+     "n": 13,
+     "m": 17282
+    },
+    {
+     "d": "2026-12-24",
      "p": 42.6,
      "b": 27.0,
      "h": 59.0,
@@ -2516,6 +2656,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 40.1,
+     "b": 27.0,
+     "h": 52.0,
+     "n": 41,
+     "m": 19823
+    },
+    {
+     "d": "2026-12-24",
      "p": 40.1,
      "b": 27.0,
      "h": 52.0,
@@ -2913,6 +3061,14 @@
      "h": 75.0,
      "n": 4,
      "m": 1896
+    },
+    {
+     "d": "2026-12-24",
+     "p": 36.5,
+     "b": 0.0,
+     "h": 75.0,
+     "n": 4,
+     "m": 1896
     }
    ],
    "types": [
@@ -2968,11 +3124,11 @@
    "nom": "Gabriel Attal",
    "site": "attalpresident.fr",
    "part": 34.0,
-   "mots": 93013,
-   "n": 296,
-   "pages": 295,
+   "mots": 93903,
+   "n": 300,
+   "pages": 298,
    "groupe": "A",
-   "signales": 87,
+   "signales": 88,
    "note": "Ne sont pas comptés les pages de son équipe et les résumés.",
    "histo": [
     {
@@ -3046,6 +3202,14 @@
      "h": 39.0,
      "n": 296,
      "m": 93013
+    },
+    {
+     "d": "2026-12-24",
+     "p": 34.0,
+     "b": 29.0,
+     "h": 39.0,
+     "n": 300,
+     "m": 93903
     }
    ],
    "types": [
@@ -3061,7 +3225,7 @@
     },
     {
      "nom": "Actualités",
-     "n": 159,
+     "n": 163,
      "part": 38
     }
    ],
@@ -5137,6 +5301,34 @@
      "m": 494,
      "ia": 49,
      "d": "Du 18 au 20 décembre, Gabriel Attal s'est rendu en Ukraine pour…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/joel-robot-ia-application-attal-president",
+     "m": 220,
+     "ia": 69,
+     "d": "Il était annoncé pour les fêtes : Joël, le robot boosté à…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/noel-du-futur-jeu-video-campagne-gabriel-attal",
+     "m": 199,
+     "ia": 49,
+     "d": "À Noël, la politique s'invite toujours à table. Cette année, c'est vous…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-ukraine-kyiv-recit-deplacement",
+     "m": 151,
+     "ia": 32,
+     "d": "Gabriel Attal le dit à chaque retour d'Ukraine : il rentre plus…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/annie-vidal-securite-sociale-aen3s",
+     "m": 320,
+     "ia": 0,
+     "d": "Lundi 23 novembre, Annie Vidal, députée de Seine-Maritime et vice-présidente de la…"
     }
    ]
   },
@@ -5144,9 +5336,9 @@
    "cle": "Dupont-Aignan",
    "nom": "Nicolas Dupont-Aignan",
    "site": "dupontaignan.fr",
-   "part": 24.2,
-   "mots": 39503,
-   "n": 58,
+   "part": 24.1,
+   "mots": 39045,
+   "n": 57,
    "pages": 34,
    "groupe": "A",
    "signales": 19,
@@ -5223,13 +5415,21 @@
      "h": 34.0,
      "n": 58,
      "m": 39503
+    },
+    {
+     "d": "2026-12-24",
+     "p": 24.1,
+     "b": 15.0,
+     "h": 35.0,
+     "n": 57,
+     "m": 39045
     }
    ],
    "types": [
     {
      "nom": "Présentation",
-     "n": 3,
-     "part": 13
+     "n": 2,
+     "part": 0
     },
     {
      "nom": "Programme",
@@ -5631,23 +5831,16 @@
     {
      "t": "Présentation",
      "u": "https://www.dupontaignan.fr/",
-     "m": 486,
-     "ia": 25,
-     "d": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! Skip to contentSkip…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.dupontaignan.fr/",
-     "m": 469,
-     "ia": 5,
-     "d": "Manque de conscience professionnelle ou de moyens, des ordres ou des services…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.dupontaignan.fr/",
      "m": 122,
      "ia": 0,
      "d": "Il faut changer de cap : protéger nos producteurs, soutenir nos fermes…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.dupontaignan.fr/",
+     "m": 497,
+     "ia": 0,
+     "d": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! Skip to contentSkip…"
     }
    ]
   },
@@ -5729,6 +5922,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 23.8,
+     "b": 13.0,
+     "h": 35.0,
+     "n": 55,
+     "m": 35726
+    },
+    {
+     "d": "2026-12-24",
      "p": 23.8,
      "b": 13.0,
      "h": 35.0,
@@ -6224,6 +6425,14 @@
      "h": 59.0,
      "n": 6,
      "m": 2708
+    },
+    {
+     "d": "2026-12-24",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
     }
    ],
    "types": [
@@ -6371,6 +6580,14 @@
      "h": 30.0,
      "n": 5,
      "m": 3225
+    },
+    {
+     "d": "2026-12-24",
+     "p": 16.1,
+     "b": 0.0,
+     "h": 30.0,
+     "n": 5,
+     "m": 3225
     }
    ],
    "types": [
@@ -6506,6 +6723,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 10.3,
+     "b": 6.0,
+     "h": 16.0,
+     "n": 79,
+     "m": 36016
+    },
+    {
+     "d": "2026-12-24",
      "p": 10.3,
      "b": 6.0,
      "h": 16.0,
@@ -7169,6 +7394,14 @@
      "h": 21.0,
      "n": 8,
      "m": 5891
+    },
+    {
+     "d": "2026-12-24",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
     }
    ],
    "types": [
@@ -7325,6 +7558,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 9.4,
+     "b": 7.0,
+     "h": 12.0,
+     "n": 154,
+     "m": 160445
+    },
+    {
+     "d": "2026-12-24",
      "p": 9.4,
      "b": 7.0,
      "h": 12.0,
@@ -8513,6 +8754,14 @@
      "h": 58.0,
      "n": 3,
      "m": 812
+    },
+    {
+     "d": "2026-12-24",
+     "p": 8.6,
+     "b": 0.0,
+     "h": 58.0,
+     "n": 3,
+     "m": 812
     }
    ],
    "types": [
@@ -8634,6 +8883,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 6.8,
+     "b": 4.0,
+     "h": 10.0,
+     "n": 47,
+     "m": 42504
+    },
+    {
+     "d": "2026-12-24",
      "p": 6.8,
      "b": 4.0,
      "h": 10.0,
@@ -9073,6 +9330,14 @@
      "h": 9.0,
      "n": 8,
      "m": 8054
+    },
+    {
+     "d": "2026-12-24",
+     "p": 3.5,
+     "b": 0.0,
+     "h": 9.0,
+     "n": 8,
+     "m": 8054
     }
    ],
    "types": [
@@ -9229,6 +9494,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 2.0,
+     "b": 0.0,
+     "h": 5.0,
+     "n": 26,
+     "m": 33167
+    },
+    {
+     "d": "2026-12-24",
      "p": 2.0,
      "b": 0.0,
      "h": 5.0,
@@ -9516,6 +9789,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 1.4,
+     "b": 0.0,
+     "h": 3.0,
+     "n": 133,
+     "m": 137028
+    },
+    {
+     "d": "2026-12-24",
      "p": 1.4,
      "b": 0.0,
      "h": 3.0,
@@ -10557,6 +10838,14 @@
      "h": 0.0,
      "n": 11,
      "m": 4879
+    },
+    {
+     "d": "2026-12-24",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 11,
+     "m": 4879
     }
    ],
    "types": [
@@ -10734,6 +11023,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 0.2,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 50,
+     "m": 16296
+    },
+    {
+     "d": "2026-12-24",
      "p": 0.2,
      "b": 0.0,
      "h": 1.0,
@@ -11194,6 +11491,14 @@
      "h": 0.0,
      "n": 1,
      "m": 337
+    },
+    {
+     "d": "2026-12-24",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 337
     }
    ],
    "types": [
@@ -11301,6 +11606,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 8,
+     "m": 4273
+    },
+    {
+     "d": "2026-12-24",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -11467,6 +11780,14 @@
      "h": 0.0,
      "n": 2,
      "m": 665
+    },
+    {
+     "d": "2026-12-24",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 2,
+     "m": 665
     }
    ],
    "types": [
@@ -11581,6 +11902,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 4,
+     "m": 3103
+    },
+    {
+     "d": "2026-12-24",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -11719,6 +12048,14 @@
      "h": 0.0,
      "n": 1,
      "m": 138
+    },
+    {
+     "d": "2026-12-24",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 138
     }
    ],
    "types": [
@@ -11826,6 +12163,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 0.3,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 6,
+     "m": 5863
+    },
+    {
+     "d": "2026-12-24",
      "p": 0.3,
      "b": 0.0,
      "h": 1.0,
@@ -11973,6 +12318,14 @@
     },
     {
      "d": "2026-12-23",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 236
+    },
+    {
+     "d": "2026-12-24",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
