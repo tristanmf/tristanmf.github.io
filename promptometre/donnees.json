@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "outil": "Pangram (version 4.1 jusqu’au 23 décembre 2026, version 4.2 ensuite)",
  "candidats": [
   {
@@ -88,6 +88,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 84.3,
+     "b": 68.0,
+     "h": 97.0,
+     "n": 18,
+     "m": 8749
+    },
+    {
+     "d": "2026-12-25",
      "p": 84.3,
      "b": 68.0,
      "h": 97.0,
@@ -327,6 +335,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 72.9,
+     "b": 60.0,
+     "h": 85.0,
+     "n": 28,
+     "m": 14216
+    },
+    {
+     "d": "2026-12-25",
      "p": 72.9,
      "b": 60.0,
      "h": 85.0,
@@ -636,6 +652,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 60.3,
+     "b": 54.0,
+     "h": 67.0,
+     "n": 151,
+     "m": 43966
+    },
+    {
+     "d": "2026-12-25",
      "p": 60.3,
      "b": 54.0,
      "h": 67.0,
@@ -1811,6 +1835,14 @@
      "h": 89.0,
      "n": 5,
      "m": 4378
+    },
+    {
+     "d": "2026-12-25",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
     }
    ],
    "types": [
@@ -1959,6 +1991,14 @@
      "h": 100.0,
      "n": 4,
      "m": 734
+    },
+    {
+     "d": "2026-12-25",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
     }
    ],
    "types": [
@@ -2013,9 +2053,9 @@
    "cle": "Polony",
    "nom": "Natacha Polony",
    "site": "npolony.fr",
-   "part": 49.0,
-   "mots": 29209,
-   "n": 36,
+   "part": 48.8,
+   "mots": 29429,
+   "n": 37,
    "pages": 9,
    "groupe": "A",
    "signales": 15,
@@ -2100,12 +2140,20 @@
      "h": 61.0,
      "n": 36,
      "m": 29209
+    },
+    {
+     "d": "2026-12-25",
+     "p": 48.8,
+     "b": 35.0,
+     "h": 61.0,
+     "n": 37,
+     "m": 29429
     }
    ],
    "types": [
     {
      "nom": "Présentation",
-     "n": 9,
+     "n": 10,
      "part": 31
     },
     {
@@ -2354,13 +2402,6 @@
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 497,
-     "ia": 0,
-     "d": "Dites ce que vous vivez. Ce qui ne va plus. Ce qui…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/",
      "m": 488,
      "ia": 0,
      "d": "Julien DUMARCEYArtiste lyrique, expert en Art lyrique, gestion de théâtre lyrique, organisateur…"
@@ -2371,6 +2412,20 @@
      "m": 338,
      "ia": 26,
      "d": "Gentside «Ma candidature ne clive pas» Natacha Polony annonce avoir réuni 324…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/",
+     "m": 480,
+     "ia": 0,
+     "d": "Dites ce que vous vivez. Ce qui ne va plus. Ce qui…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/",
+     "m": 237,
+     "ia": 18,
+     "d": "« L'interview au Grand Jury RTL ce dimanche 1er novembre m'a donné…"
     }
    ]
   },
@@ -2460,6 +2515,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 42.6,
+     "b": 27.0,
+     "h": 59.0,
+     "n": 13,
+     "m": 17282
+    },
+    {
+     "d": "2026-12-25",
      "p": 42.6,
      "b": 27.0,
      "h": 59.0,
@@ -2664,6 +2727,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 40.1,
+     "b": 27.0,
+     "h": 52.0,
+     "n": 41,
+     "m": 19823
+    },
+    {
+     "d": "2026-12-25",
      "p": 40.1,
      "b": 27.0,
      "h": 52.0,
@@ -3069,6 +3140,14 @@
      "h": 75.0,
      "n": 4,
      "m": 1896
+    },
+    {
+     "d": "2026-12-25",
+     "p": 36.5,
+     "b": 0.0,
+     "h": 75.0,
+     "n": 4,
+     "m": 1896
     }
    ],
    "types": [
@@ -3123,12 +3202,12 @@
    "cle": "Attal",
    "nom": "Gabriel Attal",
    "site": "attalpresident.fr",
-   "part": 34.0,
-   "mots": 93903,
-   "n": 300,
-   "pages": 298,
+   "part": 34.5,
+   "mots": 97495,
+   "n": 311,
+   "pages": 307,
    "groupe": "A",
-   "signales": 88,
+   "signales": 92,
    "note": "Ne sont pas comptés les pages de son équipe et les résumés.",
    "histo": [
     {
@@ -3210,12 +3289,20 @@
      "h": 39.0,
      "n": 300,
      "m": 93903
+    },
+    {
+     "d": "2026-12-25",
+     "p": 34.5,
+     "b": 30.0,
+     "h": 39.0,
+     "n": 311,
+     "m": 97495
     }
    ],
    "types": [
     {
      "nom": "Présentation",
-     "n": 2,
+     "n": 3,
      "part": 0
     },
     {
@@ -3225,8 +3312,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 163,
-     "part": 38
+     "n": 173,
+     "part": 39
     }
    ],
    "extraits": [
@@ -5219,13 +5306,6 @@
      "d": "À Kyiv, au premier jour de son déplacement en Ukraine, Gabriel Attal…"
     },
     {
-     "t": "Présentation",
-     "u": "https://attalpresident.fr/",
-     "m": 447,
-     "ia": 0,
-     "d": "Soutiens la candidature en quelques secondes, depuis le web ou l’app campagne.…"
-    },
-    {
      "t": "Actualités",
      "u": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais",
      "m": 442,
@@ -5329,6 +5409,90 @@
      "m": 320,
      "ia": 0,
      "d": "Lundi 23 novembre, Annie Vidal, députée de Seine-Maritime et vice-présidente de la…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/comparattal-comparateur-programme-gabriel-attal-presidentielle-2027",
+     "m": 368,
+     "ia": 71,
+     "d": "L'équipe de campagne de Gabriel Attal lance Comparattal, un comparateur de programmes…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/soiree-noel-ambassadeurs-gabriel-attal",
+     "m": 190,
+     "ia": 100,
+     "d": "Mardi 15 décembre, Gabriel Attal a réuni ses ambassadeurs thématiques au siège…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
+     "m": 496,
+     "ia": 100,
+     "d": "La France importe 99 % de son pétrole et 98 % de…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/anne-genetet-lettre-communaute-educative",
+     "m": 333,
+     "ia": 0,
+     "d": "L'école est la première de nos batailles : c'est là que se…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-frappes-russes-ukraine-veille-noel",
+     "m": 124,
+     "ia": 0,
+     "d": "À la veille de la trêve de Noël, Vladimir Poutine a multiplié…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
+     "m": 143,
+     "ia": 0,
+     "d": "Le prix du mégawattheure aujourd'hui et les objectifs du plan Messmer II.…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://attalpresident.fr/",
+     "m": 455,
+     "ia": 0,
+     "d": "Soutiens la candidature en quelques secondes, depuis le web ou l’app campagne.…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://attalpresident.fr/",
+     "m": 125,
+     "ia": 0,
+     "d": "Depuis vingt-cinq ans, je fais le même constat : la France est…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel",
+     "m": 463,
+     "ia": 80,
+     "d": "Depuis vingt ans, chaque réforme des retraites promet d'être la dernière. Gabriel…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/robin-reda-debat-ecole-enseignement-catholique",
+     "m": 390,
+     "ia": 40,
+     "d": "Samedi 5 décembre, le Secrétariat général de l'Enseignement catholique et l'Apel, l'association…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-dos-a-dos-catherine-ceylac-famille-pouvoir",
+     "m": 488,
+     "ia": 0,
+     "d": "Gabriel Attal a répondu pendant dix-huit minutes aux questions de Catherine Ceylac…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-hommage-roman-photo-unicef-ukraine",
+     "m": 464,
+     "ia": 47,
+     "d": "Le portrait de Roman, un écolier ukrainien de dix ans photographié dans…"
     }
    ]
   },
@@ -5336,8 +5500,8 @@
    "cle": "Dupont-Aignan",
    "nom": "Nicolas Dupont-Aignan",
    "site": "dupontaignan.fr",
-   "part": 24.1,
-   "mots": 39045,
+   "part": 24.2,
+   "mots": 39148,
    "n": 57,
    "pages": 34,
    "groupe": "A",
@@ -5423,13 +5587,21 @@
      "h": 35.0,
      "n": 57,
      "m": 39045
+    },
+    {
+     "d": "2026-12-25",
+     "p": 24.2,
+     "b": 16.0,
+     "h": 35.0,
+     "n": 57,
+     "m": 39148
     }
    ],
    "types": [
     {
      "nom": "Présentation",
      "n": 2,
-     "part": 0
+     "part": 8
     },
     {
      "nom": "Programme",
@@ -5831,16 +6003,16 @@
     {
      "t": "Présentation",
      "u": "https://www.dupontaignan.fr/",
-     "m": 122,
-     "ia": 0,
-     "d": "Il faut changer de cap : protéger nos producteurs, soutenir nos fermes…"
+     "m": 496,
+     "ia": 12,
+     "d": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! Skip to contentSkip…"
     },
     {
      "t": "Présentation",
      "u": "https://www.dupontaignan.fr/",
-     "m": 497,
+     "m": 226,
      "ia": 0,
-     "d": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! Skip to contentSkip…"
+     "d": "DÉSAVEU : selon le baromètre de la Commission européenne, une large majorité…"
     }
    ]
   },
@@ -5930,6 +6102,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 23.8,
+     "b": 13.0,
+     "h": 35.0,
+     "n": 55,
+     "m": 35726
+    },
+    {
+     "d": "2026-12-25",
      "p": 23.8,
      "b": 13.0,
      "h": 35.0,
@@ -6433,6 +6613,14 @@
      "h": 59.0,
      "n": 6,
      "m": 2708
+    },
+    {
+     "d": "2026-12-25",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
     }
    ],
    "types": [
@@ -6588,6 +6776,14 @@
      "h": 30.0,
      "n": 5,
      "m": 3225
+    },
+    {
+     "d": "2026-12-25",
+     "p": 16.1,
+     "b": 0.0,
+     "h": 30.0,
+     "n": 5,
+     "m": 3225
     }
    ],
    "types": [
@@ -6650,9 +6846,9 @@
    "nom": "Édouard Philippe",
    "site": "edouardphilippe.fr",
    "part": 10.3,
-   "mots": 36016,
-   "n": 79,
-   "pages": 75,
+   "mots": 37519,
+   "n": 83,
+   "pages": 78,
    "groupe": "A",
    "signales": 10,
    "note": "",
@@ -6736,6 +6932,14 @@
      "h": 16.0,
      "n": 79,
      "m": 36016
+    },
+    {
+     "d": "2026-12-25",
+     "p": 10.3,
+     "b": 6.0,
+     "h": 15.0,
+     "n": 83,
+     "m": 37519
     }
    ],
    "types": [
@@ -6751,8 +6955,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 53,
-     "part": 22
+     "n": 57,
+     "part": 21
     }
    ],
    "extraits": [
@@ -7308,6 +7512,34 @@
      "m": 234,
      "ia": 0,
      "d": "Édouard Philippe s’est rendu à l’Institut Curie le 26 novembre, jour où…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/meeting-darras-edouard-philippe-donne-rendez-vous-aux-elus-le-24-janvier",
+     "m": 400,
+     "ia": 21,
+     "d": "Meeting d’Arras : Édouard Philippe donne rendez-vous aux élus le 24 janvier…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/en-alsace-edouard-philippe-a-la-rencontre-de-ceux-qui-font-vivre-les-territoires",
+     "m": 489,
+     "ia": 7,
+     "d": "En Alsace, Édouard Philippe à la rencontre de ceux qui font vivre…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/dans-le-nord-edouard-philippe-poursuit-son-grand-tour-et-sengage-pour-le-pouvoir-dachat",
+     "m": 493,
+     "ia": 14,
+     "d": "Dans le Nord, Édouard Philippe poursuit son Grand Tour et s’engage pour…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.edouardphilippe.fr/actualites/en-alsace-edouard-philippe-a-la-rencontre-de-ceux-qui-font-vivre-les-territoires",
+     "m": 121,
+     "ia": 0,
+     "d": "« La viticulture, c’est notre patrimoine. Et c’est aussi notre avenir. »…"
     }
    ]
   },
@@ -7397,6 +7629,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-25",
      "p": 9.7,
      "b": 0.0,
      "h": 21.0,
@@ -7566,6 +7806,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 9.4,
+     "b": 7.0,
+     "h": 12.0,
+     "n": 154,
+     "m": 160445
+    },
+    {
+     "d": "2026-12-25",
      "p": 9.4,
      "b": 7.0,
      "h": 12.0,
@@ -8762,6 +9010,14 @@
      "h": 58.0,
      "n": 3,
      "m": 812
+    },
+    {
+     "d": "2026-12-25",
+     "p": 8.6,
+     "b": 0.0,
+     "h": 58.0,
+     "n": 3,
+     "m": 812
     }
    ],
    "types": [
@@ -8891,6 +9147,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 6.8,
+     "b": 4.0,
+     "h": 10.0,
+     "n": 47,
+     "m": 42504
+    },
+    {
+     "d": "2026-12-25",
      "p": 6.8,
      "b": 4.0,
      "h": 10.0,
@@ -9338,6 +9602,14 @@
      "h": 9.0,
      "n": 8,
      "m": 8054
+    },
+    {
+     "d": "2026-12-25",
+     "p": 3.5,
+     "b": 0.0,
+     "h": 9.0,
+     "n": 8,
+     "m": 8054
     }
    ],
    "types": [
@@ -9502,6 +9774,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 2.0,
+     "b": 0.0,
+     "h": 5.0,
+     "n": 26,
+     "m": 33167
+    },
+    {
+     "d": "2026-12-25",
      "p": 2.0,
      "b": 0.0,
      "h": 5.0,
@@ -9797,6 +10077,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 1.4,
+     "b": 0.0,
+     "h": 3.0,
+     "n": 133,
+     "m": 137028
+    },
+    {
+     "d": "2026-12-25",
      "p": 1.4,
      "b": 0.0,
      "h": 3.0,
@@ -10846,6 +11134,14 @@
      "h": 0.0,
      "n": 11,
      "m": 4879
+    },
+    {
+     "d": "2026-12-25",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 11,
+     "m": 4879
     }
    ],
    "types": [
@@ -11031,6 +11327,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 0.2,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 50,
+     "m": 16296
+    },
+    {
+     "d": "2026-12-25",
      "p": 0.2,
      "b": 0.0,
      "h": 1.0,
@@ -11499,6 +11803,14 @@
      "h": 0.0,
      "n": 1,
      "m": 337
+    },
+    {
+     "d": "2026-12-25",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 337
     }
    ],
    "types": [
@@ -11614,6 +11926,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 8,
+     "m": 4273
+    },
+    {
+     "d": "2026-12-25",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -11788,6 +12108,14 @@
      "h": 0.0,
      "n": 2,
      "m": 665
+    },
+    {
+     "d": "2026-12-25",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 2,
+     "m": 665
     }
    ],
    "types": [
@@ -11910,6 +12238,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 4,
+     "m": 3103
+    },
+    {
+     "d": "2026-12-25",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -12056,6 +12392,14 @@
      "h": 0.0,
      "n": 1,
      "m": 138
+    },
+    {
+     "d": "2026-12-25",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 138
     }
    ],
    "types": [
@@ -12171,6 +12515,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 0.3,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 6,
+     "m": 5863
+    },
+    {
+     "d": "2026-12-25",
      "p": 0.3,
      "b": 0.0,
      "h": 1.0,
@@ -12326,6 +12678,14 @@
     },
     {
      "d": "2026-12-24",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 236
+    },
+    {
+     "d": "2026-12-25",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
