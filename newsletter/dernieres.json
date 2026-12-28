@@ -1,6 +1,13 @@
 {
   "lettres": [
     {
+      "titre": "Deux signatures, et l’Inquisition entre les deux",
+      "resume": "Une histoire de famille, en vidéo",
+      "date": "2026-12-27",
+      "url": "https://newsletter.tristan.pro/p/deux-signatures-inquisition",
+      "img": "/newsletter/img/deux-signatures-inquisition.jpg"
+    },
+    {
       "titre": "J’ai testé Steward, l’appli d’embrigadement des enfants assistée par IA",
       "resume": "Lancée par le patron de Gab, cette appli nationaliste chrétienne souffle aux parents quoi répondre à leurs enfants.",
       "date": "2026-12-22",
@@ -13,13 +20,6 @@
       "date": "2026-12-21",
       "url": "https://newsletter.tristan.pro/p/les-candidats-de-2027-vus-par-pravda",
       "img": "/newsletter/img/les-candidats-de-2027-vus-par-pravda.jpg"
-    },
-    {
-      "titre": "Je lance le Promptomètre",
-      "resume": "Un baromètre pour inciter les candidats à la présidentielle 2027 à la transparence sur leurs usages de l’IA.",
-      "date": "2026-12-15",
-      "url": "https://newsletter.tristan.pro/p/je-lance-le-promptometre",
-      "img": "/newsletter/img/je-lance-le-promptometre.jpg"
     }
   ]
 }
