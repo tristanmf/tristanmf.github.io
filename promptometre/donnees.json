@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "outil": "Pangram (version 4.1 jusqu’au 23 décembre 2026, version 4.2 ensuite)",
  "candidats": [
   {
@@ -120,6 +120,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 84.3,
+     "b": 68.0,
+     "h": 97.0,
+     "n": 18,
+     "m": 8749
+    },
+    {
+     "d": "2026-12-29",
      "p": 84.3,
      "b": 68.0,
      "h": 97.0,
@@ -391,6 +399,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 72.9,
+     "b": 60.0,
+     "h": 85.0,
+     "n": 28,
+     "m": 14216
+    },
+    {
+     "d": "2026-12-29",
      "p": 72.9,
      "b": 60.0,
      "h": 85.0,
@@ -732,6 +748,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 60.3,
+     "b": 54.0,
+     "h": 67.0,
+     "n": 151,
+     "m": 43966
+    },
+    {
+     "d": "2026-12-29",
      "p": 60.3,
      "b": 54.0,
      "h": 67.0,
@@ -1939,6 +1963,14 @@
      "h": 89.0,
      "n": 5,
      "m": 4378
+    },
+    {
+     "d": "2026-12-29",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
     }
    ],
    "types": [
@@ -2119,6 +2151,14 @@
      "h": 100.0,
      "n": 4,
      "m": 734
+    },
+    {
+     "d": "2026-12-29",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
     }
    ],
    "types": [
@@ -2174,7 +2214,7 @@
    "nom": "Natacha Polony",
    "site": "npolony.fr",
    "part": 48.4,
-   "mots": 29510,
+   "mots": 29603,
    "n": 37,
    "pages": 9,
    "groupe": "A",
@@ -2292,13 +2332,21 @@
      "h": 61.0,
      "n": 37,
      "m": 29510
+    },
+    {
+     "d": "2026-12-29",
+     "p": 48.4,
+     "b": 35.0,
+     "h": 61.0,
+     "n": 37,
+     "m": 29603
     }
    ],
    "types": [
     {
      "nom": "Présentation",
      "n": 10,
-     "part": 29
+     "part": 30
     },
     {
      "nom": "Programme",
@@ -2560,16 +2608,16 @@
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 494,
+     "m": 488,
      "ia": 0,
-     "d": "Dites ce que vous vivez. Ce qui ne va plus. Ce qui…"
+     "d": "Meeting de Natacha Polony à Bordeaux samedi 16 janvier, 16 h 00…"
     },
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 209,
-     "ia": 0,
-     "d": "«Ma candidature ne clive pas» Natacha Polony annonce avoir réuni 324 promesses…"
+     "m": 308,
+     "ia": 14,
+     "d": "« J’apprécie depuis longtemps ses compétences, sa lucidité et son courage. Avec…"
     }
    ]
   },
@@ -2691,6 +2739,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 42.6,
+     "b": 27.0,
+     "h": 59.0,
+     "n": 13,
+     "m": 17282
+    },
+    {
+     "d": "2026-12-29",
      "p": 42.6,
      "b": 27.0,
      "h": 59.0,
@@ -2927,6 +2983,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 40.1,
+     "b": 27.0,
+     "h": 52.0,
+     "n": 41,
+     "m": 19823
+    },
+    {
+     "d": "2026-12-29",
      "p": 40.1,
      "b": 27.0,
      "h": 52.0,
@@ -3364,6 +3428,14 @@
      "h": 75.0,
      "n": 4,
      "m": 1896
+    },
+    {
+     "d": "2026-12-29",
+     "p": 36.5,
+     "b": 0.0,
+     "h": 75.0,
+     "n": 4,
+     "m": 1896
     }
    ],
    "types": [
@@ -3418,12 +3490,12 @@
    "cle": "Attal",
    "nom": "Gabriel Attal",
    "site": "attalpresident.fr",
-   "part": 34.5,
-   "mots": 100180,
-   "n": 318,
-   "pages": 314,
+   "part": 34.8,
+   "mots": 100992,
+   "n": 320,
+   "pages": 316,
    "groupe": "A",
-   "signales": 94,
+   "signales": 95,
    "note": "Ne sont pas comptés les pages de son équipe et les résumés.",
    "histo": [
     {
@@ -3537,6 +3609,14 @@
      "h": 39.0,
      "n": 318,
      "m": 100180
+    },
+    {
+     "d": "2026-12-29",
+     "p": 34.8,
+     "b": 30.0,
+     "h": 39.0,
+     "n": 320,
+     "m": 100992
     }
    ],
    "types": [
@@ -3552,8 +3632,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 180,
-     "part": 38
+     "n": 182,
+     "part": 39
     }
    ],
    "extraits": [
@@ -5782,6 +5862,20 @@
      "m": 275,
      "ia": 94,
      "d": "Le 11 décembre 2026, Gabriel Attal, Jean-François Rousset et Philippe Amouyel ont…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/france-de-proprietaires-gabriel-attal-acheter-logement",
+     "m": 313,
+     "ia": 40,
+     "d": "Le logement est le premier poste de dépense des Français. Pourtant, la…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-courrier-dirigeants-petites-entreprises",
+     "m": 499,
+     "ia": 91,
+     "d": "Le 11 décembre 2026, Gabriel Attal a écrit aux dirigeants de petites…"
     }
    ]
   },
@@ -5789,9 +5883,9 @@
    "cle": "Dupont-Aignan",
    "nom": "Nicolas Dupont-Aignan",
    "site": "dupontaignan.fr",
-   "part": 24.1,
-   "mots": 39141,
-   "n": 57,
+   "part": 24.4,
+   "mots": 39425,
+   "n": 58,
    "pages": 34,
    "groupe": "A",
    "signales": 19,
@@ -5908,13 +6002,21 @@
      "h": 35.0,
      "n": 57,
      "m": 39141
+    },
+    {
+     "d": "2026-12-29",
+     "p": 24.4,
+     "b": 16.0,
+     "h": 35.0,
+     "n": 58,
+     "m": 39425
     }
    ],
    "types": [
     {
      "nom": "Présentation",
-     "n": 2,
-     "part": 0
+     "n": 3,
+     "part": 19
     },
     {
      "nom": "Programme",
@@ -6316,16 +6418,23 @@
     {
      "t": "Présentation",
      "u": "https://www.dupontaignan.fr/",
-     "m": 488,
+     "m": 227,
      "ia": 0,
+     "d": "Réduire de 40 centimes le prix du litre de carburant en supprimant…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.dupontaignan.fr/",
+     "m": 496,
+     "ia": 38,
      "d": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! Skip to contentSkip…"
     },
     {
      "t": "Présentation",
      "u": "https://www.dupontaignan.fr/",
-     "m": 227,
+     "m": 276,
      "ia": 0,
-     "d": "Réduire de 40 centimes le prix du litre de carburant en supprimant…"
+     "d": "Voir les commentaires Like reaction Love reaction Wow reaction Sad reaction Angry…"
     }
    ]
   },
@@ -6447,6 +6556,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 23.8,
+     "b": 13.0,
+     "h": 35.0,
+     "n": 55,
+     "m": 35726
+    },
+    {
+     "d": "2026-12-29",
      "p": 23.8,
      "b": 13.0,
      "h": 35.0,
@@ -6982,6 +7099,14 @@
      "h": 59.0,
      "n": 6,
      "m": 2708
+    },
+    {
+     "d": "2026-12-29",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
     }
    ],
    "types": [
@@ -7169,6 +7294,14 @@
      "h": 30.0,
      "n": 5,
      "m": 3225
+    },
+    {
+     "d": "2026-12-29",
+     "p": 16.1,
+     "b": 0.0,
+     "h": 30.0,
+     "n": 5,
+     "m": 3225
     }
    ],
    "types": [
@@ -7223,6 +7356,222 @@
      "m": 465,
      "ia": 0,
      "d": "« La santé n'a pas de prix » : sur BFMTV, Fabien…"
+    }
+   ]
+  },
+  {
+   "cle": "Le Pen",
+   "nom": "Marine Le Pen",
+   "site": "marinelepen.com",
+   "part": 11.9,
+   "mots": 6147,
+   "n": 9,
+   "pages": 9,
+   "groupe": "A",
+   "signales": 1,
+   "note": "Au jour de la mesure, pas de programme détaillé en ligne sur son site. Ses grands discours et ses tracts ne sont pas comptés.",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-16",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-17",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-18",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-19",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-20",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-21",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-22",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-23",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-24",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-25",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-26",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-27",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-28",
+     "p": 9.7,
+     "b": 0.0,
+     "h": 21.0,
+     "n": 8,
+     "m": 5891
+    },
+    {
+     "d": "2026-12-29",
+     "p": 11.9,
+     "b": 0.0,
+     "h": 25.0,
+     "n": 9,
+     "m": 6147
+    }
+   ],
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 1,
+     "part": 0
+    },
+    {
+     "nom": "Programme",
+     "n": 0,
+     "part": null
+    },
+    {
+     "nom": "Actualités",
+     "n": 8,
+     "part": 13
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://marinelepen.com/biographie",
+     "m": 383,
+     "ia": 0,
+     "d": "« Il est des vies que les épreuves façonnent, et des caractères…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/acces-a-leau-dans-les-outremers-le-vote-sectaire-du-parlement-empeche-ladoption-de-la-resolution-du-rassemblement-national",
+     "m": 412,
+     "ia": 0,
+     "d": "Accès à l’eau dans les outre-mer : le vote sectaire du Parlement…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/communique-de-marine-le-pen-et-jordan-bardella-sur-la-deterioration-de-la-situation-securitaire-en-europe-et-les-actions-hybrides-russes",
+     "m": 748,
+     "ia": 29,
+     "d": "Communiqué de Marine Le Pen et Jordan Bardella sur la détérioration de…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+     "m": 711,
+     "ia": 0,
+     "d": "À six mois de l’élection présidentielle française et dans un contexte européen…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+     "m": 1068,
+     "ia": 33,
+     "d": "« Sans ceux-ci, la France ne serait plus la France. » Marine…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+     "m": 683,
+     "ia": 0,
+     "d": "« Libérer la construction » : au Grand Oral de la Construction,…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+     "m": 1017,
+     "ia": 0,
+     "d": "Marine Le Pen présente sa réforme pour réparer le système de retraites…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
+     "m": 869,
+     "ia": 0,
+     "d": "Protection de l’enfance : à Moissac, Marine Le Pen annonce une grande…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://marinelepen.com/actualites/communique-de-presse-de-marine-le-pen-candidate-a-lelection-presidentielle-cuba",
+     "m": 256,
+     "ia": 64,
+     "d": "Communiqué de presse de Marine Le Pen candidate à l'élection présidentielle -…"
     }
    ]
   },
@@ -7344,6 +7693,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 10.3,
+     "b": 6.0,
+     "h": 15.0,
+     "n": 83,
+     "m": 37519
+    },
+    {
+     "d": "2026-12-29",
      "p": 10.3,
      "b": 6.0,
      "h": 15.0,
@@ -7953,207 +8310,6 @@
    ]
   },
   {
-   "cle": "Le Pen",
-   "nom": "Marine Le Pen",
-   "site": "marinelepen.com",
-   "part": 9.7,
-   "mots": 5891,
-   "n": 8,
-   "pages": 8,
-   "groupe": "A",
-   "signales": 0,
-   "note": "Au jour de la mesure, pas de programme détaillé en ligne sur son site. Ses grands discours et ses tracts ne sont pas comptés.",
-   "histo": [
-    {
-     "d": "2026-12-14",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-16",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-17",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-18",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-19",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-20",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-21",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-22",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-23",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-24",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-25",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-26",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-27",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    },
-    {
-     "d": "2026-12-28",
-     "p": 9.7,
-     "b": 0.0,
-     "h": 21.0,
-     "n": 8,
-     "m": 5891
-    }
-   ],
-   "types": [
-    {
-     "nom": "Présentation",
-     "n": 1,
-     "part": 0
-    },
-    {
-     "nom": "Programme",
-     "n": 0,
-     "part": null
-    },
-    {
-     "nom": "Actualités",
-     "n": 7,
-     "part": 10
-    }
-   ],
-   "extraits": [
-    {
-     "t": "Présentation",
-     "u": "https://marinelepen.com/biographie",
-     "m": 383,
-     "ia": 0,
-     "d": "« Il est des vies que les épreuves façonnent, et des caractères…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://marinelepen.com/actualites/acces-a-leau-dans-les-outremers-le-vote-sectaire-du-parlement-empeche-ladoption-de-la-resolution-du-rassemblement-national",
-     "m": 412,
-     "ia": 0,
-     "d": "Accès à l’eau dans les outre-mer : le vote sectaire du Parlement…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://marinelepen.com/actualites/communique-de-marine-le-pen-et-jordan-bardella-sur-la-deterioration-de-la-situation-securitaire-en-europe-et-les-actions-hybrides-russes",
-     "m": 748,
-     "ia": 29,
-     "d": "Communiqué de Marine Le Pen et Jordan Bardella sur la détérioration de…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
-     "m": 711,
-     "ia": 0,
-     "d": "À six mois de l’élection présidentielle française et dans un contexte européen…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
-     "m": 1068,
-     "ia": 33,
-     "d": "« Sans ceux-ci, la France ne serait plus la France. » Marine…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
-     "m": 683,
-     "ia": 0,
-     "d": "« Libérer la construction » : au Grand Oral de la Construction,…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
-     "m": 1017,
-     "ia": 0,
-     "d": "Marine Le Pen présente sa réforme pour réparer le système de retraites…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
-     "m": 869,
-     "ia": 0,
-     "d": "Protection de l’enfance : à Moissac, Marine Le Pen annonce une grande…"
-    }
-   ]
-  },
-  {
    "cle": "Villepin",
    "nom": "Dominique de Villepin",
    "site": "lafrancehumaniste.fr",
@@ -8271,6 +8427,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 9.4,
+     "b": 7.0,
+     "h": 12.0,
+     "n": 154,
+     "m": 160445
+    },
+    {
+     "d": "2026-12-29",
      "p": 9.4,
      "b": 7.0,
      "h": 12.0,
@@ -9499,6 +9663,14 @@
      "h": 58.0,
      "n": 3,
      "m": 812
+    },
+    {
+     "d": "2026-12-29",
+     "p": 8.6,
+     "b": 0.0,
+     "h": 58.0,
+     "n": 3,
+     "m": 812
     }
    ],
    "types": [
@@ -9660,6 +9832,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 6.8,
+     "b": 4.0,
+     "h": 10.0,
+     "n": 47,
+     "m": 42504
+    },
+    {
+     "d": "2026-12-29",
      "p": 6.8,
      "b": 4.0,
      "h": 10.0,
@@ -10139,6 +10319,14 @@
      "h": 9.0,
      "n": 8,
      "m": 8054
+    },
+    {
+     "d": "2026-12-29",
+     "p": 3.5,
+     "b": 0.0,
+     "h": 9.0,
+     "n": 8,
+     "m": 8054
     }
    ],
    "types": [
@@ -10335,6 +10523,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 2.0,
+     "b": 0.0,
+     "h": 5.0,
+     "n": 26,
+     "m": 33167
+    },
+    {
+     "d": "2026-12-29",
      "p": 2.0,
      "b": 0.0,
      "h": 5.0,
@@ -10662,6 +10858,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 1.4,
+     "b": 0.0,
+     "h": 3.0,
+     "n": 133,
+     "m": 137028
+    },
+    {
+     "d": "2026-12-29",
      "p": 1.4,
      "b": 0.0,
      "h": 3.0,
@@ -11743,6 +11947,14 @@
      "h": 0.0,
      "n": 11,
      "m": 4879
+    },
+    {
+     "d": "2026-12-29",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 11,
+     "m": 4879
     }
    ],
    "types": [
@@ -11960,6 +12172,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 0.2,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 50,
+     "m": 16296
+    },
+    {
+     "d": "2026-12-29",
      "p": 0.2,
      "b": 0.0,
      "h": 1.0,
@@ -12460,6 +12680,14 @@
      "h": 0.0,
      "n": 1,
      "m": 337
+    },
+    {
+     "d": "2026-12-29",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 337
     }
    ],
    "types": [
@@ -12607,6 +12835,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 8,
+     "m": 4273
+    },
+    {
+     "d": "2026-12-29",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -12813,6 +13049,14 @@
      "h": 0.0,
      "n": 2,
      "m": 665
+    },
+    {
+     "d": "2026-12-29",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 2,
+     "m": 665
     }
    ],
    "types": [
@@ -12967,6 +13211,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 4,
+     "m": 3103
+    },
+    {
+     "d": "2026-12-29",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -13145,6 +13397,14 @@
      "h": 0.0,
      "n": 1,
      "m": 138
+    },
+    {
+     "d": "2026-12-29",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 138
     }
    ],
    "types": [
@@ -13292,6 +13552,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 0.3,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 6,
+     "m": 5863
+    },
+    {
+     "d": "2026-12-29",
      "p": 0.3,
      "b": 0.0,
      "h": 1.0,
@@ -13479,6 +13747,14 @@
     },
     {
      "d": "2026-12-28",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 236
+    },
+    {
+     "d": "2026-12-29",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
