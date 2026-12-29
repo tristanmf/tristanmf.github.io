@@ -1,21 +1,21 @@
 # Le Promptomètre 2027
 
-> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 782 744 mots analysés, mesure du 28 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
+> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 784 189 mots analysés, mesure du 29 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
 
-## Classement au 28 décembre 2026, selon Pangram
+## Classement au 29 décembre 2026, selon Pangram
 
 Candidats testés par au moins deux instituts de sondage dans les 45 derniers jours, avec au moins 3 000 mots publiés.
 
 | Rang | Candidat | Part des mots attribuée à l’IA | Mots analysés | Pages | Site |
 |---|---|---|---|---|---|
 | 1 | Bruno Retailleau | 60 % | 43 966 | 151 | avecretailleau.fr |
-| 2 | Natacha Polony | 48 % | 29 510 | 9 | npolony.fr |
-| 3 | Gabriel Attal | 34 % | 100 180 | 314 | attalpresident.fr |
-| 4 | Nicolas Dupont-Aignan | 24 % | 39 141 | 34 | dupontaignan.fr |
+| 2 | Natacha Polony | 48 % | 29 603 | 9 | npolony.fr |
+| 3 | Gabriel Attal | 35 % | 100 992 | 316 | attalpresident.fr |
+| 4 | Nicolas Dupont-Aignan | 24 % | 39 425 | 34 | dupontaignan.fr |
 | 5 | David Lisnard | 24 % | 35 726 | 24 | unenouvelleenergie.fr |
 | 6 | Fabien Roussel | 16 % | 3 225 | 2 | fabienroussel2027.fr |
-| 7 | Édouard Philippe | 10 % | 37 519 | 78 | edouardphilippe.fr |
-| 8 | Marine Le Pen | 10 % | 5 891 | 8 | marinelepen.com |
+| 7 | Marine Le Pen | 12 % | 6 147 | 9 | marinelepen.com |
+| 8 | Édouard Philippe | 10 % | 37 519 | 78 | edouardphilippe.fr |
 | 9 | Dominique de Villepin | 9 % | 160 445 | 85 | lafrancehumaniste.fr |
 | 10 | Jean-Luc Mélenchon | 1 % | 137 028 | 64 | melenchon2027.fr |
 | 11 | Nathalie Arthaud | Presque rien | 4 879 | 11 | nathalie-arthaud.info |
