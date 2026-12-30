@@ -56,6 +56,16 @@ async function build(rel) {
 
 for (const rel of SOURCES) await build(rel);
 
+// Liste « Dans la newsletter » de /productions/, pour la version sans JavaScript :
+// lue dans newsletter/toutes.json (écrit par scripts/newsletter-dernieres.mjs).
+// Elle date donc de la dernière compilation ; la page, elle, lit le fichier en direct.
+const escTexte = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+let LETTRES_STATIQUE = '';
+try {
+  const { lettres } = JSON.parse(await readFile(path.join(ROOT, 'newsletter/toutes.json'), 'utf8'));
+  LETTRES_STATIQUE = '<h2>Dans la newsletter</h2>\n<ul>\n' + lettres.map((l) => `<li><a href="${l.url}">${escTexte(l.titre)}</a> (${l.date.split('-').reverse().join('/')})${l.resume ? ' : ' + escTexte(l.resume) : ''}</li>`).join('\n') + '\n</ul>';
+} catch {}
+
 // presse/index.html, ia/…/index.html — même coquille que index.html (styles, polices, scripts,
 // app.js), seuls le titre et les balises de partage changent. L'application lit
 // l'adresse et affiche la bonne vue. Généré ici plutôt que maintenu à la
@@ -82,12 +92,14 @@ const PAGES = [
     image: 'https://tristan.pro/apercus/productions.jpg',
     imageAlt: 'Productions de Tristan Mendès France : enquêtes, essais et expérimentations',
     statique: `<ul>
+<li><a href="/promptometre/">Le Promptomètre 2027</a> (décembre 2026)</li>
 <li><a href="/ia/google-sante/">Santé : l'aperçu IA de Google met en avant des figures complotistes</a> (17 octobre 2026)</li>
 <li><a href="/ia/pravda-perplexity/">Présidentielle : quand Perplexity puise dans la propagande russe</a> (17 octobre 2026)</li>
 <li><a href="/productions/super-propagateurs/">La puissance des super-propagateurs</a> (septembre 2026)</li>
 <li><a href="/carte-complotisme/">ComploScore</a>, la carte mondiale des théories complotistes (mars 2026)</li>
 <li><a href="https://tmflab.tech/">TMF Lab</a>, le laboratoire</li>
-</ul>`,
+</ul>
+${LETTRES_STATIQUE}`,
   },
   {
     out: 'ia/pravda-perplexity/index.html',
