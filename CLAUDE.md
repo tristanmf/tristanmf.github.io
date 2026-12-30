@@ -718,6 +718,11 @@ pour Google et les assistants d'IA). Relevé de tristan.pro fait le même jour.
   seulement (manquent notamment `presse/`, `enquetes/`, `donnees/`, `newsletter/`, les articles).
 
 **Fait le 14 décembre 2026 (branche `claude/geo-referencement-ia`)**
+- **Notice « Repères » (30/12/2026)** : même texte dans `llms.txt` (section « Repères ») et dans le
+  `#statique` d'`index.html` : enseignement, médias, Conspiracy Watch, indépendance, méthode,
+  instances, livres, documentaires, contact. Validé par Tristan mot à mot ; ne pas l'étendre aux
+  sujets disputés sur sa fiche Wikipédia (décision : pas de page `/faq/` visible). Première ligne
+  des deux textes : « Podcasteur et enseignant ». Tenir les deux copies identiques.
 - **Texte de secours `#statique`** dans `index.html`, à l'intérieur de `#root`, entre les repères
   `<!-- statique:debut -->` et `<!-- statique:fin -->` : biographie, enquêtes, antenne, cours, liens.
   Les robots sans JavaScript le lisent ; React le remplace au montage. La classe `js` posée sur
