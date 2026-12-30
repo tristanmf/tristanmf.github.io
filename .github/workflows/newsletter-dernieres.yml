@@ -1,7 +1,8 @@
 name: Newsletter · dernières lettres
 
 # Copie les trois dernières lettres Substack (titre, résumé, date, image) dans
-# newsletter/dernieres.json pour l'accueil de tristan.pro. Une passe par jour
+# newsletter/dernieres.json pour l'accueil de tristan.pro, et tient la liste
+# complète (newsletter/toutes.json, pour /productions/, et llms.txt). Une passe par jour
 # suffit : Tristan publie environ une fois par semaine. Idempotent, sans commit
 # quand rien n'a changé. Après un envoi, on peut le lancer à la main.
 
@@ -33,7 +34,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A newsletter
+          git add -A newsletter llms.txt
           if git diff --staged --quiet; then
             echo "Nothing to commit."
           else
