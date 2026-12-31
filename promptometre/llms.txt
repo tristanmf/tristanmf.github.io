@@ -1,6 +1,6 @@
 # Le Promptomètre 2027
 
-> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 793 976 mots analysés, mesure du 31 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
+> Part des textes attribuée à une IA sur les sites de campagne de 30 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 776 694 mots analysés, mesure du 31 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, podcasteur et enseignant.
 
 ## Classement au 31 décembre 2026, selon Pangram
 
@@ -28,7 +28,6 @@ Candidats testés par au moins deux instituts de sondage dans les 45 derniers jo
 | Emmanuel Dubuisson | 84 % | 8 749 | dubuisson2027.fr |
 | Tristan Samis | 73 % | 14 216 | uneautrevoix2027.fr |
 | Rémi Revillon d’Apreval | 57 % | 4 378 | 2027.odanie.org |
-| Bernard Cazeneuve | 43 % | 17 282 | la-convention.fr |
 | Clara Egger | 40 % | 19 823 | solutiondemocratique.fr |
 | Olivier Becht | 7 % | 42 504 | becht2027.fr |
 | Joël Chevé | 4 % | 8 054 | joelcheve.fr |
@@ -47,6 +46,10 @@ Candidats testés par au moins deux instituts de sondage dans les 45 derniers jo
 - Anasse Kazib (anasse2027.fr) : Presque rien sur 665 mots, chiffre fragile
 - Xavier Bertrand (nousfrance.fr) : Presque rien sur 337 mots, chiffre fragile
 - Mira Markovic (parti-animaliste.fr) : Presque rien sur 138 mots, chiffre fragile
+
+## Ont renoncé, hors classement
+
+- Bernard Cazeneuve (la-convention.fr) : a renoncé le 18 décembre 2026. Dernier score : 43 % sur 17 282 mots ([LCP](https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de))
 
 ## L’objectif
 
