@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "outil": "Pangram (version 4.1 jusqu’au 23 décembre 2026, version 4.2 ensuite)",
  "candidats": [
   {
@@ -136,6 +136,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 84.3,
+     "b": 68.0,
+     "h": 97.0,
+     "n": 18,
+     "m": 8749
+    },
+    {
+     "d": "2026-12-31",
      "p": 84.3,
      "b": 68.0,
      "h": 97.0,
@@ -423,6 +431,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 72.9,
+     "b": 60.0,
+     "h": 85.0,
+     "n": 28,
+     "m": 14216
+    },
+    {
+     "d": "2026-12-31",
      "p": 72.9,
      "b": 60.0,
      "h": 85.0,
@@ -780,6 +796,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 60.3,
+     "b": 54.0,
+     "h": 67.0,
+     "n": 151,
+     "m": 43966
+    },
+    {
+     "d": "2026-12-31",
      "p": 60.3,
      "b": 54.0,
      "h": 67.0,
@@ -2003,6 +2027,14 @@
      "h": 89.0,
      "n": 5,
      "m": 4378
+    },
+    {
+     "d": "2026-12-31",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
     }
    ],
    "types": [
@@ -2199,6 +2231,14 @@
      "h": 100.0,
      "n": 4,
      "m": 734
+    },
+    {
+     "d": "2026-12-31",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
     }
    ],
    "types": [
@@ -2254,7 +2294,7 @@
    "nom": "Natacha Polony",
    "site": "npolony.fr",
    "part": 49.2,
-   "mots": 29354,
+   "mots": 29359,
    "n": 36,
    "pages": 9,
    "groupe": "A",
@@ -2388,6 +2428,14 @@
      "h": 61.0,
      "n": 36,
      "m": 29354
+    },
+    {
+     "d": "2026-12-31",
+     "p": 49.2,
+     "b": 36.0,
+     "h": 61.0,
+     "n": 36,
+     "m": 29359
     }
    ],
    "types": [
@@ -2649,16 +2697,16 @@
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 486,
+     "m": 497,
      "ia": 0,
      "d": "Meeting de Natacha Polony à Bordeaux samedi 16 janvier, 16 h 00…"
     },
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 494,
-     "ia": 41,
-     "d": "« N. Polony propose, avec réalisme, un projet pragmatique, de bon sens…"
+     "m": 488,
+     "ia": 44,
+     "d": "« Je la soutiens pour sa vision à moyen et long terme,…"
     }
    ]
   },
@@ -2796,6 +2844,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 42.6,
+     "b": 27.0,
+     "h": 59.0,
+     "n": 13,
+     "m": 17282
+    },
+    {
+     "d": "2026-12-31",
      "p": 42.6,
      "b": 27.0,
      "h": 59.0,
@@ -3048,6 +3104,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 40.1,
+     "b": 27.0,
+     "h": 52.0,
+     "n": 41,
+     "m": 19823
+    },
+    {
+     "d": "2026-12-31",
      "p": 40.1,
      "b": 27.0,
      "h": 52.0,
@@ -3501,6 +3565,14 @@
      "h": 75.0,
      "n": 4,
      "m": 1896
+    },
+    {
+     "d": "2026-12-31",
+     "p": 36.5,
+     "b": 0.0,
+     "h": 75.0,
+     "n": 4,
+     "m": 1896
     }
    ],
    "types": [
@@ -3555,12 +3627,12 @@
    "cle": "Attal",
    "nom": "Gabriel Attal",
    "site": "attalpresident.fr",
-   "part": 34.6,
-   "mots": 102047,
-   "n": 323,
-   "pages": 319,
+   "part": 34.7,
+   "mots": 102655,
+   "n": 325,
+   "pages": 321,
    "groupe": "A",
-   "signales": 96,
+   "signales": 97,
    "note": "Ne sont pas comptés les pages de son équipe et les résumés.",
    "histo": [
     {
@@ -3690,6 +3762,14 @@
      "h": 39.0,
      "n": 323,
      "m": 102047
+    },
+    {
+     "d": "2026-12-31",
+     "p": 34.7,
+     "b": 30.0,
+     "h": 39.0,
+     "n": 325,
+     "m": 102655
     }
    ],
    "types": [
@@ -3705,8 +3785,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 185,
-     "part": 38
+     "n": 187,
+     "part": 39
     }
    ],
    "extraits": [
@@ -5916,13 +5996,6 @@
      "d": "Samedi 26 décembre 2026, Gabriel Attal a publié sur X une vidéo…"
     },
     {
-     "t": "Présentation",
-     "u": "https://attalpresident.fr/",
-     "m": 452,
-     "ia": 0,
-     "d": "Soutiens la candidature en quelques secondes, depuis le web ou l’app campagne.…"
-    },
-    {
      "t": "Actualités",
      "u": "https://attalpresident.fr/actualites/banque-nationale-logement-bnl-gabriel-attal",
      "m": 414,
@@ -5970,6 +6043,27 @@
      "m": 401,
      "ia": 0,
      "d": "Tôt lundi 28 décembre 2026, l'armée américaine a frappé Cuba, dans le…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://attalpresident.fr/",
+     "m": 407,
+     "ia": 0,
+     "d": "Soutiens la candidature en quelques secondes, depuis le web ou l’app campagne.…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/si-la-france-lachait-l-ukraine-consequences-gabriel-attal",
+     "m": 344,
+     "ia": 93,
+     "d": "De retour de Kyiv, Gabriel Attal résume ce qu'il a compris sur…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz",
+     "m": 309,
+     "ia": 0,
+     "d": "Le 11 décembre 2026, Gabriel Attal et Sandra Diniz, ambassadrice commerce, ont…"
     }
    ]
   },
@@ -5977,8 +6071,8 @@
    "cle": "Dupont-Aignan",
    "nom": "Nicolas Dupont-Aignan",
    "site": "dupontaignan.fr",
-   "part": 24.0,
-   "mots": 39279,
+   "part": 24.1,
+   "mots": 39137,
    "n": 57,
    "pages": 34,
    "groupe": "A",
@@ -6112,13 +6206,21 @@
      "h": 35.0,
      "n": 57,
      "m": 39279
+    },
+    {
+     "d": "2026-12-31",
+     "p": 24.1,
+     "b": 16.0,
+     "h": 35.0,
+     "n": 57,
+     "m": 39137
     }
    ],
    "types": [
     {
      "nom": "Présentation",
      "n": 2,
-     "part": 4
+     "part": 0
     },
     {
      "nom": "Programme",
@@ -6527,9 +6629,220 @@
     {
      "t": "Présentation",
      "u": "https://www.dupontaignan.fr/",
-     "m": 362,
-     "ia": 9,
-     "d": "Voilà près de quatre siècles que notre pays est présent dans les…"
+     "m": 220,
+     "ia": 0,
+     "d": "Pour simplifier la vie des entreprises, le gouvernement crée un nouveau conseil…"
+    }
+   ]
+  },
+  {
+   "cle": "Lalanne",
+   "nom": "Francis Lalanne",
+   "site": "dieudolalanne2027.com",
+   "part": 20.4,
+   "mots": 2708,
+   "n": 6,
+   "pages": 6,
+   "groupe": "petit",
+   "signales": 3,
+   "note": "",
+   "histo": [
+    {
+     "d": "2026-12-14",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-16",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-17",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-18",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-19",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-20",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-21",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-22",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-23",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-24",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-25",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-26",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-27",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-28",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-29",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-30",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2026-12-31",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    }
+   ],
+   "types": [
+    {
+     "nom": "Présentation",
+     "n": 1,
+     "part": 100
+    },
+    {
+     "nom": "Programme",
+     "n": 1,
+     "part": 0
+    },
+    {
+     "nom": "Actualités",
+     "n": 4,
+     "part": 15
+    }
+   ],
+   "extraits": [
+    {
+     "t": "Présentation",
+     "u": "https://dieudolalanne2027.com/candidats/",
+     "m": 254,
+     "ia": 100,
+     "d": "Artiste, poète, chanteur et citoyen engagé, Francis Lalanne a toujours placé la…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://dieudolalanne2027.com/transparence-les-difficultes-administratives-de-la-candidature/",
+     "m": 1076,
+     "ia": 0,
+     "d": "Pour des raisons de transparence et pour montrer ce que nous visons…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://dieudolalanne2027.com/programme/",
+     "m": 521,
+     "ia": 0,
+     "d": "Notre projet s'articule autour de la reconquête de nos libertés, de notre…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://dieudolalanne2027.com/ca-se-precise/",
+     "m": 293,
+     "ia": 0,
+     "d": "Nous en sommes en train de préparer une grande tournée pour aller…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://dieudolalanne2027.com/la-deferlante-est-en-place/",
+     "m": 236,
+     "ia": 54,
+     "d": "Rien ni personne ne pourra nous arrêter. Malgré le silence des grands…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://dieudolalanne2027.com/y-en-a-marre-appel-aux-artistes-de-france/",
+     "m": 328,
+     "ia": 52,
+     "d": "Marre de ce gouvernement qui décide pour nous, méprise la colère populaire…"
     }
    ]
   },
@@ -6537,9 +6850,9 @@
    "cle": "Lisnard",
    "nom": "David Lisnard",
    "site": "unenouvelleenergie.fr",
-   "part": 21.3,
-   "mots": 40201,
-   "n": 65,
+   "part": 19.4,
+   "mots": 44267,
+   "n": 74,
    "pages": 25,
    "groupe": "A",
    "signales": 13,
@@ -6672,6 +6985,14 @@
      "h": 32.0,
      "n": 65,
      "m": 40201
+    },
+    {
+     "d": "2026-12-31",
+     "p": 19.4,
+     "b": 11.0,
+     "h": 29.0,
+     "n": 74,
+     "m": 44267
     }
    ],
    "types": [
@@ -6687,8 +7008,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 48,
-     "part": 24
+     "n": 57,
+     "part": 20
     }
    ],
    "extraits": [
@@ -7146,209 +7467,69 @@
      "m": 435,
      "ia": 0,
      "d": "C’est tout le débat sur l’espace public. Certains soutiennent que chacun s’y…"
-    }
-   ]
-  },
-  {
-   "cle": "Lalanne",
-   "nom": "Francis Lalanne",
-   "site": "dieudolalanne2027.com",
-   "part": 20.4,
-   "mots": 2708,
-   "n": 6,
-   "pages": 6,
-   "groupe": "petit",
-   "signales": 3,
-   "note": "",
-   "histo": [
-    {
-     "d": "2026-12-14",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-16",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-17",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-18",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-19",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-20",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-21",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-22",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-23",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-24",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-25",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-26",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-27",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-28",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-29",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    },
-    {
-     "d": "2026-12-30",
-     "p": 20.4,
-     "b": 4.0,
-     "h": 59.0,
-     "n": 6,
-     "m": 2708
-    }
-   ],
-   "types": [
-    {
-     "nom": "Présentation",
-     "n": 1,
-     "part": 100
-    },
-    {
-     "nom": "Programme",
-     "n": 1,
-     "part": 0
-    },
-    {
-     "nom": "Actualités",
-     "n": 4,
-     "part": 15
-    }
-   ],
-   "extraits": [
-    {
-     "t": "Présentation",
-     "u": "https://dieudolalanne2027.com/candidats/",
-     "m": 254,
-     "ia": 100,
-     "d": "Artiste, poète, chanteur et citoyen engagé, Francis Lalanne a toujours placé la…"
     },
     {
      "t": "Actualités",
-     "u": "https://dieudolalanne2027.com/transparence-les-difficultes-administratives-de-la-candidature/",
-     "m": 1076,
+     "u": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+     "m": 499,
      "ia": 0,
-     "d": "Pour des raisons de transparence et pour montrer ce que nous visons…"
+     "d": "C’est au législateur de fixer la règle, c’est-à-dire au peuple souverain, par…"
     },
     {
-     "t": "Programme",
-     "u": "https://dieudolalanne2027.com/programme/",
-     "m": 521,
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+     "m": 467,
      "ia": 0,
-     "d": "Notre projet s'articule autour de la reconquête de nos libertés, de notre…"
+     "d": "Oui. Je veux de la diversité dans la formation des magistrats. Certains…"
     },
     {
      "t": "Actualités",
-     "u": "https://dieudolalanne2027.com/ca-se-precise/",
-     "m": 293,
+     "u": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+     "m": 469,
      "ia": 0,
-     "d": "Nous en sommes en train de préparer une grande tournée pour aller…"
+     "d": "C’est pourquoi mon projet pour l’école ne se limite pas au retour…"
     },
     {
      "t": "Actualités",
-     "u": "https://dieudolalanne2027.com/la-deferlante-est-en-place/",
-     "m": 236,
-     "ia": 54,
-     "d": "Rien ni personne ne pourra nous arrêter. Malgré le silence des grands…"
+     "u": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+     "m": 478,
+     "ia": 0,
+     "d": "La subsidiarité consiste à régler au plus près du terrain tout ce…"
     },
     {
      "t": "Actualités",
-     "u": "https://dieudolalanne2027.com/y-en-a-marre-appel-aux-artistes-de-france/",
-     "m": 328,
-     "ia": 52,
-     "d": "Marre de ce gouvernement qui décide pour nous, méprise la colère populaire…"
+     "u": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+     "m": 462,
+     "ia": 0,
+     "d": "Ce transfert change tout. Les collectivités n’auront plus à payer des cabinets…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+     "m": 495,
+     "ia": 0,
+     "d": "Évitons de créer des statuts particuliers, car cette voie est dangereuse. La…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+     "m": 417,
+     "ia": 9,
+     "d": "La Commission doit être remise à sa juste place, celle d’un outil…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+     "m": 460,
+     "ia": 0,
+     "d": "La difficulté tient à ce que les intérêts évoluent, alors que l’accord…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+     "m": 319,
+     "ia": 0,
+     "d": "Dès demain, la France devra porter une ambition en matière d’intelligence artificielle…"
     }
    ]
   },
@@ -7486,6 +7667,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 16.1,
+     "b": 0.0,
+     "h": 30.0,
+     "n": 5,
+     "m": 3225
+    },
+    {
+     "d": "2026-12-31",
      "p": 16.1,
      "b": 0.0,
      "h": 30.0,
@@ -7682,6 +7871,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 11.9,
+     "b": 0.0,
+     "h": 25.0,
+     "n": 9,
+     "m": 6147
+    },
+    {
+     "d": "2026-12-31",
      "p": 11.9,
      "b": 0.0,
      "h": 25.0,
@@ -7906,6 +8103,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 10.3,
+     "b": 6.0,
+     "h": 15.0,
+     "n": 83,
+     "m": 37519
+    },
+    {
+     "d": "2026-12-31",
      "p": 10.3,
      "b": 6.0,
      "h": 15.0,
@@ -8648,6 +8853,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 9.4,
+     "b": 7.0,
+     "h": 12.0,
+     "n": 154,
+     "m": 160445
+    },
+    {
+     "d": "2026-12-31",
      "p": 9.4,
      "b": 7.0,
      "h": 12.0,
@@ -9892,6 +10105,14 @@
      "h": 58.0,
      "n": 3,
      "m": 812
+    },
+    {
+     "d": "2026-12-31",
+     "p": 8.6,
+     "b": 0.0,
+     "h": 58.0,
+     "n": 3,
+     "m": 812
     }
    ],
    "types": [
@@ -10069,6 +10290,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 6.8,
+     "b": 4.0,
+     "h": 10.0,
+     "n": 47,
+     "m": 42504
+    },
+    {
+     "d": "2026-12-31",
      "p": 6.8,
      "b": 4.0,
      "h": 10.0,
@@ -10564,6 +10793,14 @@
      "h": 9.0,
      "n": 8,
      "m": 8054
+    },
+    {
+     "d": "2026-12-31",
+     "p": 3.5,
+     "b": 0.0,
+     "h": 9.0,
+     "n": 8,
+     "m": 8054
     }
    ],
    "types": [
@@ -10776,6 +11013,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 2.0,
+     "b": 0.0,
+     "h": 5.0,
+     "n": 26,
+     "m": 33167
+    },
+    {
+     "d": "2026-12-31",
      "p": 2.0,
      "b": 0.0,
      "h": 5.0,
@@ -11119,6 +11364,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 1.4,
+     "b": 0.0,
+     "h": 3.0,
+     "n": 133,
+     "m": 137028
+    },
+    {
+     "d": "2026-12-31",
      "p": 1.4,
      "b": 0.0,
      "h": 3.0,
@@ -12216,6 +12469,14 @@
      "h": 0.0,
      "n": 11,
      "m": 4879
+    },
+    {
+     "d": "2026-12-31",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 11,
+     "m": 4879
     }
    ],
    "types": [
@@ -12449,6 +12710,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 0.2,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 50,
+     "m": 16296
+    },
+    {
+     "d": "2026-12-31",
      "p": 0.2,
      "b": 0.0,
      "h": 1.0,
@@ -12965,6 +13234,14 @@
      "h": 0.0,
      "n": 1,
      "m": 337
+    },
+    {
+     "d": "2026-12-31",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 337
     }
    ],
    "types": [
@@ -12999,9 +13276,9 @@
    "nom": "Raphaël Glucksmann",
    "site": "glucks2027.fr",
    "part": 0.0,
-   "mots": 4273,
-   "n": 8,
-   "pages": 8,
+   "mots": 4388,
+   "n": 9,
+   "pages": 9,
    "groupe": "A",
    "signales": 0,
    "note": "Ne sont pas comptées les pages pratiques et de meeting.",
@@ -13133,6 +13410,14 @@
      "h": 0.0,
      "n": 8,
      "m": 4273
+    },
+    {
+     "d": "2026-12-31",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 9,
+     "m": 4388
     }
    ],
    "types": [
@@ -13148,8 +13433,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 0,
-     "part": null
+     "n": 1,
+     "part": 0
     }
    ],
    "extraits": [
@@ -13208,6 +13493,13 @@
      "m": 389,
      "ia": 0,
      "d": "À quoi serviront ces 200 milliards ? D’abord à répondre à ce…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://glucks2027.fr/meetings/bar-le-duc/",
+     "m": 115,
+     "ia": 0,
+     "d": "Après le formidable et puissant meeting de Paris, la campagne présidentielle de…"
     }
    ]
   },
@@ -13345,6 +13637,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 2,
+     "m": 665
+    },
+    {
+     "d": "2026-12-31",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -13520,6 +13820,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 4,
+     "m": 3103
+    },
+    {
+     "d": "2026-12-31",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -13714,6 +14022,14 @@
      "h": 0.0,
      "n": 1,
      "m": 138
+    },
+    {
+     "d": "2026-12-31",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 138
     }
    ],
    "types": [
@@ -13877,6 +14193,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 0.3,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 6,
+     "m": 5863
+    },
+    {
+     "d": "2026-12-31",
      "p": 0.3,
      "b": 0.0,
      "h": 1.0,
@@ -14080,6 +14404,14 @@
     },
     {
      "d": "2026-12-30",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 236
+    },
+    {
+     "d": "2026-12-31",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
