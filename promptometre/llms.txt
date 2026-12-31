@@ -1,25 +1,25 @@
 # Le Promptomètre 2027
 
-> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 789 324 mots analysés, mesure du 30 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
+> Part des textes attribuée à une IA sur les sites de campagne de 31 candidats à l’élection présidentielle française de 2027, selon le détecteur Pangram : 793 976 mots analysés, mesure du 31 décembre 2026. C’est une estimation, pas une preuve. Un projet de Tristan Mendès France, journaliste et enseignant.
 
-## Classement au 30 décembre 2026, selon Pangram
+## Classement au 31 décembre 2026, selon Pangram
 
 Candidats testés par au moins deux instituts de sondage dans les 45 derniers jours, avec au moins 3 000 mots publiés.
 
 | Rang | Candidat | Part des mots attribuée à l’IA | Mots analysés | Pages | Site |
 |---|---|---|---|---|---|
 | 1 | Bruno Retailleau | 60 % | 43 966 | 151 | avecretailleau.fr |
-| 2 | Natacha Polony | 49 % | 29 354 | 9 | npolony.fr |
-| 3 | Gabriel Attal | 35 % | 102 047 | 319 | attalpresident.fr |
-| 4 | Nicolas Dupont-Aignan | 24 % | 39 279 | 34 | dupontaignan.fr |
-| 5 | David Lisnard | 21 % | 40 201 | 25 | unenouvelleenergie.fr |
+| 2 | Natacha Polony | 49 % | 29 359 | 9 | npolony.fr |
+| 3 | Gabriel Attal | 35 % | 102 655 | 321 | attalpresident.fr |
+| 4 | Nicolas Dupont-Aignan | 24 % | 39 137 | 34 | dupontaignan.fr |
+| 5 | David Lisnard | 19 % | 44 267 | 25 | unenouvelleenergie.fr |
 | 6 | Fabien Roussel | 16 % | 3 225 | 2 | fabienroussel2027.fr |
 | 7 | Marine Le Pen | 12 % | 6 147 | 9 | marinelepen.com |
 | 8 | Édouard Philippe | 10 % | 37 519 | 78 | edouardphilippe.fr |
 | 9 | Dominique de Villepin | 9 % | 160 445 | 85 | lafrancehumaniste.fr |
 | 10 | Jean-Luc Mélenchon | 1 % | 137 028 | 64 | melenchon2027.fr |
 | 11 | Nathalie Arthaud | Presque rien | 4 879 | 11 | nathalie-arthaud.info |
-| 11 | Raphaël Glucksmann | Presque rien | 4 273 | 8 | glucks2027.fr |
+| 11 | Raphaël Glucksmann | Presque rien | 4 388 | 9 | glucks2027.fr |
 
 ## Candidats absents des sondages récents
 
