@@ -344,9 +344,10 @@ const VIEW_TITLES = { home: HOME_TITLE, presse: PRESS_TITLE, pravda: PRAVDA_TITL
 // Lien de menu actif pour chaque vue autre que l'accueil.
 const VIEW_NAV = { presse: PRESS_PATH, productions: PRODUCTIONS_PATH };
 
-// Mes productions, la plus récente en premier. Plus liées depuis le menu
-// (28/10/2026 : l'entrée « Newsletter » mène à #productions de l'accueil) ;
-// la page /productions/ reste en ligne, accessible par son adresse. La première alimente le bouton
+// Mes productions, la plus récente en premier. La page /productions/ est de
+// nouveau dans le menu depuis le 30/12/2026 (elle en était sortie le 28/10) :
+// sous les cartes, elle liste les enquêtes parues dans la newsletter
+// (LettresListe, newsletter/toutes.json, tenu à jour par un workflow). La première alimente le bouton
 // « Nouveau » sous le portrait (étiquette `court`, 25 caractères au plus pour
 // tenir sur une ligne sur iPhone) ; toutes s'affichent sur /productions/.
 // `img` : l'aperçu de partage de la page (1200 × 630, scripts/apercus/).
@@ -406,8 +407,10 @@ function LogoT({ size = 20 }) {
     </svg>
   );
 }
+// Sept entrées depuis le 30/12/2026 : la barre large n'apparaît qu'à partir de 1024 px
+// (lg) ; en dessous, le menu déroulant. À 768 px elle débordait déjà avec six entrées.
 function Navbar({ view }) {
-  const links = [{ l: "Enquêtes", h: "/#enqueter" }, { l: "Médias", h: "/#raconter" }, { l: "Cours & conférences", h: "/#transmettre" }, { l: "Engagements", h: "/#veiller" }, { l: "Labo", h: "/#experimenter" }, { l: "Revue de presse", h: PRESS_PATH }];
+  const links = [{ l: "Enquêtes", h: "/#enqueter" }, { l: "Productions", h: PRODUCTIONS_PATH }, { l: "Médias", h: "/#raconter" }, { l: "Cours & conférences", h: "/#transmettre" }, { l: "Engagements", h: "/#veiller" }, { l: "Labo", h: "/#experimenter" }, { l: "Revue de presse", h: PRESS_PATH }];
   const [active, setActive] = React.useState(view === "home" ? "/#top" : VIEW_NAV[view] || "");
   const [menuOpen, setMenuOpen] = React.useState(false);
   React.useEffect(() => {
@@ -427,11 +430,11 @@ function Navbar({ view }) {
           <span className="hidden sm:inline font-body font-semibold text-base text-white tracking-tight whitespace-nowrap rounded-full px-3.5 py-1.5 border border-white/10" style={NAV_VERRE}>tristan.pro</span>
         </NavLink>
 
-        <div className="hidden md:flex items-center rounded-full px-1.5 py-1 border border-white/10" style={{ background: 'rgba(8,10,18,0.55)', backdropFilter: 'blur(18px) saturate(140%)', WebkitBackdropFilter: 'blur(18px) saturate(140%)', boxShadow: '0 8px 24px -12px rgba(0,0,0,0.5)' }}>
+        <div className="hidden lg:flex items-center rounded-full px-1.5 py-1 border border-white/10" style={{ background: 'rgba(8,10,18,0.55)', backdropFilter: 'blur(18px) saturate(140%)', WebkitBackdropFilter: 'blur(18px) saturate(140%)', boxShadow: '0 8px 24px -12px rgba(0,0,0,0.5)' }}>
           {links.map(({ l, h }) => {
             const isActive = active === h;
             return (
-              <NavLink key={l} href={h} className={"relative px-3 py-2 text-sm font-medium font-body transition-colors whitespace-nowrap " + (isActive ? "text-white" : "text-white/70 hover:text-white")}>
+              <NavLink key={l} href={h} className={"relative px-2.5 xl:px-3 py-2 text-sm font-medium font-body transition-colors whitespace-nowrap " + (isActive ? "text-white" : "text-white/70 hover:text-white")}>
                 {l}
                 {isActive && (
                   <mot.span
@@ -454,13 +457,13 @@ function Navbar({ view }) {
           )}
         </div>
 
-        <button onClick={() => setMenuOpen(o => !o)} aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"} className="md:hidden h-10 w-10 rounded-full flex items-center justify-center text-white border border-white/10" style={NAV_VERRE}>
+        <button onClick={() => setMenuOpen(o => !o)} aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"} className="lg:hidden h-10 w-10 rounded-full flex items-center justify-center text-white border border-white/10" style={NAV_VERRE}>
           {menuOpen ? <X size={18} /> : <Menu size={18} />}
         </button>
       </div>
 
       {menuOpen && (
-        <div className="md:hidden mt-3 ml-auto w-64 max-w-[calc(100vw-2rem)] rounded-3xl p-2 border border-white/10" style={{ background: 'rgba(12,14,24,0.55)', backdropFilter: 'blur(32px) saturate(160%)', WebkitBackdropFilter: 'blur(32px) saturate(160%)', boxShadow: '0 20px 60px -20px rgba(0,0,0,0.6), inset 0 1px 1px rgba(255,255,255,0.08)' }}>
+        <div className="lg:hidden mt-3 ml-auto w-64 max-w-[calc(100vw-2rem)] rounded-3xl p-2 border border-white/10" style={{ background: 'rgba(12,14,24,0.55)', backdropFilter: 'blur(32px) saturate(160%)', WebkitBackdropFilter: 'blur(32px) saturate(160%)', boxShadow: '0 20px 60px -20px rgba(0,0,0,0.6), inset 0 1px 1px rgba(255,255,255,0.08)' }}>
           {links.map(({ l, h }) => (
             <NavLink key={l} href={h} onClick={() => setMenuOpen(false)} className={"block px-4 py-2.5 rounded-2xl hover:bg-white/10 font-body text-base whitespace-nowrap " + (active === h ? "text-white bg-white/10" : "text-white/90")}>{l}</NavLink>
           ))}
@@ -2095,6 +2098,40 @@ function ProductionsGrid({ className = "" }) {
   );
 }
 
+// Les enquêtes parues dans la newsletter, sous les cartes de /productions/.
+// newsletter/toutes.json est écrit par scripts/newsletter-dernieres.mjs
+// (workflow quotidien) : rien à tenir à la main. Rien ne s'affiche si le fichier manque.
+function LettresListe() {
+  const nbsp = s => s.replace(/ ([%:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+  const [lettres, setLettres] = React.useState(null);
+  React.useEffect(() => {
+    fetch("/newsletter/toutes.json").then(r => (r.ok ? r.json() : null)).then(d => d && d.lettres && d.lettres.length && setLettres(d.lettres)).catch(() => {});
+  }, []);
+  if (!lettres) return null;
+  return (
+    <section className="mt-16 md:mt-24 max-w-4xl">
+      <div className="flex items-baseline justify-between gap-4">
+        <h2 className="font-heading italic text-4xl md:text-5xl text-white tracking-tight leading-[0.95]">Dans la newsletter</h2>
+        <a href={SUBSTACK_HOME + "archive"} target="_blank" rel="noopener" className="shrink-0 inline-flex items-center gap-1 font-body text-sm text-white/55 hover:text-white">Toutes les lettres <ArrowUpRight size={13} strokeWidth={2} /></a>
+      </div>
+      <p className="mt-4 text-white/75 font-body font-light text-lg leading-relaxed">Mes enquêtes paraissent d'abord dans ma newsletter, Nouvelles du front numérique.</p>
+      <ul className="mt-6 border-t border-white/10">
+        {lettres.map(l => (
+          <li key={l.url} className="border-b border-white/10">
+            <a href={l.url} target="_blank" rel="noopener" className="group flex flex-col md:flex-row md:items-baseline gap-1 md:gap-6 py-4">
+              <span className="md:w-40 shrink-0 font-mono text-[11px] uppercase tracking-[0.15em] text-white/50">{frDate(l.date)}</span>
+              <span className="min-w-0">
+                <span className="block text-white/90 group-hover:text-white font-body text-lg leading-snug transition-colors">{nbsp(l.titre)}</span>
+                {l.resume ? <span className="mt-1 block text-white/60 font-body font-light text-base leading-relaxed">{nbsp(l.resume)}</span> : null}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 function ProductionsPage() {
   return (
     <main className="relative z-10 px-6 md:px-12 lg:px-24 pt-32 md:pt-40 pb-8">
@@ -2106,6 +2143,7 @@ function ProductionsPage() {
         <p className="mt-6 text-white/75 font-body font-light text-lg md:text-xl leading-relaxed max-w-3xl">Mes dernières enquêtes et réalisations, la plus récente en premier. Toutes mes expérimentations numériques vivent ensuite dans mon laboratoire, TMF Lab.</p>
       </header>
       <ProductionsGrid className="mt-12" />
+      <LettresListe />
       <div className="mt-10 max-w-3xl"><SuivreSoutenir /></div>
       <div className="mt-16 md:mt-24">
         <LabTile video="/tmflab.mp4" logo="/tmflab-logo.svg" />

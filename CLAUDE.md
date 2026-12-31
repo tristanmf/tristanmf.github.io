@@ -575,6 +575,19 @@ sympa, raccord et propre », y compris pour les projets hébergés ailleurs.
 
 ## Productions, bouton « Nouveau », dernier Complorama (17 octobre 2026)
 
+- **30/12/2026 — `/productions/` revient dans le menu** (décision de Tristan, qui inverse celle du
+  28/10). La page n'est plus tenue à la main : sous les cartes de `PRODUCTIONS`, `LettresListe`
+  affiche « Dans la newsletter », lue dans **`newsletter/toutes.json`**. Ce fichier est écrit par
+  `scripts/newsletter-dernieres.mjs` (workflow quotidien « Newsletter · dernières lettres ») : il
+  fusionne le flux Substack (20 lettres au plus) avec le fichier existant, donc rien n'en sort tout
+  seul. `HORS_LISTE`, dans le script, écarte les lettres qui ont déjà leur carte (Perplexity,
+  Google santé, Promptomètre) ou qui ne sont pas des enquêtes : pour en retirer ou en remettre
+  une, modifier cette liste. Le même script réécrit la section « Enquêtes parues dans la
+  newsletter » de `llms.txt`. La coquille sans JavaScript (`PAGES`, `LETTRES_STATIQUE`) reprend la
+  liste à chaque compilation.
+- **Menu à sept entrées** : la barre large n'apparaît qu'à partir de 1024 px (`lg`), le menu
+  déroulant en dessous (elle débordait entre 768 et 1024 px).
+
 - **`PRODUCTIONS`** (tableau en tête de `app.jsx`, la plus récente en premier) alimente la page
   **`/productions/`** (vue `productions`, coquille générée par `PAGES`) et le **bouton
   « Nouveau »** sous le portrait (étiquette `court`, 25 caractères au plus : il doit tenir sur une
@@ -705,6 +718,11 @@ pour Google et les assistants d'IA). Relevé de tristan.pro fait le même jour.
   seulement (manquent notamment `presse/`, `enquetes/`, `donnees/`, `newsletter/`, les articles).
 
 **Fait le 14 décembre 2026 (branche `claude/geo-referencement-ia`)**
+- **Notice « Repères » (30/12/2026)** : même texte dans `llms.txt` (section « Repères ») et dans le
+  `#statique` d'`index.html` : enseignement, médias, Conspiracy Watch, indépendance, méthode,
+  instances, livres, documentaires, contact. Validé par Tristan mot à mot ; ne pas l'étendre aux
+  sujets disputés sur sa fiche Wikipédia (décision : pas de page `/faq/` visible). Première ligne
+  des deux textes : « Podcasteur et enseignant ». Tenir les deux copies identiques.
 - **Texte de secours `#statique`** dans `index.html`, à l'intérieur de `#root`, entre les repères
   `<!-- statique:debut -->` et `<!-- statique:fin -->` : biographie, enquêtes, antenne, cours, liens.
   Les robots sans JavaScript le lisent ; React le remplace au montage. La classe `js` posée sur

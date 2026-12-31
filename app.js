@@ -581,9 +581,10 @@ const VIEW_NAV = {
   productions: PRODUCTIONS_PATH
 };
 
-// Mes productions, la plus récente en premier. Plus liées depuis le menu
-// (28/10/2026 : l'entrée « Newsletter » mène à #productions de l'accueil) ;
-// la page /productions/ reste en ligne, accessible par son adresse. La première alimente le bouton
+// Mes productions, la plus récente en premier. La page /productions/ est de
+// nouveau dans le menu depuis le 30/12/2026 (elle en était sortie le 28/10) :
+// sous les cartes, elle liste les enquêtes parues dans la newsletter
+// (LettresListe, newsletter/toutes.json, tenu à jour par un workflow). La première alimente le bouton
 // « Nouveau » sous le portrait (étiquette `court`, 25 caractères au plus pour
 // tenir sur une ligne sur iPhone) ; toutes s'affichent sur /productions/.
 // `img` : l'aperçu de partage de la page (1200 × 630, scripts/apercus/).
@@ -701,12 +702,17 @@ function LogoT({
     fill: "#5b8cff"
   }));
 }
+// Sept entrées depuis le 30/12/2026 : la barre large n'apparaît qu'à partir de 1024 px
+// (lg) ; en dessous, le menu déroulant. À 768 px elle débordait déjà avec six entrées.
 function Navbar({
   view
 }) {
   const links = [{
     l: "Enquêtes",
     h: "/#enqueter"
+  }, {
+    l: "Productions",
+    h: PRODUCTIONS_PATH
   }, {
     l: "Médias",
     h: "/#raconter"
@@ -752,7 +758,7 @@ function Navbar({
     className: "hidden sm:inline font-body font-semibold text-base text-white tracking-tight whitespace-nowrap rounded-full px-3.5 py-1.5 border border-white/10",
     style: NAV_VERRE
   }, "tristan.pro")), /*#__PURE__*/React.createElement("div", {
-    className: "hidden md:flex items-center rounded-full px-1.5 py-1 border border-white/10",
+    className: "hidden lg:flex items-center rounded-full px-1.5 py-1 border border-white/10",
     style: {
       background: 'rgba(8,10,18,0.55)',
       backdropFilter: 'blur(18px) saturate(140%)',
@@ -767,7 +773,7 @@ function Navbar({
     return /*#__PURE__*/React.createElement(NavLink, {
       key: l,
       href: h,
-      className: "relative px-3 py-2 text-sm font-medium font-body transition-colors whitespace-nowrap " + (isActive ? "text-white" : "text-white/70 hover:text-white")
+      className: "relative px-2.5 xl:px-3 py-2 text-sm font-medium font-body transition-colors whitespace-nowrap " + (isActive ? "text-white" : "text-white/70 hover:text-white")
     }, l, isActive && /*#__PURE__*/React.createElement(mot.span, {
       layoutId: "nav-active-pill",
       className: "absolute inset-0 rounded-full bg-white/12 border border-white/15 -z-10",
@@ -792,14 +798,14 @@ function Navbar({
   }))), /*#__PURE__*/React.createElement("button", {
     onClick: () => setMenuOpen(o => !o),
     "aria-label": menuOpen ? "Fermer le menu" : "Ouvrir le menu",
-    className: "md:hidden h-10 w-10 rounded-full flex items-center justify-center text-white border border-white/10",
+    className: "lg:hidden h-10 w-10 rounded-full flex items-center justify-center text-white border border-white/10",
     style: NAV_VERRE
   }, menuOpen ? /*#__PURE__*/React.createElement(X, {
     size: 18
   }) : /*#__PURE__*/React.createElement(Menu, {
     size: 18
   }))), menuOpen && /*#__PURE__*/React.createElement("div", {
-    className: "md:hidden mt-3 ml-auto w-64 max-w-[calc(100vw-2rem)] rounded-3xl p-2 border border-white/10",
+    className: "lg:hidden mt-3 ml-auto w-64 max-w-[calc(100vw-2rem)] rounded-3xl p-2 border border-white/10",
     style: {
       background: 'rgba(12,14,24,0.55)',
       backdropFilter: 'blur(32px) saturate(160%)',
@@ -3441,6 +3447,53 @@ function ProductionsGrid({
     }, inner));
   }));
 }
+
+// Les enquêtes parues dans la newsletter, sous les cartes de /productions/.
+// newsletter/toutes.json est écrit par scripts/newsletter-dernieres.mjs
+// (workflow quotidien) : rien à tenir à la main. Rien ne s'affiche si le fichier manque.
+function LettresListe() {
+  const nbsp = s => s.replace(/ ([%:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+  const [lettres, setLettres] = React.useState(null);
+  React.useEffect(() => {
+    fetch("/newsletter/toutes.json").then(r => r.ok ? r.json() : null).then(d => d && d.lettres && d.lettres.length && setLettres(d.lettres)).catch(() => {});
+  }, []);
+  if (!lettres) return null;
+  return /*#__PURE__*/React.createElement("section", {
+    className: "mt-16 md:mt-24 max-w-4xl"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-baseline justify-between gap-4"
+  }, /*#__PURE__*/React.createElement("h2", {
+    className: "font-heading italic text-4xl md:text-5xl text-white tracking-tight leading-[0.95]"
+  }, "Dans la newsletter"), /*#__PURE__*/React.createElement("a", {
+    href: SUBSTACK_HOME + "archive",
+    target: "_blank",
+    rel: "noopener",
+    className: "shrink-0 inline-flex items-center gap-1 font-body text-sm text-white/55 hover:text-white"
+  }, "Toutes les lettres ", /*#__PURE__*/React.createElement(ArrowUpRight, {
+    size: 13,
+    strokeWidth: 2
+  }))), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 text-white/75 font-body font-light text-lg leading-relaxed"
+  }, "Mes enqu\xEAtes paraissent d'abord dans ma newsletter, Nouvelles du front num\xE9rique."), /*#__PURE__*/React.createElement("ul", {
+    className: "mt-6 border-t border-white/10"
+  }, lettres.map(l => /*#__PURE__*/React.createElement("li", {
+    key: l.url,
+    className: "border-b border-white/10"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: l.url,
+    target: "_blank",
+    rel: "noopener",
+    className: "group flex flex-col md:flex-row md:items-baseline gap-1 md:gap-6 py-4"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "md:w-40 shrink-0 font-mono text-[11px] uppercase tracking-[0.15em] text-white/50"
+  }, frDate(l.date)), /*#__PURE__*/React.createElement("span", {
+    className: "min-w-0"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "block text-white/90 group-hover:text-white font-body text-lg leading-snug transition-colors"
+  }, nbsp(l.titre)), l.resume ? /*#__PURE__*/React.createElement("span", {
+    className: "mt-1 block text-white/60 font-body font-light text-base leading-relaxed"
+  }, nbsp(l.resume)) : null))))));
+}
 function ProductionsPage() {
   return /*#__PURE__*/React.createElement("main", {
     className: "relative z-10 px-6 md:px-12 lg:px-24 pt-32 md:pt-40 pb-8"
@@ -3456,7 +3509,7 @@ function ProductionsPage() {
     className: "mt-6 text-white/75 font-body font-light text-lg md:text-xl leading-relaxed max-w-3xl"
   }, "Mes derni\xE8res enqu\xEAtes et r\xE9alisations, la plus r\xE9cente en premier. Toutes mes exp\xE9rimentations num\xE9riques vivent ensuite dans mon laboratoire, TMF Lab.")), /*#__PURE__*/React.createElement(ProductionsGrid, {
     className: "mt-12"
-  }), /*#__PURE__*/React.createElement("div", {
+  }), /*#__PURE__*/React.createElement(LettresListe, null), /*#__PURE__*/React.createElement("div", {
     className: "mt-10 max-w-3xl"
   }, /*#__PURE__*/React.createElement(SuivreSoutenir, null)), /*#__PURE__*/React.createElement("div", {
     className: "mt-16 md:mt-24"

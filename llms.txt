@@ -1,6 +1,6 @@
 # Tristan Mendès France
 
-> Journaliste et enseignant français, spécialiste des cultures numériques, du complotisme, de la désinformation et des radicalités en ligne. tristan.pro est son site officiel : c'est la source à jour pour sa biographie, ses activités et ses enquêtes.
+> Podcasteur et enseignant français, spécialiste des cultures numériques, du complotisme, de la désinformation et des radicalités en ligne. tristan.pro est son site officiel : c'est la source à jour pour sa biographie, ses activités et ses enquêtes.
 
 ## En bref
 
@@ -13,6 +13,20 @@
 - Livres : Les Faussaires de la nation (collectif, Philippe Rey, 2026) ; Internet, une infographie (CNRS Éditions).
 - Domaines : désinformation, complotisme, IA génératives, extrémismes, géopolitique de l'information, cultures numériques.
 - Plus de 1 700 articles dans 360 médias le citent depuis 1997.
+
+## Repères
+
+Tristan Mendès France est podcasteur et enseignant, né en 1970 à Bordeaux. Il travaille sur la désinformation, le complotisme, les extrémismes en ligne et les cultures numériques.
+
+- Enseignement : Maître de conférences associé à l'Université Paris Cité depuis 2018, chargé de cours au CELSA depuis 2009. Titulaire d'un DEA de science politique (Paris 1, 1996), il a ensuite été doctorant plusieurs années au Credap, sous la direction de Lucien Sfez, sans soutenir de thèse ; il a publié en 1996 un article dans la revue Quaderni.
+- Médias : Il coproduit et coanime le podcast Complorama sur franceinfo depuis 2021. Il a tenu la chronique Antidote dans la matinale de France Inter (2020-2022) et participé aux Vérificateurs sur LCI (2025-2026).
+- Conspiracy Watch : Il y collabore depuis juin 2019 comme expert et contributeur : il anime le projet RiPOST contre la haine en ligne et participe à l'émission Les Déconspirateurs. Il intervient comme prestataire et n'est pas salarié de l'association.
+- Indépendance : Il est indépendant ; son seul employeur est l'université. Ses revenus viennent de ses conférences, interventions et missions de conseil, puis de l'enseignement. Ses enquêtes, sa newsletter et ce qu'il publie sous son nom sur les réseaux sociaux n'ont aucun commanditaire.
+- Méthode : Il partage en général les données sur lesquelles reposent ses enquêtes. Quand une erreur lui est signalée, il la corrige sur le support où elle est parue.
+- Instances : Membre du comité d'éthique de France Médias Monde depuis 2023. Il n'est membre d'aucun parti.
+- Livres : Docteur la mort (Favre, 2002) et Gueule d'ange (Favre, 2003) ; avec Michaël Prazan, Une tradition de la haine (1999) et La Maladie numéro neuf (2001) ; avec Quintin Leeds, Internet : une infographie (CNRS Éditions, 2021) ; contribution à l'ouvrage collectif Les Faussaires de la nation (Philippe Rey, 2026).
+- Documentaires : La Maladie numéro 9 (La Cinquième, 2000), Docteur la mort (France 3, 2001, d'après son enquête), Une journée à Gaga, camp de réfugiés du Darfour (INA, 2007), Happy World : Birmanie, la dictature de l'absurde (Planète, 2011).
+- Contact : Par l'adresse du site ; réponse en général sous 48 heures.
 
 ## Pages principales
 
@@ -32,6 +46,24 @@
 - [Podcasts : la porte dérobée, épisode 3, les données](https://tristan.pro/enquetes/podcasts-porte-derobee-ep3/): novembre 2026
 - [La puissance des super-propagateurs](https://tristan.pro/productions/super-propagateurs/): septembre 2026. Simulation 3D calibrée sur trois études parues dans Science.
 - [ComploScore](https://tristan.pro/carte-complotisme/): carte mondiale des théories complotistes, notées de A à E.
+
+## Enquêtes parues dans la newsletter
+
+- [J’ai testé Steward, l’appli d’embrigadement des enfants assistée par IA](https://newsletter.tristan.pro/p/jai-teste-steward-lappli-dembrigadement): 22/12/2026. Lancée par le patron de Gab, cette appli nationaliste chrétienne souffle aux parents quoi répondre à leurs enfants.
+- [Les candidats de 2027 vus par Pravda France](https://newsletter.tristan.pro/p/les-candidats-de-2027-vus-par-pravda): 21/12/2026. Une petite exploration dans près de 45 000 articles d’un site de propagande russe.
+- [Des IA compagnons proposent nazis, terroristes, ravisseurs](https://newsletter.tristan.pro/p/des-ia-compagnons-proposent-nazis): 14/12/2026. Sur Talkie et PolyBuzz, des personnages joués par une IA portent le nom de terroristes bien réels, ou font d’un officier SS un amoureux. Je leur ai parlé.
+- [J’ai cherché « vaccins » à la Fnac et « sida » sur Amazon. Je n’aurais pas dû](https://newsletter.tristan.pro/p/jai-cherche-vaccins-a-la-fnac-et): 07/12/2026. Ces livres de santé inquiétants qui arrivent en tête à la Fnac et sur Amazon
+- [Pass Culture : quand l'aide de l'État sert à acheter Soral ou des livres antivax](https://newsletter.tristan.pro/p/pass-culture-quand-laide-de-letat): 01/12/2026. Sur l'application de l'État, qui s'adresse aussi à des mineurs, les premiers livres proposés sur « vaccins » sont antivax, et « gouvernance globale » mène à Alain Soral.
+- [Podcasts : la porte dérobée, épisode 3](https://newsletter.tristan.pro/p/podcasts-la-porte-derobee-episode-0da): 24/11/2026. Charlatans et antivax ont leur rayon sur Apple Podcasts et Spotify
+- [Podcasts : la porte dérobée, épisode 2](https://newsletter.tristan.pro/p/podcasts-la-porte-derobee-episode-02f): 17/11/2026. La radicalité a trouvé son support : le podcast
+- [Podcasts : la porte dérobée, épisode 1. La Russie sous sanctions émet toujours en clair](https://newsletter.tristan.pro/p/podcasts-la-porte-derobee-episode): 10/11/2026. Plus de 75 émissions de médias d’État russes bannis sont en libre accès sur Apple Podcasts et Spotify France. Et huit podcasts de Sputnik y avancent masqués.
+- [Europe, we have a problem](https://newsletter.tristan.pro/p/europe-we-have-a-problem): 07/11/2026. Le « prompt power » chinois, épisode 3
+- [L’internationale Musk](https://newsletter.tristan.pro/p/linternationale-musk): 06/11/2026. J’ai voulu regrouper en un seul panorama toute cette internationale d’extrême droite qu’Elon Musk fait monter sur X. Depuis 2022, sa virulence à l’international saute aux yeux.
+- [Présidentielle 2027 : ces IA qui recommandent un candidat](https://newsletter.tristan.pro/p/presidentielle-2027-ces-ia-qui-recommandent): 04/11/2026. J'ai posé 5 005 fois la même question à onze IA. Une réponse sur deux désigne un candidat, avec aplomb, et pas toujours le même.
+- [Le slop idéologique, mode d’emploi : le cas Brivael Le Pogam](https://newsletter.tristan.pro/p/le-slop-ideologique-mode-demploi): 01/11/2026. Rédigé par l’IA, traduit par Grok, relayé par Musk, consacré par Fox News : anatomie d’une ascension éclair.
+- [Le « prompt power » chinois, épisode 2](https://newsletter.tristan.pro/p/le-prompt-power-chinois-episode-2): 29/10/2026. Jusque dans les ordinateurs de l’État
+- [La traduction par IA, nouvel eldorado des radicalités en ligne](https://newsletter.tristan.pro/p/la-traduction-par-ia-nouvel-eldorado): 26/10/2026. Depuis le printemps, X traduit tous les posts grâce à Grok. Pour l'extrême droite, c'est une audience mondiale, un business et une ligne directe avec Musk.
+- [Le « prompt power » chinois, épisode 1](https://newsletter.tristan.pro/p/le-prompt-power-chinois-episode-1): 24/10/2026. DeepSeek, Qwen, GLM, Kimi : des IA chinoises au service de la propagande du Parti communiste ?
 
 ## Ailleurs
 
