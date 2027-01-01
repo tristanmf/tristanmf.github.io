@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "outil": "Pangram (version 4.1 jusqu’au 23 décembre 2026, version 4.2 ensuite)",
  "candidats": [
   {
@@ -144,6 +144,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 84.3,
+     "b": 68.0,
+     "h": 97.0,
+     "n": 18,
+     "m": 8749
+    },
+    {
+     "d": "2027-01-01",
      "p": 84.3,
      "b": 68.0,
      "h": 97.0,
@@ -439,6 +447,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 72.9,
+     "b": 60.0,
+     "h": 85.0,
+     "n": 28,
+     "m": 14216
+    },
+    {
+     "d": "2027-01-01",
      "p": 72.9,
      "b": 60.0,
      "h": 85.0,
@@ -804,6 +820,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 60.3,
+     "b": 54.0,
+     "h": 67.0,
+     "n": 151,
+     "m": 43966
+    },
+    {
+     "d": "2027-01-01",
      "p": 60.3,
      "b": 54.0,
      "h": 67.0,
@@ -2035,6 +2059,14 @@
      "h": 89.0,
      "n": 5,
      "m": 4378
+    },
+    {
+     "d": "2027-01-01",
+     "p": 57.3,
+     "b": 32.0,
+     "h": 89.0,
+     "n": 5,
+     "m": 4378
     }
    ],
    "types": [
@@ -2239,6 +2271,14 @@
      "h": 100.0,
      "n": 4,
      "m": 734
+    },
+    {
+     "d": "2027-01-01",
+     "p": 56.7,
+     "b": 14.0,
+     "h": 100.0,
+     "n": 4,
+     "m": 734
     }
    ],
    "types": [
@@ -2293,12 +2333,12 @@
    "cle": "Polony",
    "nom": "Natacha Polony",
    "site": "npolony.fr",
-   "part": 49.2,
-   "mots": 29359,
+   "part": 49.4,
+   "mots": 29264,
    "n": 36,
    "pages": 9,
    "groupe": "A",
-   "signales": 15,
+   "signales": 16,
    "note": "Une seule page fait 60 % des mots analysés, c’est son programme sur les Outre-mer. Sans elle, son score descend à 43 %. Ne sont pas comptés les témoignages de son cahier citoyen et les messages de soutien.",
    "histo": [
     {
@@ -2436,6 +2476,14 @@
      "h": 61.0,
      "n": 36,
      "m": 29359
+    },
+    {
+     "d": "2027-01-01",
+     "p": 49.4,
+     "b": 36.0,
+     "h": 61.0,
+     "n": 36,
+     "m": 29264
     }
    ],
    "types": [
@@ -2597,13 +2645,6 @@
      "d": "Sauver l’école implique de donner aux professeurs les leviers pour faire réussir…"
     },
     {
-     "t": "Présentation",
-     "u": "https://www.npolony.fr/",
-     "m": 486,
-     "ia": 0,
-     "d": "Création IA ou création humaine : déposez votre morceau avant le jeudi…"
-    },
-    {
      "t": "Programme",
      "u": "https://www.npolony.fr/projet/ecole",
      "m": 470,
@@ -2697,16 +2738,23 @@
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 497,
+     "m": 499,
      "ia": 0,
      "d": "Meeting de Natacha Polony à Bordeaux samedi 16 janvier, 16 h 00…"
     },
     {
      "t": "Présentation",
      "u": "https://www.npolony.fr/",
-     "m": 488,
-     "ia": 44,
-     "d": "« Je la soutiens pour sa vision à moyen et long terme,…"
+     "m": 490,
+     "ia": 0,
+     "d": "Mortalité infantile4,0 pour 1 000en 2025 · décès avant un an pour…"
+    },
+    {
+     "t": "Présentation",
+     "u": "https://www.npolony.fr/",
+     "m": 387,
+     "ia": 57,
+     "d": "Capital.fr «250 euros d'augmentation jusqu'à 4 500 euros de salaire» : Natacha…"
     }
    ]
   },
@@ -3112,6 +3160,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 40.1,
+     "b": 27.0,
+     "h": 52.0,
+     "n": 41,
+     "m": 19823
+    },
+    {
+     "d": "2027-01-01",
      "p": 40.1,
      "b": 27.0,
      "h": 52.0,
@@ -3573,6 +3629,14 @@
      "h": 75.0,
      "n": 4,
      "m": 1896
+    },
+    {
+     "d": "2027-01-01",
+     "p": 36.5,
+     "b": 0.0,
+     "h": 75.0,
+     "n": 4,
+     "m": 1896
     }
    ],
    "types": [
@@ -3627,12 +3691,12 @@
    "cle": "Attal",
    "nom": "Gabriel Attal",
    "site": "attalpresident.fr",
-   "part": 34.7,
-   "mots": 102655,
-   "n": 325,
-   "pages": 321,
+   "part": 34.4,
+   "mots": 105372,
+   "n": 333,
+   "pages": 329,
    "groupe": "A",
-   "signales": 97,
+   "signales": 99,
    "note": "Ne sont pas comptés les pages de son équipe et les résumés.",
    "histo": [
     {
@@ -3770,6 +3834,14 @@
      "h": 39.0,
      "n": 325,
      "m": 102655
+    },
+    {
+     "d": "2027-01-01",
+     "p": 34.4,
+     "b": 30.0,
+     "h": 39.0,
+     "n": 333,
+     "m": 105372
     }
    ],
    "types": [
@@ -3785,8 +3857,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 187,
-     "part": 39
+     "n": 195,
+     "part": 38
     }
    ],
    "extraits": [
@@ -6064,6 +6136,62 @@
      "m": 309,
      "ia": 0,
      "d": "Le 11 décembre 2026, Gabriel Attal et Sandra Diniz, ambassadrice commerce, ont…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/2026-en-dix-moments-gabriel-attal",
+     "m": 254,
+     "ia": 0,
+     "d": "Un livre, une candidature, des meetings, un programme et des milliers de…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/psychologues-courrier-gabriel-attal-sante-mentale",
+     "m": 378,
+     "ia": 0,
+     "d": "Le 11 décembre 2026, Gabriel Attal, Nicole Dubré-Chirat et Caroline Maistre, ambassadrices…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-video-resolutions-devenir-proprietaire",
+     "m": 347,
+     "ia": 0,
+     "d": "Jeudi 31 décembre 2026, Gabriel Attal a publié sur Instagram une vidéo…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/voeux-gabriel-attal-nouvelle-annee",
+     "m": 393,
+     "ia": 0,
+     "d": "Jeudi 31 décembre 2026, Gabriel Attal a présenté ses vœux aux Français…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-video-tribunal-justice-plus-rapide",
+     "m": 295,
+     "ia": 63,
+     "d": "Mercredi 30 décembre 2026, Gabriel Attal a publié sur Instagram une vidéo…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-video-marche-noel-voiture-electrique",
+     "m": 352,
+     "ia": 25,
+     "d": "Mardi 29 décembre 2026, Gabriel Attal a publié sur Instagram une vidéo…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-video-bail-garantie-loyers",
+     "m": 334,
+     "ia": 60,
+     "d": "Lundi 28 décembre 2026, Gabriel Attal a publié sur Instagram une vidéo…"
+    },
+    {
+     "t": "Actualités",
+     "u": "https://attalpresident.fr/actualites/gabriel-attal-video-prof-absences-remplacement",
+     "m": 364,
+     "ia": 39,
+     "d": "Dimanche 27 décembre 2026, Gabriel Attal a publié sur Instagram une vidéo…"
     }
    ]
   },
@@ -6072,7 +6200,7 @@
    "nom": "Nicolas Dupont-Aignan",
    "site": "dupontaignan.fr",
    "part": 24.1,
-   "mots": 39137,
+   "mots": 39028,
    "n": 57,
    "pages": 34,
    "groupe": "A",
@@ -6214,6 +6342,14 @@
      "h": 35.0,
      "n": 57,
      "m": 39137
+    },
+    {
+     "d": "2027-01-01",
+     "p": 24.1,
+     "b": 16.0,
+     "h": 35.0,
+     "n": 57,
+     "m": 39028
     }
    ],
    "types": [
@@ -6622,16 +6758,16 @@
     {
      "t": "Présentation",
      "u": "https://www.dupontaignan.fr/",
-     "m": 491,
+     "m": 478,
      "ia": 0,
      "d": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 ! Skip to contentSkip…"
     },
     {
      "t": "Présentation",
      "u": "https://www.dupontaignan.fr/",
-     "m": 220,
+     "m": 124,
      "ia": 0,
-     "d": "Pour simplifier la vie des entreprises, le gouvernement crée un nouveau conseil…"
+     "d": "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Sad…"
     }
    ]
   },
@@ -6777,6 +6913,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 20.4,
+     "b": 4.0,
+     "h": 59.0,
+     "n": 6,
+     "m": 2708
+    },
+    {
+     "d": "2027-01-01",
      "p": 20.4,
      "b": 4.0,
      "h": 59.0,
@@ -6988,6 +7132,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 19.4,
+     "b": 11.0,
+     "h": 29.0,
+     "n": 74,
+     "m": 44267
+    },
+    {
+     "d": "2027-01-01",
      "p": 19.4,
      "b": 11.0,
      "h": 29.0,
@@ -7680,6 +7832,14 @@
      "h": 30.0,
      "n": 5,
      "m": 3225
+    },
+    {
+     "d": "2027-01-01",
+     "p": 16.1,
+     "b": 0.0,
+     "h": 30.0,
+     "n": 5,
+     "m": 3225
     }
    ],
    "types": [
@@ -7879,6 +8039,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 11.9,
+     "b": 0.0,
+     "h": 25.0,
+     "n": 9,
+     "m": 6147
+    },
+    {
+     "d": "2027-01-01",
      "p": 11.9,
      "b": 0.0,
      "h": 25.0,
@@ -8111,6 +8279,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 10.3,
+     "b": 6.0,
+     "h": 15.0,
+     "n": 83,
+     "m": 37519
+    },
+    {
+     "d": "2027-01-01",
      "p": 10.3,
      "b": 6.0,
      "h": 15.0,
@@ -8723,10 +8899,10 @@
    "cle": "Villepin",
    "nom": "Dominique de Villepin",
    "site": "lafrancehumaniste.fr",
-   "part": 9.4,
-   "mots": 160445,
-   "n": 154,
-   "pages": 85,
+   "part": 9.2,
+   "mots": 163572,
+   "n": 166,
+   "pages": 97,
    "groupe": "A",
    "signales": 5,
    "note": "L’essentiel des textes vient de La France humaniste, où son programme et ses chroniques sont publiés. On ne compte pas son discours de la Sorbonne.",
@@ -8866,6 +9042,14 @@
      "h": 12.0,
      "n": 154,
      "m": 160445
+    },
+    {
+     "d": "2027-01-01",
+     "p": 9.2,
+     "b": 7.0,
+     "h": 12.0,
+     "n": 166,
+     "m": 163572
     }
    ],
    "types": [
@@ -8876,7 +9060,7 @@
     },
     {
      "nom": "Programme",
-     "n": 47,
+     "n": 59,
      "part": 1
     },
     {
@@ -9963,6 +10147,90 @@
      "m": 479,
      "ia": 23,
      "d": "Vingt ans après, les mêmes fractures demeurent. Ce n’est pas le manque…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-culture.html",
+     "m": 266,
+     "ia": 0,
+     "d": "Dominique de Villepin propose un statut des artistes avec un revenu garanti…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-ecologie.html",
+     "m": 238,
+     "ia": 0,
+     "d": "Dominique de Villepin veut inscrire dans la Constitution l’objectif de neutralité carbone…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-economie.html",
+     "m": 477,
+     "ia": 0,
+     "d": "Dominique de Villepin veut ramener le déficit public à 2,9 % en…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-education.html",
+     "m": 338,
+     "ia": 0,
+     "d": "Dominique de Villepin veut sanctuariser le budget de l’éducation, pour augmenter la…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-europe.html",
+     "m": 289,
+     "ia": 0,
+     "d": "Dominique de Villepin propose un Pacte de souveraineté européen et un conseil…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-institutions.html",
+     "m": 207,
+     "ia": 0,
+     "d": "Dominique de Villepin veut organiser des référendums réguliers, précédés d’une année de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-logement.html",
+     "m": 180,
+     "ia": 0,
+     "d": "Dominique de Villepin veut produire 500 000 logements par an, dont 100…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-numerique.html",
+     "m": 190,
+     "ia": 0,
+     "d": "Dominique de Villepin veut une intelligence artificielle souveraine, sûre et sobre, portée…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-republique.html",
+     "m": 233,
+     "ia": 0,
+     "d": "Dominique de Villepin veut inscrire l’égalité réelle entre les sexes dès l’article…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-sante.html",
+     "m": 230,
+     "ia": 0,
+     "d": "Dominique de Villepin veut garantir à chacun un accès rapide à un…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-securite.html",
+     "m": 193,
+     "ia": 0,
+     "d": "Dominique de Villepin veut rattraper en dix ans la moyenne européenne de…"
+    },
+    {
+     "t": "Programme",
+     "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-solidarites.html",
+     "m": 286,
+     "ia": 0,
+     "d": "Solidarités, familles et âges de la vie : que propose Dominique de…"
     }
    ]
   },
@@ -10108,6 +10376,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 8.6,
+     "b": 0.0,
+     "h": 58.0,
+     "n": 3,
+     "m": 812
+    },
+    {
+     "d": "2027-01-01",
      "p": 8.6,
      "b": 0.0,
      "h": 58.0,
@@ -10298,6 +10574,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 6.8,
+     "b": 4.0,
+     "h": 10.0,
+     "n": 47,
+     "m": 42504
+    },
+    {
+     "d": "2027-01-01",
      "p": 6.8,
      "b": 4.0,
      "h": 10.0,
@@ -10801,6 +11085,14 @@
      "h": 9.0,
      "n": 8,
      "m": 8054
+    },
+    {
+     "d": "2027-01-01",
+     "p": 3.5,
+     "b": 0.0,
+     "h": 9.0,
+     "n": 8,
+     "m": 8054
     }
    ],
    "types": [
@@ -10883,10 +11175,10 @@
    "cle": "Branco",
    "nom": "Juan Branco",
    "site": "ruches.org",
-   "part": 2.0,
-   "mots": 33167,
-   "n": 26,
-   "pages": 5,
+   "part": 2.1,
+   "mots": 26170,
+   "n": 20,
+   "pages": 4,
    "groupe": "B",
    "signales": 0,
    "note": "",
@@ -11026,13 +11318,21 @@
      "h": 5.0,
      "n": 26,
      "m": 33167
+    },
+    {
+     "d": "2027-01-01",
+     "p": 2.1,
+     "b": 0.0,
+     "h": 5.0,
+     "n": 20,
+     "m": 26170
     }
    ],
    "types": [
     {
      "nom": "Présentation",
-     "n": 11,
-     "part": 2
+     "n": 6,
+     "part": 3
     },
     {
      "nom": "Programme",
@@ -11041,8 +11341,8 @@
     },
     {
      "nom": "Actualités",
-     "n": 1,
-     "part": 46
+     "n": 0,
+     "part": null
     }
    ],
    "extraits": [
@@ -11056,23 +11356,9 @@
     {
      "t": "Présentation",
      "u": "https://ruches.org/faq",
-     "m": 1423,
-     "ia": 0,
-     "d": "Oui, Juan Branco a bien postulé et été admissible au CNRS, dans…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://ruches.org/faq",
      "m": 1344,
      "ia": 0,
      "d": "À ce jour (2026), Juan Branco a publié quinze ouvrages, chez de…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://ruches.org/faq",
-     "m": 1456,
-     "ia": 0,
-     "d": "Oui. Le ministère des affaires étrangères a procédé à un dépôt plainte…"
     },
     {
      "t": "Présentation",
@@ -11098,30 +11384,9 @@
     {
      "t": "Présentation",
      "u": "https://ruches.org/faq",
-     "m": 1340,
-     "ia": 0,
-     "d": "Juan Branco n’en est pas moins mis en examen une troisième fois.…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://ruches.org/faq",
      "m": 1431,
      "ia": 0,
      "d": "Quelques semaines avant son Kompromat, Juan Branco révèle une première tentative venant…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://ruches.org/faq",
-     "m": 1380,
-     "ia": 0,
-     "d": "Mais Libération n’en publie pas moins deux pleines pages contre Juan Branco,…"
-    },
-    {
-     "t": "Présentation",
-     "u": "https://ruches.org/faq",
-     "m": 1179,
-     "ia": 0,
-     "d": "Un certain nombre d'erreurs se sont glissées dans le portrait m'étant consacré…"
     },
     {
      "t": "Programme",
@@ -11220,13 +11485,6 @@
      "m": 756,
      "ia": 36,
      "d": "Quelle fonction auriez-vous rêvé d’occuper ? Que faudrait-il changer pour que vous…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://ruches.org/actualites/juan-branco-innocente-11-decembre-2026",
-     "m": 219,
-     "ia": 46,
-     "d": "Cinq ans, cinq mois et dix-huit jours. C’est le temps qu’il aura…"
     }
    ]
   },
@@ -11372,6 +11630,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 1.4,
+     "b": 0.0,
+     "h": 3.0,
+     "n": 133,
+     "m": 137028
+    },
+    {
+     "d": "2027-01-01",
      "p": 1.4,
      "b": 0.0,
      "h": 3.0,
@@ -12477,6 +12743,14 @@
      "h": 0.0,
      "n": 11,
      "m": 4879
+    },
+    {
+     "d": "2027-01-01",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 11,
+     "m": 4879
     }
    ],
    "types": [
@@ -12581,9 +12855,9 @@
    "nom": "Delphine Batho",
    "site": "delphinebatho.fr",
    "part": 0.2,
-   "mots": 16296,
-   "n": 50,
-   "pages": 50,
+   "mots": 16001,
+   "n": 49,
+   "pages": 49,
    "groupe": "B",
    "signales": 0,
    "note": "Ne sont pas comptés les entretiens à la radio, à la télé et dans la presse.",
@@ -12723,6 +12997,14 @@
      "h": 1.0,
      "n": 50,
      "m": 16296
+    },
+    {
+     "d": "2027-01-01",
+     "p": 0.2,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 49,
+     "m": 16001
     }
    ],
    "types": [
@@ -12738,7 +13020,7 @@
     },
     {
      "nom": "Actualités",
-     "n": 42,
+     "n": 41,
      "part": 0
     }
    ],
@@ -13085,13 +13367,6 @@
      "m": 153,
      "ia": 0,
      "d": "L’écologie n’est pas à vendre. Ni à Jean-Luc ni à Raphaël Glucksmann.…"
-    },
-    {
-     "t": "Actualités",
-     "u": "https://www.delphinebatho.fr/construire-une-nouvelle-ecologie-en-france/",
-     "m": 295,
-     "ia": 0,
-     "d": "L’accord annoncé par Marine Tondelier avec Jean-Luc Mélenchon est le fruit d’une…"
     }
    ]
   },
@@ -13237,6 +13512,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 337
+    },
+    {
+     "d": "2027-01-01",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -13413,6 +13696,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 9,
+     "m": 4388
+    },
+    {
+     "d": "2027-01-01",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -13650,6 +13941,14 @@
      "h": 0.0,
      "n": 2,
      "m": 665
+    },
+    {
+     "d": "2027-01-01",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 2,
+     "m": 665
     }
    ],
    "types": [
@@ -13828,6 +14127,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 4,
+     "m": 3103
+    },
+    {
+     "d": "2027-01-01",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
@@ -14030,6 +14337,14 @@
      "h": 0.0,
      "n": 1,
      "m": 138
+    },
+    {
+     "d": "2027-01-01",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 138
     }
    ],
    "types": [
@@ -14201,6 +14516,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 0.3,
+     "b": 0.0,
+     "h": 1.0,
+     "n": 6,
+     "m": 5863
+    },
+    {
+     "d": "2027-01-01",
      "p": 0.3,
      "b": 0.0,
      "h": 1.0,
@@ -14412,6 +14735,14 @@
     },
     {
      "d": "2026-12-31",
+     "p": 0.0,
+     "b": 0.0,
+     "h": 0.0,
+     "n": 1,
+     "m": 236
+    },
+    {
+     "d": "2027-01-01",
      "p": 0.0,
      "b": 0.0,
      "h": 0.0,
